@@ -1,0 +1,401 @@
+﻿commune,nature_immeuble,type_immeuble,zone_residentielle_min,zone_residentielle_max,centre_ville_min,centre_ville_max,zone_peripherique_min,zone_peripherique_max,zone_eloignement_min,zone_eloignement_max
+Unknown,Commune,Standing,,,,,,,,
+Unknown,Commune,Amélioré,,,35 100,40 500,20 250,23 288,16 200,18 630
+Unknown,Commune,Economique,,Individuels(*),25 000,28 750,11 250,12 938,8 750,10 063
+Unknown,Commune,Précaire,,,17 250,19 550,4 600,5 290,3 450,3 968
+Unknown,Collectifs et Semi-,Standing,,,,,,,,
+Unknown,Collectifs(*),Amélioré,,,13 650,15 698,10 500,12 075,8 400,9 660
+Unknown,Collectifs(*),Economique,,,10 500,12 075,7 350,8 453,4 200,4 830
+Unknown,Collectifs(*),Précaire,,,5 250,6 038,4 200,4 830,3 675,4 200
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,,,44 000,51 000,35 000,41 000,,
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,,,33 000,37 950,17 600,20 240,12 100,13 915
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,,,,,,,,
+Unknown,Hangars(*),En zone urbaine,,,,,,,,
+Unknown,Hangars(*),En zone rurale,,,,,,,,
+Unknown,Terrains Nus(*),Pleine propriété deux (02) façades avec raccordements,,,12 100,13 915,4 950,5 500,1 980,2 310
+Unknown,Terrains Nus(*),Pleine propriété une (01) façade avec raccordements,,,13 200,16 500,5 500,6 600,2 200,2 530
+Unknown,Terrains Nus(*),Pleine propriété deux (02) façades sans raccordements,,,11 880,13 640,4 730,5 390,1 760,2 035
+Unknown,Terrains Nus(*),Pleine propriété une (01) façade sans raccordements,,,12 980,14 850,5 280,6 050,1 980,2 310
+Unknown,Terrains Nus(*),Terrain dans l'indivision,,,,,,,,
+Unknown,Terrains Nus(*),Industriel,,,,,5 500,6 325,,
+Unknown,Terrains agricoles en plaine(**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,,,456 700,525 205
+Unknown,Terrains agricoles en plaine(**),Potentialité faible,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité moyenne,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité faible,,,,,,,,
+Unknown,Commune,Standing,,,,,,,,
+Unknown,Commune,Amélioré,,,11 550,13 230,8 400,9 660,5 250,6 038
+Unknown,Commune,Economique,,Individuels (*),7 350,8 453,3 150,3 623,2 100,2 415
+Unknown,Commune,Précaire,,,4 200,4 830,2 100,2 415,1 575,1 811
+Unknown,Collectifs et Semi-,Standing,,,,,,,,
+Unknown,Collectifs et Semi-,Amélioré,,,8 400,9 660,4 200,4 830,3 150,3 623
+Unknown,Collectifs et Semi-,Economique,,Collectifs (*),5 250,6 038,2 940,3 381,2 100,2 415
+Unknown,Collectifs et Semi-,Précaire,,,4 200,4 830,2 625,3 019,1 890,2 174
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,,,,,,,,
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,,,13 125,15 015,6 300,7 245,3 150,3 623
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,,,,,,,,
+Unknown,Hangars (*),Situé en zone urbaine,,,12 500,14 300,6 000,6 900,3 000,3 450
+Unknown,Hangars (*),Situé en zone rurale,,,,,,,,
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,,,3 500,4 050,1 600,1 690,1 400,1 460
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,,,4 000,4 600,1 700,1 800,1 500,1 570
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,,,2 500,2 850,1 400,1 460,1 400,1 440
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,,,3 000,3 450,1 500,1 570,1 500,1 540
+Unknown,Terrains Nus (*),Terrain dans l'indivision,,,,,,,,
+Unknown,Terrains Nus (*),Terrain industriel,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,,,456 000,524 400
+Unknown,Terrains agricoles en plaine(**),Potentialité faible,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité moyenne,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité faible,,,,,,,,
+Unknown,Commune,Standing,,,,,,,,
+Unknown,Commune,Amélioré,,,11 550,13 230,8 400,9 660,5 250,6 038
+Unknown,Commune,Economique,,Individuels (*),7 350,8 453,3 150,3 623,2 100,2 415
+Unknown,Commune,Précaire,,,4 200,4 830,2 100,2 415,1 575,1 811
+Unknown,Collectifs et Semi-,Standing,,,,,,,,
+Unknown,Collectifs et Semi-,Amélioré,,,8 400,9 660,4 200,4 830,3 150,3 623
+Unknown,Collectifs et Semi-,Economique,,Collectifs (*),5 250,6 038,2 940,3 381,2 100,2 415
+Unknown,Collectifs et Semi-,Précaire,,,4 200,4 830,2 625,3 019,1 890,2 174
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,,,,,,,,
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,,,13 125,15 015,6 300,7 245,3 150,3 623
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,,,,,,,,
+Unknown,Hangars (*),Situé en zone urbaine,,,12 500,14 300,6 000,6 900,3 000,3 450
+Unknown,Hangars (*),Situé en zone rurale,,,,,,,,
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,,,3 500,4 050,1 600,1 690,1 400,1 460
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,,,4 000,4 600,1 700,1 800,1 500,1 570
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,,,2 500,2 850,1 400,1 460,1 400,1 440
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,,,3 000,3 450,1 500,1 570,1 500,1 540
+Unknown,Terrains Nus (*),Terrain dans l'indivision,,,,,,,,
+Unknown,Terrains Nus (*),Terrain industriel,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,,,456 000,524 400
+Unknown,Terrains agricoles en plaine(**),Potentialité faible,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité moyenne,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité faible,,,,,,,,
+Unknown,Commune,Standing,,,,,,,,
+Unknown,Commune,Amélioré,,,11 550,13 230,8 400,9 660,5 250,6 038
+Unknown,Commune,Economique,,,7 350,8 453,3 150,3 623,2 100,2 415
+Unknown,Commune,Précaire,,,4 200,4 830,2 100,2 415,1 575,1 811
+Unknown,Collectifs et Semi-,Standing,,,,,,,,
+Unknown,Collectifs (*),Amélioré,,,8 400,9 660,4 200,4 830,3 150,3 623
+Unknown,Collectifs (*),Economique,,,5 250,6 038,2 940,3 381,2 100,2 415
+Unknown,Collectifs (*),Précaire,,,4 200,4 830,2 625,3 019,1 890,2 174
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,,,,,,,,
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,,,13 125,15 015,6 300,7 245,3 150,3 623
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,,,,,,,,
+Unknown,Hangars (*),Situé en zone urbaine,,,12 500,14 300,6 000,6 900,3 000,3 450
+Unknown,Hangars (*),Situé en zone rurale,,,,,,,,
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,,,3 500,4 050,1 600,1 690,1 400,1 460
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,,,4 000,4 600,1 700,1 800,1 500,1 570
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,,,2 500,2 850,1 400,1 460,1 400,1 440
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,,,3 000,3 450,1 500,1 570,1 500,1 540
+Unknown,Terrains Nus (*),Terrain dans l'indivision,,,,,,,,
+Unknown,Terrains Nus (*),Terrain industriel,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,,,456 000,524 400
+Unknown,Terrains agricoles en plaine(**),Potentialité faible,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité moyenne,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité faible,,,,,,,,
+Unknown,Commune,Standing,,,,,,,,
+Unknown,Commune,Amélioré,,,11 550,13 230,8 400,9 660,5 250,6 038
+Unknown,Commune,Economique,,Individuels (*),7 350,8 453,3 150,3 623,2 100,2 415
+Unknown,Commune,Précaire,,,4 200,4 830,2 100,2 415,1 575,1 811
+Unknown,Collectifs et Semi-,Standing,,,,,,,,
+Unknown,Collectifs et Semi-,Amélioré,,,8 400,9 660,4 200,4 830,3 150,3 623
+Unknown,Collectifs et Semi-,Economique,,Collectifs (*),5 250,6 038,2 940,3 381,2 100,2 415
+Unknown,Collectifs et Semi-,Précaire,,,4 200,4 830,2 625,3 019,1 890,2 174
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,,,,,,,,
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,,,13 125,15 015,6 300,7 245,3 150,3 623
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,,,,,,,,
+Unknown,Hangars (*),Situé en zone urbaine,,,12 500,14 300,6 000,6 900,3 000,3 450
+Unknown,Hangars (*),Situé en zone rurale,,,,,,,,
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,,,3 500,4 050,1 600,1 690,1 400,1 460
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,,,4 000,4 600,1 700,1 800,1 500,1 570
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,,,2 500,2 850,1 400,1 460,1 400,1 440
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,,,3 000,3 450,1 500,1 570,1 500,1 540
+Unknown,Terrains Nus (*),Terrain dans l'indivision,,,,,,,,
+Unknown,Terrains Nus (*),Terrain industriel,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,,,456 000,524 400
+Unknown,Terrains agricoles en plaine(**),Potentialité faible,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité moyenne,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité faible,,,,,,,,
+Unknown,Commune,Standing,,,,,,,,
+Unknown,Commune,Amélioré,,,11 550,13 230,8 400,9 660,5 250,6 038
+Unknown,Commune,Economique,,Individuels (*),7 350,8 453,3 150,3 623,2 100,2 415
+Unknown,Commune,Précaire,,,4 200,4 830,2 100,2 415,1 575,1 811
+Unknown,Collectifs et Semi-,Standing,,,,,,,,
+Unknown,Collectifs et Semi-,Amélioré,,,8 400,9 660,4 200,4 830,3 150,3 623
+Unknown,Collectifs et Semi-,Economique,,Collectifs (*),5 250,6 038,2 940,3 381,2 100,2 415
+Unknown,Collectifs et Semi-,Précaire,,,4 200,4 830,2 625,3 019,1 890,2 174
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,,,,,,,,
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,,,13 125,15 015,6 300,7 245,3 150,3 623
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,,,,,,,,
+Unknown,Hangars (*),Situé en zone urbaine,,,12 500,14 300,6 000,6 900,3 000,3 450
+Unknown,Hangars (*),Situé en zone rurale,,,,,,,,
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,,,3 500,4 050,1 600,1 690,1 400,1 460
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,,,4 000,4 600,1 700,1 800,1 500,1 570
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,,,2 500,2 850,1 400,1 460,1 400,1 440
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,,,3 000,3 450,1 500,1 570,1 500,1 540
+Unknown,Terrains Nus (*),Terrain dans l'indivision,,,,,,,,
+Unknown,Terrains Nus (*),Terrain industriel,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,,,456 000,524 400
+Unknown,Terrains agricoles en plaine(**),Potentialité faible,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité moyenne,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité faible,,,,,,,,
+Unknown,Commune,Standing,,,,,,,,
+Unknown,Commune,Amélioré,,,11 550,13 230,8 400,9 660,5 250,6 038
+Unknown,Commune,Economique,,Individuels (*),7 350,8 453,3 150,3 623,2 100,2 415
+Unknown,Commune,Précaire,,,4 200,4 830,2 100,2 415,1 575,1 811
+Unknown,Collectifs et Semi- Collectifs (*),Standing,,,,,,,,
+Unknown,Collectifs et Semi- Collectifs (*),Amélioré,,,8 400,9 660,4 200,4 830,3 150,3 623
+Unknown,Collectifs et Semi- Collectifs (*),Economique,,,5 250,6 038,2 940,3 381,2 100,2 415
+Unknown,Collectifs et Semi- Collectifs (*),Précaire,,,4 200,4 830,2 625,3 019,1 890,2 174
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,,,,,,,,
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,,,13 125,15 015,6 300,7 245,3 150,3 623
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,,,,,,,,
+Unknown,Hangars (*),Situé en zone urbaine,,,12 500,14 300,6 000,6 900,3 000,3 450
+Unknown,Hangars (*),Situé en zone rurale,,,,,,,,
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,,,3 500,4 050,1 600,1 690,1 400,1 460
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,,,4 000,4 600,1 700,1 800,1 500,1 570
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,,,2 500,2 850,1 400,1 460,1 400,1 440
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,,,3 000,3 450,1 500,1 570,1 500,1 540
+Unknown,Terrains Nus (*),Terrain dans l'indivision,,,,,,,,
+Unknown,Terrains Nus (*),Terrain industriel,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,,,456 000,524 400
+Unknown,Terrains agricoles en plaine(**),Potentialité faible,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité moyenne,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité faible,,,,,,,,
+Unknown,Commune,Standing,,,,,,,,
+Unknown,Commune,Amélioré,,,11 550,13 230,8 400,9 660,5 250,6 038
+Unknown,Commune,Economique,,Individuels (*),7 350,8 453,3 150,3 623,2 100,2 415
+Unknown,Commune,Précaire,,,4 200,4 830,2 100,2 415,1 575,1 811
+Unknown,Collectifs et Semi-,Standing,,,,,,,,
+Unknown,Collectifs et Semi-,Amélioré,,,8 400,9 660,4 200,4 830,3 150,3 623
+Unknown,Collectifs et Semi-,Economique,,Collectifs (*),5 250,6 038,2 940,3 381,2 100,2 415
+Unknown,Collectifs et Semi-,Précaire,,,4 200,4 830,2 625,3 019,1 890,2 174
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,,,,,,,,
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,,,13 125,15 015,6 300,7 245,3 150,3 623
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,,,,,,,,
+Unknown,Hangars (*),Situé en zone urbaine,,,12 500,14 300,6 000,6 900,3 000,3 450
+Unknown,Hangars (*),Situé en zone rurale,,,,,,,,
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,,,3 500,4 050,1 600,1 690,1 400,1 460
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,,,4 000,4 600,1 700,1 800,1 500,1 570
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,,,2 500,2 850,1 400,1 460,1 400,1 440
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,,,3 000,3 450,1 500,1 570,1 500,1 540
+Unknown,Terrains Nus (*),Terrain dans l'indivision,,,,,,,,
+Unknown,Terrains Nus (*),Terrain industriel,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,,,456 000,524 400
+Unknown,Terrains agricoles en plaine(**),Potentialité faible,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité moyenne,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité faible,,,,,,,,
+Unknown,Commune,Standing,,,,,,,,
+Unknown,Commune,Amélioré,,,11 550,13 230,8 400,9 660,5 250,6 038
+Unknown,Commune,Economique,,Individuels (*),7 350,8 453,3 150,3 623,2 100,2 415
+Unknown,Commune,Précaire,,,4 200,4 830,2 100,2 415,1 575,1 811
+Unknown,Semi-,Standing,,,,,,,,
+Unknown,Semi-,Amélioré,,Collectifs et,8 400,9 660,4 200,4 830,3 150,3 623
+Unknown,Semi-,Economique,,Collectifs (*),5 250,6 038,2 940,3 381,2 100,2 415
+Unknown,Semi-,Précaire,,,4 200,4 830,2 625,3 019,1 890,2 174
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,,,,,,,,
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,,,13 125,15 015,6 300,7 245,3 150,3 623
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,,,,,,,,
+Unknown,Hangars (*),Situé en zone urbaine,,,12 500,14 300,6 000,6 900,3 000,3 450
+Unknown,Hangars (*),Situé en zone rurale,,,,,,,,
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,,,3 500,4 050,1 600,1 690,1 400,1 460
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,,,4 000,4 600,1 700,1 800,1 500,1 570
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,,,2 500,2 850,1 400,1 460,1 400,1 440
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,,,3 000,3 450,1 500,1 570,1 500,1 540
+Unknown,Terrains Nus (*),Terrain dans l'indivision,,,,,,,,
+Unknown,Terrains Nus (*),Terrain industriel,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,,,456 000,524 400
+Unknown,Terrains agricoles en plaine(**),Potentialité faible,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité moyenne,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité faible,,,,,,,,
+Unknown,Commune,Standing,,,,,,,,
+Unknown,Commune,Amélioré,,,11 550,13 230,8 400,9 660,5 250,6 038
+Unknown,Commune,Economique,,Individuels (*),7 350,8 453,3 150,3 623,2 100,2 415
+Unknown,Commune,Précaire,,,4 200,4 830,2 100,2 415,1 575,1 811
+Unknown,Collectifs et Semi-,Standing,,,,,,,,
+Unknown,Collectifs et Semi-,Amélioré,,,8 400,9 660,4 200,4 830,3 150,3 623
+Unknown,Collectifs et Semi-,Economique,,Collectifs (*),5 250,6 038,2 940,3 381,2 100,2 415
+Unknown,Collectifs et Semi-,Précaire,,,4 200,4 830,2 625,3 019,1 890,2 174
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,,,,,,,,
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,,,13 125,15 015,6 300,7 245,3 150,3 623
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,,,,,,,,
+Unknown,Hangars (*),Situé en zone urbaine,,,12 500,14 300,6 000,6 900,3 000,3 450
+Unknown,Hangars (*),Situé en zone rurale,,,,,,,,
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,,,3 500,4 050,1 600,1 690,1 400,1 460
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,,,4 000,4 600,1 700,1 800,1 500,1 570
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,,,2 500,2 850,1 400,1 460,1 400,1 440
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,,,3 000,3 450,1 500,1 570,1 500,1 540
+Unknown,Terrains Nus (*),Terrain dans l'indivision,,,,,,,,
+Unknown,Terrains Nus (*),Terrain industriel,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,,,456 000,524 400
+Unknown,Terrains agricoles en plaine(**),Potentialité faible,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité moyenne,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité faible,,,,,,,,
+Unknown,Commune,Standing,,,,,,,,
+Unknown,Commune,Amélioré,,,11 550,13 230,8 400,9 660,5 250,6 038
+Unknown,Commune,Economique,,Individuels (*),7 350,8 453,3 150,3 623,2 100,2 415
+Unknown,Commune,Précaire,,,4 200,4 830,2 100,2 415,1 575,1 811
+Unknown,Collectifs et Semi-,Standing,,,,,,,,
+Unknown,Collectifs et Semi-,Amélioré,,,8 400,9 660,4 200,4 830,3 150,3 623
+Unknown,Collectifs et Semi-,Economique,,Collectifs (*),5 250,6 038,2 940,3 381,2 100,2 415
+Unknown,Collectifs et Semi-,Précaire,,,4 200,4 830,2 625,3 019,1 890,2 174
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,,,,,,,,
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,,,13 125,15 015,6 300,7 245,3 150,3 623
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,,,,,,,,
+Unknown,Hangars (*),Situé en zone urbaine,,,12 500,14 300,6 000,6 900,3 000,3 450
+Unknown,Hangars (*),Situé en zone rurale,,,,,,,,
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,,,3 500,4 050,1 600,1 690,1 400,1 460
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,,,4 000,4 600,1 700,1 800,1 500,1 570
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,,,2 500,2 850,1 400,1 460,1 400,1 440
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,,,3 000,3 450,1 500,1 570,1 500,1 540
+Unknown,Terrains Nus (*),Terrain dans l'indivision,,,,,,,,
+Unknown,Terrains Nus (*),Terrain industriel,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,,,456 000,524 400
+Unknown,Terrains agricoles en plaine(**),Potentialité faible,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité moyenne,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité faible,,,,,,,,
+,Individuels (*),Standing,,,,,,,,
+,Individuels (*),Amélioré,,,19 950,22 575,12 600,14 490,8 400,9 660
+,Individuels (*),Economique,,,13 125,15 015,7 350,8 453,4 200,4 830
+,Individuels (*),Précaire,,,5 775,6 615,3 150,3 623,2 625,3 019
+,Collectifs et Semi-,Standing,,,,,,,,
+,Collectifs (*),Amélioré,,,9 450,10 868,8 295,9 539,6 300,7 245
+,Collectifs (*),Economique,,,6 825,7 849,4 725,5 434,3 150,3 623
+,Collectifs (*),Précaire,,,4 200,4 830,3 150,3 623,2 100,2 415
+,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,,,20 000,23 000,15 000,17 250,,
+,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,,,16 800,19 320,14 700,16 905,9 450,10 868
+,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,,,,,,,,
+,Hangars (*),Situé en zone urbaine,,,,,,,,
+,Hangars (*),Situé en zone rurale,,,,,,,,
+,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,,,4 200,4 830,1 995,2 153,1 575,1 649
+,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,,,6 300,7 245,2 100,2 258,1 680,1 775
+,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,,,3 675,4 200,1 785,1 890,1 365,1 418
+,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,,,5 775,6 615,1 890,2 048,1 470,1 523
+,Terrains Nus (*),Terrain dans l'indivision,,,,,,,,
+,Terrains Nus (*),Terrain industriel,,,,,5 250,6 038,,
+,Terrains agricoles en plaine(**),Potentialité élevée,,,,,,,,
+,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,,,456 700,525 205
+,Terrains agricoles en plaine(**),Potentialité faible,,,,,,,,
+,Terrains agricoles en pente (**),Potentialité élevée,,,,,,,,
+,Terrains agricoles en pente (**),Potentialité moyenne,,,,,,,,
+,Terrains agricoles en pente (**),Potentialité faible,,,,,,,,
+Commune de Zaouiet Kounta,Individuels (*),Standing,,,,,,,,
+Commune de Zaouiet Kounta,Individuels (*),Amélioré,19 950,22 575,12 600,14 490,8 400,9 660,,
+Commune de Zaouiet Kounta,Individuels (*),Economique,13 125,15 015,7 350,8 453,4 200,4 830,,
+Commune de Zaouiet Kounta,Individuels (*),Précaire,5 775,6 615,3 150,3 623,2 625,3 019,,
+Commune de Zaouiet Kounta,Collectifs et Semi- Collectifs (*),Standing,,,,,,,,
+Commune de Zaouiet Kounta,Collectifs et Semi- Collectifs (*),Amélioré,9 450,10 868,8 295,9 539,6 300,7 245,,
+Commune de Zaouiet Kounta,Collectifs et Semi- Collectifs (*),Economique,6 825,7 849,4 725,5 434,3 150,3 623,,
+Commune de Zaouiet Kounta,Collectifs et Semi- Collectifs (*),Précaire,4 200,4 830,3 150,3 623,2 100,2 415,,
+Commune de Zaouiet Kounta,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,20 000,23 000,15 000,17 250,,,,
+Commune de Zaouiet Kounta,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,16 800,19 320,14 700,16 905,9 450,10 868,,
+Commune de Zaouiet Kounta,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,,,,,,,,
+Commune de Zaouiet Kounta,Hangars (*),Situé en zone urbaine,,,,,,,,
+Commune de Zaouiet Kounta,Hangars (*),Situé en zone rurale,,,,,,,,
+Commune de Zaouiet Kounta,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,4 200,4 830,1 995,2 153,1 575,1 649,,
+Commune de Zaouiet Kounta,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,6 300,7 245,2 100,2 258,1 680,1 775,,
+Commune de Zaouiet Kounta,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,3 675,4 200,1 785,1 890,1 365,1 418,,
+Commune de Zaouiet Kounta,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,5 775,6 615,1 890,2 048,1 470,1 523,,
+Commune de Zaouiet Kounta,Terrains Nus (*),Terrain dans l'indivision,,,,,,,,
+Commune de Zaouiet Kounta,Terrains Nus (*),Terrain industriel,,,5 250,6 038,,,,
+Commune de Zaouiet Kounta,Terrains agricoles en plaine(**),Potentialité élevée,,,,,,,,
+Commune de Zaouiet Kounta,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,456 700,525 205,,
+Commune de Zaouiet Kounta,Terrains agricoles en plaine(**),Potentialité faible,,,,,,,,
+Commune de Zaouiet Kounta,Terrains agricoles en pente (**),Potentialité élevée,,,,,,,,
+Commune de Zaouiet Kounta,Terrains agricoles en pente (**),Potentialité moyenne,,,,,,,,
+Commune de Zaouiet Kounta,Terrains agricoles en pente (**),Potentialité faible,,,,,,,,
+Commune de Aoulef,Individuels (*),Standing,,,,,,,,
+Commune de Aoulef,Individuels (*),Amélioré,19 950,22 575,12 600,14 490,8 400,9 660,,
+Commune de Aoulef,Individuels (*),Economique,13 125,15 015,7 350,8 453,4 200,4 830,,
+Commune de Aoulef,Individuels (*),Précaire,5 775,6 615,3 150,3 623,2 625,3 019,,
+Commune de Aoulef,Collectifs et Semi- Collectifs (*),Standing,,,,,,,,
+Commune de Aoulef,Collectifs et Semi- Collectifs (*),Amélioré,9 450,10 868,8 295,9 539,6 300,7 245,,
+Commune de Aoulef,Collectifs et Semi- Collectifs (*),Economique,6 825,7 849,4 725,5 434,3 150,3 623,,
+Commune de Aoulef,Collectifs et Semi- Collectifs (*),Précaire,4 200,4 830,3 150,3 623,2 100,2 415,,
+Commune de Aoulef,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,20 000,23 000,15 000,17 250,,,,
+Commune de Aoulef,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,16 800,19 320,14 700,16 905,9 450,10 868,,
+Commune de Aoulef,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,,,,,,,,
+Commune de Aoulef,Hangars (*),Situé en zone urbaine,,,,,,,,
+Commune de Aoulef,Hangars (*),Situé en zone rurale,,,,,,,,
+Commune de Aoulef,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,4 200,4 830,1 995,2 153,1 575,1 649,,
+Commune de Aoulef,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,6 300,7 245,2 100,2 258,1 680,1 775,,
+Commune de Aoulef,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,3 675,4 200,1 785,1 890,1 365,1 418,,
+Commune de Aoulef,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,5 775,6 615,1 890,2 048,1 470,1 523,,
+Commune de Aoulef,Terrains Nus (*),Terrain dans l'indivision,,,,,,,,
+Commune de Aoulef,Terrains Nus (*),Terrain industriel,,,5 250,6 038,,,,
+Commune de Aoulef,Terrains agricoles en plaine(**),Potentialité élevée,,,,,,,,
+Commune de Aoulef,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,456 700,525 205,,
+Commune de Aoulef,Terrains agricoles en plaine(**),Potentialité faible,,,,,,,,
+Commune de Aoulef,Terrains agricoles en pente (**),Potentialité élevée,,,,,,,,
+Commune de Aoulef,Terrains agricoles en pente (**),Potentialité moyenne,,,,,,,,
+Commune de Aoulef,Terrains agricoles en pente (**),Potentialité faible,,,,,,,,
+Commune de Fenoughil,Individuels (*),Standing,,,,,,,,
+Commune de Fenoughil,Individuels (*),Amélioré,19 950,22 575,12 600,14 490,8 400,9 660,,
+Commune de Fenoughil,Individuels (*),Economique,13 125,15 015,7 350,8 453,4 200,4 830,,
+Commune de Fenoughil,Individuels (*),Précaire,5 775,6 615,3 150,3 623,2 625,3 019,,
+Commune de Fenoughil,Collectifs et Semi- Collectifs (*),Standing,,,,,,,,
+Commune de Fenoughil,Collectifs et Semi- Collectifs (*),Amélioré,9 450,10 868,8 295,9 539,6 300,7 245,,
+Commune de Fenoughil,Collectifs et Semi- Collectifs (*),Economique,6 825,7 849,4 725,5 434,3 150,3 623,,
+Commune de Fenoughil,Collectifs et Semi- Collectifs (*),Précaire,4 200,4 830,3 150,3 623,2 100,2 415,,
+Commune de Fenoughil,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,20 000,23 000,15 000,17 250,,,,
+Commune de Fenoughil,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,16 800,19 320,14 700,16 905,9 450,10 868,,
+Commune de Fenoughil,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,,,,,,,,
+Commune de Fenoughil,Hangars (*),Situé en zone urbaine,,,,,,,,
+Commune de Fenoughil,Hangars (*),Situé en zone rurale,,,,,,,,
+Commune de Fenoughil,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,4 200,4 830,1 995,2 153,1 575,1 649,,
+Commune de Fenoughil,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,6 300,7 245,2 100,2 258,1 680,1 775,,
+Commune de Fenoughil,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,3 675,4 200,1 785,1 890,1 365,1 418,,
+Commune de Fenoughil,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,5 775,6 615,1 890,2 048,1 470,1 523,,
+Commune de Fenoughil,Terrains Nus (*),Terrain dans l'indivision,,,,,,,,
+Commune de Fenoughil,Terrains Nus (*),Terrain industriel,,,5 250,6 038,,,,
+Commune de Fenoughil,Terrains agricoles en plaine(**),Potentialité élevée,,,,,,,,
+Commune de Fenoughil,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,456 700,525 205,,
+Commune de Fenoughil,Terrains agricoles en plaine(**),Potentialité faible,,,,,,,,
+Commune de Fenoughil,Terrains agricoles en pente (**),Potentialité élevée,,,,,,,,
+Commune de Fenoughil,Terrains agricoles en pente (**),Potentialité moyenne,,,,,,,,
+Commune de Fenoughil,Terrains agricoles en pente (**),Potentialité faible,,,,,,,,
+Commune de Tsabit,Individuels (*),Standing,,,,,,,,
+Commune de Tsabit,Individuels (*),Amélioré,19 950,22 575,12 600,14 490,8 400,9 660,,
+Commune de Tsabit,Individuels (*),Economique,13 125,15 015,7 350,8 453,4 200,4 830,,
+Commune de Tsabit,Individuels (*),Précaire,5 775,6 615,3 150,3 623,2 625,3 019,,
+Commune de Tsabit,Collectifs et Semi- Collectifs (*),Standing,,,,,,,,
+Commune de Tsabit,Collectifs et Semi- Collectifs (*),Amélioré,9 450,10 868,8 295,9 539,6 300,7 245,,
+Commune de Tsabit,Collectifs et Semi- Collectifs (*),Economique,6 825,7 849,4 725,5 434,3 150,3 623,,
+Commune de Tsabit,Collectifs et Semi- Collectifs (*),Précaire,4 200,4 830,3 150,3 623,2 100,2 415,,
+Commune de Tsabit,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,20 000,23 000,15 000,17 250,,,,
+Commune de Tsabit,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,16 800,19 320,14 700,16 905,9 450,10 868,,
+Commune de Tsabit,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,,,,,,,,
+Commune de Tsabit,Hangars (*),Situé en zone urbaine,,,,,,,,
+Commune de Tsabit,Hangars (*),Situé en zone rurale,,,,,,,,
+Commune de Tsabit,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,4 200,4 830,1 995,2 153,1 575,1 649,,
+Commune de Tsabit,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,6 300,7 245,2 100,2 258,1 680,1 775,,
+Commune de Tsabit,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,3 675,4 200,1 785,1 890,1 365,1 418,,
+Commune de Tsabit,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,5 775,6 615,1 890,2 048,1 470,1 523,,
+Commune de Tsabit,Terrains Nus (*),Terrain dans l'indivision,,,,,,,,
+Commune de Tsabit,Terrains Nus (*),Terrain industriel,,,5 250,6 038,,,,
+Commune de Tsabit,Terrains agricoles en plaine(**),Potentialité élevée,,,,,,,,
+Commune de Tsabit,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,456 700,525 205,,
+Commune de Tsabit,Terrains agricoles en plaine(**),Potentialité faible,,,,,,,,
+Commune de Tsabit,Terrains agricoles en pente (**),Potentialité élevée,,,,,,,,
+Commune de Tsabit,Terrains agricoles en pente (**),Potentialité moyenne,,,,,,,,
+Commune de Tsabit,Terrains agricoles en pente (**),Potentialité faible,,,,,,,,

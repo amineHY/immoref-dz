@@ -1,0 +1,126 @@
+﻿commune,nature_immeuble,type_immeuble,zone_residentielle_min,zone_residentielle_max,centre_ville_min,centre_ville_max,zone_peripherique_min,zone_peripherique_max,zone_eloignement_min,zone_eloignement_max
+Tamenghasset,Individuels (*),Standing,30 000,35 000,25 500,29 750,21 675,25 288,18 424,21 494
+Tamenghasset,Individuels (*),Amélioré,25 500,29 750,21 675,25 288,18 424,21 494,15 660,18 270
+Tamenghasset,Individuels (*),Economique,21 675,25 288,18 424,21 494,15 660,18 270,13 311,15 530
+Tamenghasset,Individuels (*),Précaire,18 847,21 494,15 660,18 270,13 311,15 530,11 314,13 200
+Tamenghasset,Collectifs et Semi- Collectifs (*),Standing,15 000,20 000,12 750,17 000,10 838,14 450,9 212,12 283
+Tamenghasset,Collectifs et Semi- Collectifs (*),Amélioré,12 750,17 000,10 838,14 450,9 212,12 283,7 830,10 440
+Tamenghasset,Collectifs et Semi- Collectifs (*),Economique,10 838,14 450,9 212,12 283,7 830,10 440,6 656,8 874
+Tamenghasset,Collectifs et Semi- Collectifs (*),Précaire,9 212,12 283,7 830,10 440,6 656,8 874,5 657,7 543
+Tamenghasset,Locaux Commerciaux Locaux à Usage Professionnels (*),Artère hautement commerciale et,35 000,45 000,30 435,39 129,26 464,34 025,23 012,29 586
+Tamenghasset,Locaux Commerciaux Locaux à Usage Professionnels (*),Artère moyennement commerciale,29 750,38 250,25 869,33 260,22 494,28 921,19 560,25 148
+Tamenghasset,Locaux Commerciaux Locaux à Usage Professionnels (*),Artère peu commerciale,25 288,32 513,21 989,28 271,19 120,24 583,16 626,21 376
+Tamenghasset,Hangars (*),Situé en zone urbaine,,,,,,,,
+Tamenghasset,Hangars (*),Situé en zone rurale,,,,,,,,
+Tamenghasset,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,12 000,15 000,10 200,12 750,8 670,10 838,7 370,9 212
+Tamenghasset,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,7 000,9 000,5 950,7 650,5 057,6 503,4 299,5 527
+Tamenghasset,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,5 000,7 000,4 250,5 950,3 612,5 058,3 071,4 299
+Tamenghasset,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,4 250,6 300,3 612,5 355,3 071,4 552,2 610,3 869
+Tamenghasset,Terrains Nus (*),Dans l'indivision,,,,,,,,
+Tamenghasset,Terrains Nus (*),Industriel,,,,,,,,
+Tamenghasset,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,,,,
+Tamenghasset,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,,,,
+Tamenghasset,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,,,,
+Tamenghasset,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,561 000,660 000,476 850,561 000
+Tamenghasset,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,476 850,561 000,405 323,476 850
+Tamenghasset,Terrains Agricoles en Pente (**),Potentialité faible,,,,,405 323,476 850,344 524,405 323
+Tazrouk,Individuels (*),Standing,7 000,9 000,5 950,7 650,5 058,6 503,4 299,5 527
+Tazrouk,Individuels (*),Amélioré,6 086,7 826,5 058,6 503,4 299,5 527,3 654,4 698
+Tazrouk,Individuels (*),Economique,5 293,6 805,4 299,5 527,3 654,4 698,3 106,3 993
+Tazrouk,Individuels (*),Précaire,4 602,5 917,3 654,4 698,3 106,3 993,2 640,3 394
+Tazrouk,Collectifs et Semi- Collectifs (*),Standing,6 885,8 100,5 852,6 885,4 974,5 852,4 228,4 974
+Tazrouk,Collectifs et Semi- Collectifs (*),Amélioré,5 852,6 885,4 974,5 852,4 228,4 974,3 594,4 228
+Tazrouk,Collectifs et Semi- Collectifs (*),Economique,4 974,5 852,4 228,4 974,3 594,4 228,3 055,3 594
+Tazrouk,Collectifs et Semi- Collectifs (*),Précaire,4 228,4 974,3 594,4 228,3 055,3 594,2 597,3 055
+Tazrouk,Locaux Commerciaux Locaux à Usage Professionnels (*),Artère hautement commerciale et,7 000,9 000,6 087,7 826,5 293,6 805,4 602,5 917
+Tazrouk,Locaux Commerciaux Locaux à Usage Professionnels (*),Artère moyennement commerciale,5 950,7 650,5 174,6 652,4 499,5 784,3 912,5 030
+Tazrouk,Locaux Commerciaux Locaux à Usage Professionnels (*),Artère peu commerciale,5 058,6 503,4 398,5 654,3 824,4 917,3 325,4 275
+Tazrouk,Hangars (*),Situé en zone urbaine,,,,,,,,
+Tazrouk,Hangars (*),Situé en zone rurale,,,,,,,,
+Tazrouk,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,600,2 400,522,2 087,454,1 815,394,1 578
+Tazrouk,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,350,1 440,304,1 252,265,1 089,230,947
+Tazrouk,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,250,1 120,217,974,189,847,164,736
+Tazrouk,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,227,1 018,198,885,172,770,149,669
+Tazrouk,Terrains Nus (*),Dans l'indivision,,,,,,,,
+Tazrouk,Terrains Nus (*),Industriel,,,,,,,,
+Tazrouk,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,,,,
+Tazrouk,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,,,,
+Tazrouk,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,,,,
+Tazrouk,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,561 000,660 000,476 850,561 000
+Tazrouk,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,476 850,561 000,414 652,487 826
+Tazrouk,Terrains Agricoles en Pente (**),Potentialité faible,,,,,414 652,487 825,360 567,424 196
+Idelès,Individuels (*),Standing,7 000,9 000,5 950,7 650,5 058,6 503,4 299,5 527
+Idelès,Individuels (*),Amélioré,6 086,7 826,5 058,6 503,4 299,5 527,3 654,4 698
+Idelès,Individuels (*),Economique,5 293,6 805,4 299,5 527,3 654,4 698,3 106,3 993
+Idelès,Individuels (*),Précaire,4 602,5 917,3 654,4 698,3 106,3 993,2 640,3 394
+Idelès,Collectifs et Semi- Collectifs (*),Standing,6 885,8 100,5 852,6 885,4 974,5 852,4 228,4 974
+Idelès,Collectifs et Semi- Collectifs (*),Amélioré,5 852,6 885,4 974,5 852,4 228,4 974,3 594,4 228
+Idelès,Collectifs et Semi- Collectifs (*),Economique,4 974,5 852,4 228,4 974,3 594,4 228,3 055,3 594
+Idelès,Collectifs et Semi- Collectifs (*),Précaire,4 228,4 974,3 594,4 228,3 055,3 594,2 597,3 055
+Idelès,Locaux Commerciaux Locaux à Usage Professionnels (*),Artère hautement commerciale et,7 000,9 000,6 087,7 826,5 293,6 805,4 602,5 917
+Idelès,Locaux Commerciaux Locaux à Usage Professionnels (*),Artère moyennement commerciale,5 950,7 650,5 174,6 652,4 499,5 784,3 912,5 030
+Idelès,Locaux Commerciaux Locaux à Usage Professionnels (*),Artère peu commerciale,5 058,6 503,4 398,5 654,3 824,4 917,3 325,4 275
+Idelès,Hangars (*),Situé en zone urbaine,,,,,,,,
+Idelès,Hangars (*),Situé en zone rurale,,,,,,,,
+Idelès,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,600,2 400,522,2 087,454,1 815,394,1 578
+Idelès,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,350,1 440,304,1 252,265,1 089,230,947
+Idelès,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,250,1 120,217,974,189,847,164,736
+Idelès,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,227,1 018,198,885,172,770,149,669
+Idelès,Terrains Nus (*),Dans l'indivision,,,,,,,,
+Idelès,Terrains Nus (*),Industriel,,,,,,,,
+Idelès,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,,,,
+Idelès,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,,,,
+Idelès,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,,,,
+Idelès,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,561 000,660 000,476 850,561 000
+Idelès,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,476 850,561 000,414 652,487 826
+Idelès,Terrains Agricoles en Pente (**),Potentialité faible,,,,,414 652,487 825,360 567,424 196
+In Amguel,Individuels (*),Standing,7 000,9 000,5 950,7 650,5 058,6 503,4 299,5 527
+In Amguel,Individuels (*),Amélioré,6 086,7 826,5 058,6 503,4 299,5 527,3 654,4 698
+In Amguel,Individuels (*),Economique,5 293,6 805,4 299,5 527,3 654,4 698,3 106,3 993
+In Amguel,Individuels (*),Précaire,4 602,5 917,3 654,4 698,3 106,3 993,2 640,3 394
+In Amguel,Collectifs et Semi- Collectifs (*),Standing,6 885,8 100,5 852,6 885,4 974,5 852,4 228,4 974
+In Amguel,Collectifs et Semi- Collectifs (*),Amélioré,5 852,6 885,4 974,5 852,4 228,4 974,3 594,4 228
+In Amguel,Collectifs et Semi- Collectifs (*),Economique,4 974,5 852,4 228,4 974,3 594,4 228,3 055,3 594
+In Amguel,Collectifs et Semi- Collectifs (*),Précaire,4 228,4 974,3 594,4 228,3 055,3 594,2 597,3 055
+In Amguel,Locaux Commerciaux Locaux à Usage Professionnels (*),Artère hautement commerciale et,7 000,9 000,6 087,7 826,5 293,6 805,4 602,5 917
+In Amguel,Locaux Commerciaux Locaux à Usage Professionnels (*),Artère moyennement commerciale,5 950,7 650,5 174,6 652,4 499,5 784,3 912,5 030
+In Amguel,Locaux Commerciaux Locaux à Usage Professionnels (*),Artère peu commerciale,5 058,6 503,4 398,5 654,3 824,4 917,3 325,4 275
+In Amguel,Hangars (*),Situé en zone urbaine,,,,,,,,
+In Amguel,Hangars (*),Situé en zone rurale,,,,,,,,
+In Amguel,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,600,2 400,522,2 087,454,1 815,394,1 578
+In Amguel,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,350,1 440,304,1 252,265,1 089,230,947
+In Amguel,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,250,1 120,217,974,189,847,164,736
+In Amguel,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,227,1 018,198,885,172,770,149,669
+In Amguel,Terrains Nus (*),Dans l'indivision,,,,,,,,
+In Amguel,Terrains Nus (*),Industriel,,,,,,,,
+In Amguel,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,,,,
+In Amguel,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,,,,
+In Amguel,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,,,,
+In Amguel,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,561 000,660 000,476 850,561 000
+In Amguel,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,476 850,561 000,414 652,487 826
+In Amguel,Terrains Agricoles en Pente (**),Potentialité faible,,,,,414 652,487 825,360 567,424 196
+Abalessa,Individuels (*),Standing,7 000,9 000,5 950,7 650,5 058,6 503,4 299,5 527
+Abalessa,Individuels (*),Amélioré,6 086,7 826,5 058,6 503,4 299,5 527,3 654,4 698
+Abalessa,Individuels (*),Economique,5 293,6 805,4 299,5 527,3 654,4 698,3 106,3 993
+Abalessa,Individuels (*),Précaire,4 602,5 917,3 654,4 698,3 106,3 993,2 640,3 394
+Abalessa,Collectifs et Semi- Collectifs (*),Standing,6 885,8 100,5 852,6 885,4 974,5 852,4 228,4 974
+Abalessa,Collectifs et Semi- Collectifs (*),Amélioré,5 852,6 885,4 974,5 852,4 228,4 974,3 594,4 228
+Abalessa,Collectifs et Semi- Collectifs (*),Economique,4 974,5 852,4 228,4 974,3 594,4 228,3 055,3 594
+Abalessa,Collectifs et Semi- Collectifs (*),Précaire,4 228,4 974,3 594,4 228,3 055,3 594,2 597,3 055
+Abalessa,Locaux Commerciaux Locaux à Usage Professionnels (*),Artère hautement commerciale et,7 000,9 000,6 087,7 826,5 293,6 805,4 602,5 917
+Abalessa,Locaux Commerciaux Locaux à Usage Professionnels (*),Artère moyennement commerciale,5 950,7 650,5 174,6 652,4 499,5 784,3 912,5 030
+Abalessa,Locaux Commerciaux Locaux à Usage Professionnels (*),Artère peu commerciale,5 058,6 503,4 398,5 654,3 824,4 917,3 325,4 275
+Abalessa,Hangars (*),Situé en zone urbaine,,,,,,,,
+Abalessa,Hangars (*),Situé en zone rurale,,,,,,,,
+Abalessa,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,600,2 400,522,2 087,454,1 815,394,1 578
+Abalessa,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,350,1 440,304,1 252,265,1 089,230,947
+Abalessa,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,250,1 120,217,974,189,847,164,736
+Abalessa,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,227,1 018,198,885,172,770,149,669
+Abalessa,Terrains Nus (*),Dans l'indivision,,,,,,,,
+Abalessa,Terrains Nus (*),Industriel,,,,,,,,
+Abalessa,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,,,,
+Abalessa,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,,,,
+Abalessa,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,,,,
+Abalessa,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,561 000,660 000,476 850,561 000
+Abalessa,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,476 850,561 000,414 652,487 826
+Abalessa,Terrains Agricoles en Pente (**),Potentialité faible,,,,,414 652,487 825,360 567,424 196

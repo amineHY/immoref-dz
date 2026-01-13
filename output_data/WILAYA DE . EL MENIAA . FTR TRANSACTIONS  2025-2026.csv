@@ -1,0 +1,76 @@
+﻿commune,nature_immeuble,type_immeuble,zone_residentielle_min,zone_residentielle_max,centre_ville_min,centre_ville_max,zone_peripherique_min,zone_peripherique_max,zone_eloignement_min,zone_eloignement_max
+Commune de El Meniaa,Individuels (*),Standing,,,18 000,25 000,13 000,16 000,,
+Commune de El Meniaa,Individuels (*),Amélioré,,,15 000,17 000,11 000,14 000,10 000,11 000
+Commune de El Meniaa,Individuels (*),Economique,,,12 000,14 000,9 000,10 350,8 000,9 000
+Commune de El Meniaa,Individuels (*),Précaire,,,9 000,11 000,7 000,8 000,6 000,7 000
+Commune de El Meniaa,Collectifs et Semi- Collectifs (*),Standing,,,17 400,20 000,14 000,16 000,,
+Commune de El Meniaa,Collectifs et Semi- Collectifs (*),Amélioré,,,15 000,18 000,11 000,14 000,,
+Commune de El Meniaa,Collectifs et Semi- Collectifs (*),Economique,,,12 000,14 000,9 000,11 000,8 000,9 000
+Commune de El Meniaa,Collectifs et Semi- Collectifs (*),Précaire,,,9 000,11 000,7 000,8 000,6 000,7 000
+Commune de El Meniaa,Locaux Commerciaux locaux à usage professionnels (*),Artère hautement commerciale,,,52 000,60 000,20 000,30 000,,
+Commune de El Meniaa,Locaux Commerciaux locaux à usage professionnels (*),Artère moyennement commerciale,,,39 000,45 000,20 000,24 000,17 000,20 000
+Commune de El Meniaa,Locaux Commerciaux locaux à usage professionnels (*),Artère peu commerciale,,,26 000,30 000,16 000,19 000,10 000,11 500
+Commune de El Meniaa,Hangars (*),Situé en zone urbaine,,,20 000,25 000,15 000,17 000,,
+Commune de El Meniaa,Hangars (*),Situé en zone rurale,,,,,,,10 000,1 200
+Commune de El Meniaa,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,,,7 000,8 000,4 000,5 000,700,800
+Commune de El Meniaa,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,,,6 000,7 000,3 000,4 000,400,460
+Commune de El Meniaa,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,,,5 000,6 000,2 000,2 500,350,400
+Commune de El Meniaa,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,,,4 500,5 000,1 500,2 000,280,325
+Commune de El Meniaa,Terrains Nus (*),Terrain dans l'indivision,,,3 000,4 000,1 000,1 500,,
+Commune de El Meniaa,Terrains Nus (*),Terrain industriel,,,,,1 000,1 200,260,300
+Commune de El Meniaa,Terrains agricoles en plaine(**),Potentialité élevée,,,,,,,,
+Commune de El Meniaa,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,,,,
+Commune de El Meniaa,Terrains agricoles en plaine(**),Potentialité faible,,,,,300 000,350 000,200 000,230 000
+Commune de El Meniaa,Terrains agricoles pente (**),Potentialité élevée,,,,,,,,
+Commune de El Meniaa,Terrains agricoles pente (**),Potentialité moyenne,,,,,,,,
+Commune de El Meniaa,Terrains agricoles pente (**),Potentialité faible,,,,,200 000,230 000,100 000,120 000
+Commune de Hassi Gara,Individuels (*),Standing,,,18 000,21 000,13 000,15 000,,
+Commune de Hassi Gara,Individuels (*),Amélioré,,,15 000,17 000,11 000,12 650,10 000,11 000
+Commune de Hassi Gara,Individuels (*),Economique,,,12 000,10 500,9 000,10 350,8 000,9 000
+Commune de Hassi Gara,Individuels (*),Précaire,,,9 000,11 000,7 000,8 000,6 000,7 000
+Commune de Hassi Gara,Collectifs et Semi- Collectifs (*),Standing,,,17 400,20 000,,,,
+Commune de Hassi Gara,Collectifs et Semi- Collectifs (*),Amélioré,,,15 000,17 000,11 000,12 650,,
+Commune de Hassi Gara,Collectifs et Semi- Collectifs (*),Economique,,,12 000,13 800,9 000,10 350,8 000,9 000
+Commune de Hassi Gara,Collectifs et Semi- Collectifs (*),Précaire,,,9 000,10 350,7 000,8 000,6 000,7 000
+Commune de Hassi Gara,Locaux Commerciaux locaux à usage professionnels (*),Artère hautement commerciale,,,52 000,60 000,,,,
+Commune de Hassi Gara,Locaux Commerciaux locaux à usage professionnels (*),Artère moyennement commerciale,,,39 000,45 000,20 000,24 000,17 000,20 000
+Commune de Hassi Gara,Locaux Commerciaux locaux à usage professionnels (*),Artère peu commerciale,,,26 000,30 000,16 000,19 000,10 000,11 500
+Commune de Hassi Gara,Hangars (*),Situé en zone urbaine,,,,,10 000,12 000,,
+Commune de Hassi Gara,Hangars (*),Situé en zone rurale,,,,,,,7 000,9 000
+Commune de Hassi Gara,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,,,6 100,7 000,3 000,3 500,700,800
+Commune de Hassi Gara,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,,,6 000,6 900,2 000,2 300,400,460
+Commune de Hassi Gara,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,,,5 000,5 800,1 700,2 000,350,400
+Commune de Hassi Gara,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,,,4 200,4 830,1 400,1 610,280,325
+Commune de Hassi Gara,Terrains Nus (*),Terrain dans l'indivision,,,,,,,,
+Commune de Hassi Gara,Terrains Nus (*),Terrain industriel,,,,,1 000,1 200,260,300
+Commune de Hassi Gara,Terrains agricoles en plaine(**),Potentialité élevée,,,,,,,,
+Commune de Hassi Gara,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,,,,
+Commune de Hassi Gara,Terrains agricoles en plaine(**),Potentialité faible,,,,,300 000,350 000,200 000,230 000
+Commune de Hassi Gara,Terrains agricoles pente (**),Potentialité élevée,,,,,,,,
+Commune de Hassi Gara,Terrains agricoles pente (**),Potentialité moyenne,,,,,,,,
+Commune de Hassi Gara,Terrains agricoles pente (**),Potentialité faible,,,,,200 000,230 000,100 000,120 000
+Commune de HASSI LEFHEL,Individuels (*),Standing,,,,,,,,
+Commune de HASSI LEFHEL,Individuels (*),Amélioré,,8 700,10 000,7 000,8 000,,,
+Commune de HASSI LEFHEL,Individuels (*),Economique,,7 000,8 000,5 000,6 000,4 500,5 000,
+Commune de HASSI LEFHEL,Individuels (*),Précaire,,5 000,6 000,4 000,4 600,3 500,4 000,
+Commune de HASSI LEFHEL,Collectifs et Semi- Collectifs (*),Standing,,,,,,,,
+Commune de HASSI LEFHEL,Collectifs et Semi- Collectifs (*),Amélioré,,8 700,10 000,7 000,8 000,,,
+Commune de HASSI LEFHEL,Collectifs et Semi- Collectifs (*),Economique,,7 000,8 000,5 000,6 000,4 500,5 000,
+Commune de HASSI LEFHEL,Collectifs et Semi- Collectifs (*),Précaire,,5 000,6 000,4 000,4 600,3 500,4 000,
+Commune de HASSI LEFHEL,Locaux Commerciaux locaux à usage professionnels (*),Artère hautement commerciale,,,,,,,,
+Commune de HASSI LEFHEL,Locaux Commerciaux locaux à usage professionnels (*),Artère moyennement commerciale,,26 000,30 000,,,,,
+Commune de HASSI LEFHEL,Locaux Commerciaux locaux à usage professionnels (*),Artère peu commerciale,,15 000,17 250,11 000,12 000,8 000,9 000,
+Commune de HASSI LEFHEL,Hangars (*),Situé en zone urbaine,,,,10 000,12 000,,,
+Commune de HASSI LEFHEL,Hangars (*),Situé en zone rurale,,,,,,7 000,9 000,
+Commune de HASSI LEFHEL,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,,1 740,2 000,870,1 000,440,500,
+Commune de HASSI LEFHEL,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,,1 000,1 150,700,805,200,230,
+Commune de HASSI LEFHEL,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,,800,920,600,700,120,140,
+Commune de HASSI LEFHEL,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,,700,805,490,565,140,165,
+Commune de HASSI LEFHEL,Terrains Nus (*),Terrain dans l'indivision,,,,,,,,
+Commune de HASSI LEFHEL,Terrains Nus (*),Terrain industriel,,,,,,,,
+Commune de HASSI LEFHEL,Terrains agricoles en plaine(**),Potentialité élevée,,,,,,,,
+Commune de HASSI LEFHEL,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,,,,
+Commune de HASSI LEFHEL,Terrains agricoles en plaine(**),Potentialité faible,,,,300 000,350 000,200 000,230 000,
+Commune de HASSI LEFHEL,Terrains agricoles pente (**),Potentialité élevée,,,,,,,,
+Commune de HASSI LEFHEL,Terrains agricoles pente (**),Potentialité moyenne,,,,,,,,
+Commune de HASSI LEFHEL,Terrains agricoles pente (**),Potentialité faible,,,,200 000,230 000,100 000,120 000,

@@ -1,0 +1,51 @@
+﻿commune,nature_immeuble,type_immeuble,zone_residentielle_min,zone_residentielle_max,centre_ville_min,centre_ville_max,zone_peripherique_min,zone_peripherique_max,zone_eloignement_min,zone_eloignement_max
+Unknown,Individuels(*),Standing,,,,,,,,
+Unknown,Individuels(*),Amélioré,,,27 000,31 050,15 000,17 250,12 000,13 800
+Unknown,Individuels(*),Economique,,,20 000,23 000,9 200,10 580,7 200,8 280
+Unknown,Individuels(*),Précaire,,,15 000,17 250,4 500,5 175,3 000,3 450
+Unknown,Collectifs et Semi- Collectifs(*),Standing,,,,,,,,
+Unknown,Collectifs et Semi- Collectifs(*),Amélioré,,,13 000,14 950,10 000,11 500,8 000,9 200
+Unknown,Collectifs et Semi- Collectifs(*),Economique,,,10 000,11 500,7 000,8 050,4 000,4 600
+Unknown,Collectifs et Semi- Collectifs(*),Précaire,,,5 000,5 750,4 000,4 600,3 500,4 025
+Unknown,Locaux Commerciaux (*),Artère hautement commerciale,,,,,,,,
+Unknown,Locaux Commerciaux (*),Artère moyennement commerciale,,,31 000,35 650,16 000,18 400,12 000,13 800
+Unknown,Locaux Commerciaux (*),Artère peu commerciale,,,,,,,,
+Unknown,Hangars(*),En zone urbaine,,,,,,,,
+Unknown,Hangars(*),En zone rurale,,,,,,,,
+Unknown,Terrains Nus(*),Pleine propriété deux (02) façades avec raccordements,,,13 000,14 950,5 000,5 750,2 000,2 300
+Unknown,Terrains Nus(*),Pleine propriété une (01) façade avec raccordements,,,12 000,13 800,4 500,5 175,1 800,2 070
+Unknown,Terrains Nus(*),Pleine propriété deux (02) façades sans raccordements,,,12 800,14 720,4 800,5 520,1 800,2 070
+Unknown,Terrains Nus(*),Pleine propriété une (01) façade sans raccordements,,,11 800,13 570,4 300,4 945,1 600,1 840
+Unknown,Terrains Nus(*),Terrain dans l'indivision,,,,,,,,
+Unknown,Terrains Nus(*),Industriel,,,,,5 000,5 750,,
+Unknown,Terrains agricoles,Potentialité élevée,,,,,,,,
+Unknown,en plaine(**),Potentialité moyenne,,,,,,,434 280,500 000
+Unknown,en plaine(**),Potentialité faible,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité moyenne,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité faible,,,,,,,,
+Unknown,Nature de l'Immeuble,Standing,,,,,,,,
+Unknown,Nature de l'Immeuble,Amélioré,,,12 000,13 800,8 000,9 200,5 000,5 750
+Unknown,Nature de l'Immeuble,Economique,,,8 000,9 200,3 000,3 450,2 000,2 300
+Unknown,Nature de l'Immeuble,Précaire,,,5 000,5 750,2 000,2 300,1 500,1 725
+Unknown,Collectifs et Semi- Collectifs (*),Standing,,,,,,,,
+Unknown,Collectifs et Semi- Collectifs (*),Amélioré,,,8 000,9 200,4 000,4 600,3 000,3 450
+Unknown,Collectifs et Semi- Collectifs (*),Economique,,,5 000,5 750,2 800,3 220,2 000,2 300
+Unknown,Collectifs et Semi- Collectifs (*),Précaire,,,4 000,4 600,2 500,2 875,1 800,2 070
+Unknown,Collectifs et Semi- Collectifs (*),Artère hautement commerciale,,,,,,,,
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,,,13 500,15 525,6 000,6 900,3 000,3 450
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,,,,,,,,
+Unknown,Hangars (*),Situé en zone urbaine,,,,,,,,
+Unknown,Hangars (*),Situé en zone rurale,,,,,,,,
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,,,4 500,5 175,1 700,1 955,1 500,1 725
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,,,4 000,4 600,1 600,1 840,1 400,1 610
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,,,3 500,4 025,1 500,1 725,1 500,1 725
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,,,3 000,3 450,1 400,1 610,1 400,1 610
+Unknown,Terrains Nus (*),Terrain dans l'indivision,,,,,,,,
+Unknown,Terrains Nus (*),Terrain industriel,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,,,434 280,500 000
+Unknown,Terrains agricoles en plaine(**),Potentialité faible,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité moyenne,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité faible,,,,,,,,

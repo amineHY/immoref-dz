@@ -1,0 +1,1030 @@
+﻿commune,nature_immeuble,type_immeuble,zone_residentielle_min,zone_residentielle_max,centre_ville_min,centre_ville_max,zone_peripherique_min,zone_peripherique_max,zone_eloignement_min,zone_eloignement_max
+Commune de Tiaret,Nature de l'Immeuble,Standing,86 700,102 000,78 894,92 817,67 060,78 894,57 001,67 060
+Commune de Tiaret,Nature de l'Immeuble,Amélioré,73 695,86 700,67 060,78 894,57 001,67 060,48 451,57 001
+Commune de Tiaret,Individuels (*),Economique,62 641,73 695,57 001,67 060,48 451,57 001,41 183,48 451
+Commune de Tiaret,Individuels (*),Précaire,53 245,62 641,48 451,57 001,41 183,48 451,35 006,41 183
+Commune de Tiaret,Collectifs et Semi- Collectifs (*),Standing,74 735,87 923,67 941,79 930,57 750,67 941,49 088,57 750
+Commune de Tiaret,Collectifs et Semi- Collectifs (*),Amélioré,63 524,74 735,57 749,67 941,49 087,57 750,41 724,49 088
+Commune de Tiaret,Collectifs et Semi- Collectifs (*),Economique,53 996,63 524,49 087,57 749,41 724,49 087,35 466,41 724
+Commune de Tiaret,Collectifs et Semi- Collectifs (*),Précaire,45 896,53 996,41 724,49 087,35 466,41 724,30 146,35 466
+Commune de Tiaret,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,168 300,198 000,153 000,180 000,130 050,153 000,110 543,130 050
+Commune de Tiaret,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,143 055,168 300,130 050,153 000,110 543,130 050,93 961,110 543
+Commune de Tiaret,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,121 597,143 055,110 543,130 050,93 961,110 543,79 867,93 961
+Commune de Tiaret,Hangars (*),Situé en zone urbaine,110 962,130 543,94 318,110 962,80 170,94 318,80 170,94 318
+Commune de Tiaret,Hangars (*),Situé en zone rurale,94 317,110 962,80 170,94 318,68 145,80 170,68 145,80 170
+Commune de Tiaret,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,52 756,62 066,44 843,52 756,38 117,44 843,32 399,38 117
+Commune de Tiaret,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,44 843,52 756,38 117,44 843,32 399,38 117,29 377,34 561
+Commune de Tiaret,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,47 107,55 420,40 041,47 107,34 035,40 041,28 930,34 035
+Commune de Tiaret,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,40 041,47 107,34 035,40 041,28 930,34 035,24 591,28 930
+Commune de Tiaret,Terrains Nus (*),Terrain dans l'indivision,36 975,43 500,31 429,36 975,26 715,31 429,22 708,26 715
+Commune de Tiaret,Terrains Nus (*),Terrain industriel,33 632,39 567,30 575,35 970,25 989,30 575,22 091,25 989
+Commune de Tiaret,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Tiaret,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Tiaret,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Tiaret,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815 1 064 893
+Commune de Tiaret,Terrains agricoles en pente (**),Potentialité moyenne Potentialité faible,,,,,1 062 500 901 000,1 250 000 1 060 000,905 159 769 385,905 159
+Commune de Sougueur,Individuels (*),Standing,60 350,71 000,51 298,60 350,43 603,51 298,37 063,43 603
+Commune de Sougueur,Individuels (*),Amélioré,51 298,60 350,43 603,51 298,37 063,43 603,31 503,37 063
+Commune de Sougueur,Individuels (*),Economique,43 603,51 298,37 062,43 603,31 503,37 063,26 778,31 503
+Commune de Sougueur,Individuels (*),Précaire,37 062,43 603,31 503,37 062,26 778,31 503,22 761,26 778
+Commune de Sougueur,Collectifs et Semi- Collectifs (*),Standing,54 449,64 058,46 282,54 449,39 340,46 282,33 439,39 340
+Commune de Sougueur,Collectifs et Semi- Collectifs (*),Amélioré,46 282,54 449,39 339,46 282,33 439,39 340,28 423,33 439
+Commune de Sougueur,Collectifs et Semi- Collectifs (*),Economique,39 340,46 282,33 438,39 339,28 423,33 439,24 160,28 423
+Commune de Sougueur,Collectifs et Semi- Collectifs (*),Précaire,33 439,39 340,28 423,33 438,24 159,28 423,20 536,24 160
+Commune de Sougueur,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,113 085,133 041,96 122,113 085,81 704,96 122,69 448,81 704
+Commune de Sougueur,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,96 122,113 085,81 704,96 122,69 448,81 704,59 031,69 448
+Commune de Sougueur,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,81 704,96 122,69 448,81 704,59 031,69 448,50 176,59 031
+Commune de Sougueur,Hangars (*),Situé en zone urbaine,72 679,85 505,61 777,72 679,52 510,61 777,44 634,52 510
+Commune de Sougueur,Hangars (*),Situé en zone rurale,61 777,72 679,52 511,61 777,44 634,52 510,37 938,44 634
+Commune de Sougueur,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,40 766,47 960,34 651,40 766,29 453,34 651,25 035,29 453
+Commune de Sougueur,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,34 651,40 766,29 453,34 651,25 035,29 453,21 280,25 035
+Commune de Sougueur,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,38 913,45 780,33 076,38 913,28 115,33 076,23 898,28 115
+Commune de Sougueur,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,33 076,38 913,28 115,33 076,23 898,28 115,20 313,23 898
+Commune de Sougueur,Terrains Nus (*),Terrain dans l'indivision,30 133,35 450,25 613,30 133,21 771,25 613,18 505,21 771
+Commune de Sougueur,Terrains Nus (*),Terrain industriel,24 650,29 000,20 953,24 650,17 810,20 953,15 139,17 810
+Commune de Sougueur,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Sougueur,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Sougueur,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Sougueur,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Sougueur,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Sougueur,Terrains agricoles en pente (**),Potentialité faible,,,,,901 000,1 060 000,769 385,905 159
+Commune de Mahdia,Individuels (*),Standing,60 350,71 000,51 298,60 350,43 603,51 298,37 063,43 603
+Commune de Mahdia,Individuels (*),Amélioré,51 298,60 350,43 603,51 298,37 063,43 603,31 503,37 063
+Commune de Mahdia,Individuels (*),Economique,43 603,51 298,37 062,43 603,31 503,37 063,26 778,31 503
+Commune de Mahdia,Individuels (*),Précaire,37 062,43 603,31 503,37 062,26 778,31 503,22 761,26 778
+Commune de Mahdia,Collectifs et Semi- Collectifs (*),Standing,54 449,64 058,46 282,54 449,39 340,46 282,33 439,39 340
+Commune de Mahdia,Collectifs et Semi- Collectifs (*),Amélioré,46 282,54 449,39 339,46 282,33 439,39 340,28 423,33 439
+Commune de Mahdia,Collectifs et Semi- Collectifs (*),Economique,39 340,46 282,33 438,39 339,28 423,33 439,24 160,28 423
+Commune de Mahdia,Collectifs et Semi- Collectifs (*),Précaire,33 439,39 340,28 423,33 438,24 159,28 423,20 536,24 160
+Commune de Mahdia,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,113 085,133 041,96 122,113 085,81 704,96 122,69 448,81 704
+Commune de Mahdia,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,96 122,113 085,81 704,96 122,69 448,81 704,59 031,69 448
+Commune de Mahdia,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,81 704,96 122,69 448,81 704,59 031,69 448,50 176,59 031
+Commune de Mahdia,Hangars (*),Situé en zone urbaine,72 679,85 505,61 777,72 679,52 510,61 777,44 634,52 510
+Commune de Mahdia,Hangars (*),Situé en zone rurale,61 777,72 679,52 511,61 777,44 634,52 510,37 938,44 634
+Commune de Mahdia,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,40 766,47 960,34 651,40 766,29 453,34 651,25 035,29 453
+Commune de Mahdia,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,34 651,40 766,29 453,34 651,25 035,29 453,21 280,25 035
+Commune de Mahdia,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,38 913,45 780,33 076,38 913,28 115,33 076,23 898,28 115
+Commune de Mahdia,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,33 076,38 913,28 115,33 076,23 898,28 115,20 313,23 898
+Commune de Mahdia,Terrains Nus (*),Terrain dans l'indivision,30 133,35 450,25 613,30 133,21 771,25 613,18 505,21 771
+Commune de Mahdia,Terrains Nus (*),Terrain industriel,24 650,29 000,20 953,24 650,17 810,20 953,15 139,17 810
+Commune de Mahdia,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Mahdia,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Mahdia,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Mahdia,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Mahdia,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Mahdia,Terrains agricoles en pente (**),Potentialité faible,,,,,901 000,1 060 000,769 385,905 159
+Commune de Rahouia,Individuels (*),Standing,60 350,71 000,51 298,60 350,43 603,51 298,37 063,43 603
+Commune de Rahouia,Individuels (*),Amélioré,51 298,60 350,43 603,51 298,37 063,43 603,31 503,37 063
+Commune de Rahouia,Individuels (*),Economique,43 603,51 298,37 062,43 603,31 503,37 063,26 778,31 503
+Commune de Rahouia,Individuels (*),Précaire,37 062,43 603,31 503,37 062,26 778,31 503,22 761,26 778
+Commune de Rahouia,Collectifs et Semi- Collectifs (*),Standing,54 449,64 058,46 282,54 449,39 340,46 282,33 439,39 340
+Commune de Rahouia,Collectifs et Semi- Collectifs (*),Amélioré,46 282,54 449,39 339,46 282,33 439,39 340,28 423,33 439
+Commune de Rahouia,Collectifs et Semi- Collectifs (*),Economique,39 340,46 282,33 438,39 339,28 423,33 439,24 160,28 423
+Commune de Rahouia,Collectifs et Semi- Collectifs (*),Précaire,33 439,39 340,28 423,33 438,24 159,28 423,20 536,24 160
+Commune de Rahouia,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,113 085,133 041,96 122,113 085,81 704,96 122,69 448,81 704
+Commune de Rahouia,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,96 122,113 085,81 704,96 122,69 448,81 704,59 031,69 448
+Commune de Rahouia,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,81 704,96 122,69 448,81 704,59 031,69 448,50 176,59 031
+Commune de Rahouia,Hangars (*),Situé en zone urbaine,72 679,85 505,61 777,72 679,52 510,61 777,44 634,52 510
+Commune de Rahouia,Hangars (*),Situé en zone rurale,61 777,72 679,52 511,61 777,44 634,52 510,37 938,44 634
+Commune de Rahouia,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,40 766,47 960,34 651,40 766,29 453,34 651,25 035,29 453
+Commune de Rahouia,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,34 651,40 766,29 453,34 651,25 035,29 453,21 280,25 035
+Commune de Rahouia,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,38 913,45 780,33 076,38 913,28 115,33 076,23 898,28 115
+Commune de Rahouia,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,33 076,38 913,28 115,33 076,23 898,28 115,20 313,23 898
+Commune de Rahouia,Terrains Nus (*),Terrain dans l'indivision,30 133,35 450,25 613,30 133,21 771,25 613,18 505,21 771
+Commune de Rahouia,Terrains Nus (*),Terrain industriel,24 650,29 000,20 953,24 650,17 810,20 953,15 139,17 810
+Commune de Rahouia,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Rahouia,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Rahouia,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Rahouia,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Rahouia,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Rahouia,Terrains agricoles en pente (**),Potentialité faible,,,,,901 000,1 060 000,769 385,905 159
+Commune de Frenda,Individuels (*),Standing,60 350,71 000,51 298,60 350,43 603,51 298,37 063,43 603
+Commune de Frenda,Individuels (*),Amélioré,51 298,60 350,43 603,51 298,37 063,43 603,31 503,37 063
+Commune de Frenda,Individuels (*),Economique,43 603,51 298,37 062,43 603,31 503,37 063,26 778,31 503
+Commune de Frenda,Individuels (*),Précaire,37 062,43 603,31 503,37 062,26 778,31 503,22 761,26 778
+Commune de Frenda,Collectifs et Semi- Collectifs (*),Standing,54 449,64 058,46 282,54 449,39 340,46 282,33 439,39 340
+Commune de Frenda,Collectifs et Semi- Collectifs (*),Amélioré,46 282,54 449,39 339,46 282,33 439,39 340,28 423,33 439
+Commune de Frenda,Collectifs et Semi- Collectifs (*),Economique,39 340,46 282,33 438,39 339,28 423,33 439,24 160,28 423
+Commune de Frenda,Collectifs et Semi- Collectifs (*),Précaire,33 439,39 340,28 423,33 438,24 159,28 423,20 536,24 160
+Commune de Frenda,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,113 085,133 041,96 122,113 085,81 704,96 122,69 448,81 704
+Commune de Frenda,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,96 122,113 085,81 704,96 122,69 448,81 704,59 031,69 448
+Commune de Frenda,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,81 704,96 122,69 448,81 704,59 031,69 448,50 176,59 031
+Commune de Frenda,Hangars (*),Situé en zone urbaine,72 679,85 505,61 777,72 679,52 510,61 777,44 634,52 510
+Commune de Frenda,Hangars (*),Situé en zone rurale,61 777,72 679,52 511,61 777,44 634,52 510,37 938,44 634
+Commune de Frenda,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,40 766,47 960,34 651,40 766,29 453,34 651,25 035,29 453
+Commune de Frenda,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,34 651,40 766,29 453,34 651,25 035,29 453,21 280,25 035
+Commune de Frenda,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,38 913,45 780,33 076,38 913,28 115,33 076,23 898,28 115
+Commune de Frenda,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,33 076,38 913,28 115,33 076,23 898,28 115,20 313,23 898
+Commune de Frenda,Terrains Nus (*),Terrain dans l'indivision,30 133,35 450,25 613,30 133,21 771,25 613,18 505,21 771
+Commune de Frenda,Terrains Nus (*),Terrain industriel,24 650,29 000,20 953,24 650,17 810,20 953,15 139,17 810
+Commune de Frenda,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Frenda,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Frenda,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Frenda,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Frenda,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Frenda,Terrains agricoles en pente (**),Potentialité faible,,,,,901 000,1 060 000,769 385,905 159
+Commune de Dahmouni,Individuels (*),Standing,60 350,71 000,51 298,60 350,43 603,51 298,37 063,43 603
+Commune de Dahmouni,Individuels (*),Amélioré,51 298,60 350,43 603,51 298,37 063,43 603,31 503,37 063
+Commune de Dahmouni,Individuels (*),Economique,43 603,51 298,37 062,43 603,31 503,37 063,26 778,31 503
+Commune de Dahmouni,Individuels (*),Précaire,37 062,43 603,31 503,37 062,26 778,31 503,22 761,26 778
+Commune de Dahmouni,Collectifs et Semi- Collectifs (*),Standing,54 449,64 058,46 282,54 449,39 340,46 282,33 439,39 340
+Commune de Dahmouni,Collectifs et Semi- Collectifs (*),Amélioré,46 282,54 449,39 339,46 282,33 439,39 340,28 423,33 439
+Commune de Dahmouni,Collectifs et Semi- Collectifs (*),Economique,39 340,46 282,33 438,39 339,28 423,33 439,24 160,28 423
+Commune de Dahmouni,Collectifs et Semi- Collectifs (*),Précaire,33 439,39 340,28 423,33 438,24 159,28 423,20 536,24 160
+Commune de Dahmouni,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,113 085,133 041,96 122,113 085,81 704,96 122,69 448,81 704
+Commune de Dahmouni,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,96 122,113 085,81 704,96 122,69 448,81 704,59 031,69 448
+Commune de Dahmouni,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,81 704,96 122,69 448,81 704,59 031,69 448,50 176,59 031
+Commune de Dahmouni,Hangars (*),Situé en zone urbaine,72 679,85 505,61 777,72 679,52 510,61 777,44 634,52 510
+Commune de Dahmouni,Hangars (*),Situé en zone rurale,61 777,72 679,52 511,61 777,44 634,52 510,37 938,44 634
+Commune de Dahmouni,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,40 766,47 960,34 651,40 766,29 453,34 651,25 035,29 453
+Commune de Dahmouni,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,34 651,40 766,29 453,34 651,25 035,29 453,21 280,25 035
+Commune de Dahmouni,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,38 913,45 780,33 076,38 913,28 115,33 076,23 898,28 115
+Commune de Dahmouni,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,33 076,38 913,28 115,33 076,23 898,28 115,20 313,23 898
+Commune de Dahmouni,Terrains Nus (*),Terrain dans l'indivision,30 133,35 450,25 613,30 133,21 771,25 613,18 505,21 771
+Commune de Dahmouni,Terrains Nus (*),Terrain industriel,24 650,29 000,20 953,24 650,17 810,20 953,15 139,17 810
+Commune de Dahmouni,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Dahmouni,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Dahmouni,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Dahmouni,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Dahmouni,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Dahmouni,Terrains agricoles en pente (**),Potentialité faible,,,,,901 000,1 060 000,769 385,905 159
+Commune de Ain Deheb,Individuels (*),Standing,46 169,54 317,39 244,46 169,33 357,39 244,28 353,33 357
+Commune de Ain Deheb,Individuels (*),Amélioré,39 244,46 169,33 357,39 244,28 354,33 357,24 100,28 353
+Commune de Ain Deheb,Individuels (*),Economique,33 357,39 244,28 354,33 357,24 101,28 354,20 485,24 100
+Commune de Ain Deheb,Individuels (*),Précaire,28 354,33 357,24 101,28 354,20 486,24 101,17 413,20 485
+Commune de Ain Deheb,Collectifs et Semi- Collectifs (*),Standing,41 654,49 005,35 406,41 654,30 095,35 406,25 581,30 095
+Commune de Ain Deheb,Collectifs et Semi- Collectifs (*),Amélioré,35 406,41 654,30 095,35 406,25 581,30 095,21 744,25 581
+Commune de Ain Deheb,Collectifs et Semi- Collectifs (*),Economique,30 095,35 406,25 581,30 095,21 744,25 581,18 482,21 744
+Commune de Ain Deheb,Collectifs et Semi- Collectifs (*),Précaire,25 581,30 095,21 744,25 581,18 482,21 744,15 710,18 482
+Commune de Ain Deheb,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,86 510,101 777,73 534,86 510,62 504,73 534,53 128,62 504
+Commune de Ain Deheb,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,73 534,86 510,62 503,73 534,53 128,62 503,45 159,53 128
+Commune de Ain Deheb,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,62 504,73 534,53 128,62 503,45 158,53 128,38 385,45 159
+Commune de Ain Deheb,Hangars (*),Situé en zone urbaine,55 600,65 412,47 260,55 600,40 171,47 260,34 145,40 171
+Commune de Ain Deheb,Hangars (*),Situé en zone rurale,47 260,55 600,40 171,47 260,34 145,40 171,29 024,34 145
+Commune de Ain Deheb,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,29 769,35 022,25 304,29 769,21 508,25 304,18 282,21 508
+Commune de Ain Deheb,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,25 304,29 769,21 508,25 304,18 282,21 508,15 540,18 282
+Commune de Ain Deheb,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,28 351,33 354,24 098,28 351,20 483,24 098,17 411,20 483
+Commune de Ain Deheb,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,24 098,28 351,20 483,24 098,17 411,20 483,14 799,17 411
+Commune de Ain Deheb,Terrains Nus (*),Terrain dans l'indivision,22 100,26 000,18 785,22 100,16 044,18 875,13 637,16 044
+Commune de Ain Deheb,Terrains Nus (*),Terrain industriel,18 887,22 220,16 054,18 887,13 646,16 054,11 599,13 646
+Commune de Ain Deheb,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Ain Deheb,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Ain Deheb,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Ain Deheb,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Ain Deheb,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Ain Deheb,Terrains agricoles en pente (**),Potentialité faible,,,,,901 000,1 060 000,769 385,905 159
+Commune de Meghila,Individuels (*),Standing,46 169,54 317,39 244,46 169,33 357,39 244,28 353,33 357
+Commune de Meghila,Individuels (*),Amélioré,39 244,46 169,33 357,39 244,28 354,33 357,24 100,28 353
+Commune de Meghila,Individuels (*),Economique,33 357,39 244,28 354,33 357,24 101,28 354,20 485,24 100
+Commune de Meghila,Individuels (*),Précaire,28 354,33 357,24 101,28 354,20 486,24 101,17 413,20 485
+Commune de Meghila,Collectifs et Semi- Collectifs (*),Standing,41 654,49 005,35 406,41 654,30 095,35 406,25 581,30 095
+Commune de Meghila,Collectifs et Semi- Collectifs (*),Amélioré,35 406,41 654,30 095,35 406,25 581,30 095,21 744,25 581
+Commune de Meghila,Collectifs et Semi- Collectifs (*),Economique,30 095,35 406,25 581,30 095,21 744,25 581,18 482,21 744
+Commune de Meghila,Collectifs et Semi- Collectifs (*),Précaire,25 581,30 095,21 744,25 581,18 482,21 744,15 710,18 482
+Commune de Meghila,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,86 510,101 777,73 534,86 510,62 504,73 534,53 128,62 504
+Commune de Meghila,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,73 534,86 510,62 503,73 534,53 128,62 503,45 159,53 128
+Commune de Meghila,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,62 504,73 534,53 128,62 503,45 158,53 128,38 385,45 159
+Commune de Meghila,Hangars (*),Situé en zone urbaine,55 600,65 412,47 260,55 600,40 171,47 260,34 145,40 171
+Commune de Meghila,Hangars (*),Situé en zone rurale,47 260,55 600,40 171,47 260,34 145,40 171,29 024,34 145
+Commune de Meghila,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,29 769,35 022,25 304,29 769,21 508,25 304,18 282,21 508
+Commune de Meghila,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,25 304,29 769,21 508,25 304,18 282,21 508,15 540,18 282
+Commune de Meghila,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,28 351,33 354,24 098,28 351,20 483,24 098,17 411,20 483
+Commune de Meghila,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,24 098,28 351,20 483,24 098,17 411,20 483,14 799,17 411
+Commune de Meghila,Terrains Nus (*),Terrain dans l'indivision,22 100,26 000,18 785,22 100,16 044,18 875,13 637,16 044
+Commune de Meghila,Terrains Nus (*),Terrain industriel,18 887,22 220,16 054,18 887,13 646,16 054,11 599,13 646
+Commune de Meghila,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Meghila,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Meghila,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Meghila,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Meghila,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Meghila,Terrains agricoles en pente (**),Potentialité faible,,,,,901 000,1 060 000,769 385,905 159
+Commune de Medroussa,Individuels (*),Standing,46 169,54 317,39 244,46 169,33 357,39 244,28 353,33 357
+Commune de Medroussa,Individuels (*),Amélioré,39 244,46 169,33 357,39 244,28 354,33 357,24 100,28 353
+Commune de Medroussa,Individuels (*),Economique,33 357,39 244,28 354,33 357,24 101,28 354,20 485,24 100
+Commune de Medroussa,Individuels (*),Précaire,28 354,33 357,24 101,28 354,20 486,24 101,17 413,20 485
+Commune de Medroussa,Collectifs et Semi- Collectifs (*),Standing,41 654,49 005,35 406,41 654,30 095,35 406,25 581,30 095
+Commune de Medroussa,Collectifs et Semi- Collectifs (*),Amélioré,35 406,41 654,30 095,35 406,25 581,30 095,21 744,25 581
+Commune de Medroussa,Collectifs et Semi- Collectifs (*),Economique,30 095,35 406,25 581,30 095,21 744,25 581,18 482,21 744
+Commune de Medroussa,Collectifs et Semi- Collectifs (*),Précaire,25 581,30 095,21 744,25 581,18 482,21 744,15 710,18 482
+Commune de Medroussa,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,86 510,101 777,73 534,86 510,62 504,73 534,53 128,62 504
+Commune de Medroussa,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,73 534,86 510,62 503,73 534,53 128,62 503,45 159,53 128
+Commune de Medroussa,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,62 504,73 534,53 128,62 503,45 158,53 128,38 385,45 159
+Commune de Medroussa,Hangars (*),Situé en zone urbaine,55 600,65 412,47 260,55 600,40 171,47 260,34 145,40 171
+Commune de Medroussa,Hangars (*),Situé en zone rurale,47 260,55 600,40 171,47 260,34 145,40 171,29 024,34 145
+Commune de Medroussa,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,29 769,35 022,25 304,29 769,21 508,25 304,18 282,21 508
+Commune de Medroussa,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,25 304,29 769,21 508,25 304,18 282,21 508,15 540,18 282
+Commune de Medroussa,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,28 351,33 354,24 098,28 351,20 483,24 098,17 411,20 483
+Commune de Medroussa,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,24 098,28 351,20 483,24 098,17 411,20 483,14 799,17 411
+Commune de Medroussa,Terrains Nus (*),Terrain dans l'indivision,22 100,26 000,18 785,22 100,16 044,18 875,13 637,16 044
+Commune de Medroussa,Terrains Nus (*),Terrain industriel,18 887,22 220,16 054,18 887,13 646,16 054,11 599,13 646
+Commune de Medroussa,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Medroussa,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Medroussa,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Medroussa,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Medroussa,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Medroussa,Terrains agricoles en pente (**),Potentialité faible,,,,,901 000,1 060 000,769 385,905 159
+Commune de Ain Kermes,Nature de l'Immeuble,Standing,46 169,54 317,39 244,46 169,33 357,39 244,28 353,33 357
+Commune de Ain Kermes,Nature de l'Immeuble,Amélioré,39 244,46 169,33 357,39 244,28 354,33 357,24 100,28 353
+Commune de Ain Kermes,Individuels (*),Economique,33 357,39 244,28 354,33 357,24 101,28 354,20 485,24 100
+Commune de Ain Kermes,Individuels (*),Précaire,28 354,33 357,24 101,28 354,20 486,24 101,17 413,20 485
+Commune de Ain Kermes,Collectifs et Semi- Collectifs (*),Standing,41 654,49 005,35 406,41 654,30 095,35 406,25 581,30 095
+Commune de Ain Kermes,Collectifs et Semi- Collectifs (*),Amélioré,35 406,41 654,30 095,35 406,25 581,30 095,21 744,25 581
+Commune de Ain Kermes,Collectifs et Semi- Collectifs (*),Economique,30 095,35 406,25 581,30 095,21 744,25 581,18 482,21 744
+Commune de Ain Kermes,Collectifs et Semi- Collectifs (*),Précaire,25 581,30 095,21 744,25 581,18 482,21 744,15 710,18 482
+Commune de Ain Kermes,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,86 510,101 777,73 534,86 510,62 504,73 534,53 128,62 504
+Commune de Ain Kermes,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,73 534,86 510,62 503,73 534,53 128,62 503,45 159,53 128
+Commune de Ain Kermes,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,62 504,73 534,53 128,62 503,45 158,53 128,38 385,45 159
+Commune de Ain Kermes,Hangars (*),Situé en zone urbaine,55 600,65 412,47 260,55 600,40 171,47 260,34 145,40 171
+Commune de Ain Kermes,Hangars (*),Situé en zone rurale,47 260,55 600,40 171,47 260,34 145,40 171,29 024,34 145
+Commune de Ain Kermes,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,29 769,35 022,25 304,29 769,21 508,25 304,18 282,21 508
+Commune de Ain Kermes,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,25 304,29 769,21 508,25 304,18 282,21 508,15 540,18 282
+Commune de Ain Kermes,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,28 351,33 354,24 098,28 351,20 483,24 098,17 411,20 483
+Commune de Ain Kermes,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,24 098,28 351,20 483,24 098,17 411,20 483,14 799,17 411
+Commune de Ain Kermes,Terrains Nus (*),Terrain dans l'indivision,22 100,26 000,18 785,22 100,16 044,18 875,13 637,16 044
+Commune de Ain Kermes,Terrains Nus (*),Terrain industriel,18 887,22 220,16 054,18 887,13 646,16 054,11 599,13 646
+Commune de Ain Kermes,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Ain Kermes,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Ain Kermes,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Ain Kermes,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Ain Kermes,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Ain Kermes,Terrains agricoles en pente (**),Potentialité faible,,,,,901 000,1 060 000,769 385,905 159
+Commune de Oued Lilli,Individuels (*),Standing,46 169,54 317,39 244,46 169,33 357,39 244,28 353,33 357
+Commune de Oued Lilli,Individuels (*),Amélioré,39 244,46 169,33 357,39 244,28 354,33 357,24 100,28 353
+Commune de Oued Lilli,Individuels (*),Economique,33 357,39 244,28 354,33 357,24 101,28 354,20 485,24 100
+Commune de Oued Lilli,Individuels (*),Précaire,28 354,33 357,24 101,28 354,20 486,24 101,17 413,20 485
+Commune de Oued Lilli,Collectifs et Semi- Collectifs (*),Standing,41 654,49 005,35 406,41 654,30 095,35 406,25 581,30 095
+Commune de Oued Lilli,Collectifs et Semi- Collectifs (*),Amélioré,35 406,41 654,30 095,35 406,25 581,30 095,21 744,25 581
+Commune de Oued Lilli,Collectifs et Semi- Collectifs (*),Economique,30 095,35 406,25 581,30 095,21 744,25 581,18 482,21 744
+Commune de Oued Lilli,Collectifs et Semi- Collectifs (*),Précaire,25 581,30 095,21 744,25 581,18 482,21 744,15 710,18 482
+Commune de Oued Lilli,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,86 510,101 777,73 534,86 510,62 504,73 534,53 128,62 504
+Commune de Oued Lilli,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,73 534,86 510,62 503,73 534,53 128,62 503,45 159,53 128
+Commune de Oued Lilli,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,62 504,73 534,53 128,62 503,45 158,53 128,38 385,45 159
+Commune de Oued Lilli,Hangars (*),Situé en zone urbaine,55 600,65 412,47 260,55 600,40 171,47 260,34 145,40 171
+Commune de Oued Lilli,Hangars (*),Situé en zone rurale,47 260,55 600,40 171,47 260,34 145,40 171,29 024,34 145
+Commune de Oued Lilli,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,29 769,35 022,25 304,29 769,21 508,25 304,18 282,21 508
+Commune de Oued Lilli,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,25 304,29 769,21 508,25 304,18 282,21 508,15 540,18 282
+Commune de Oued Lilli,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,28 351,33 354,24 098,28 351,20 483,24 098,17 411,20 483
+Commune de Oued Lilli,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,24 098,28 351,20 483,24 098,17 411,20 483,14 799,17 411
+Commune de Oued Lilli,Terrains Nus (*),Terrain dans l'indivision,22 100,26 000,18 785,22 100,16 044,18 875,13 637,16 044
+Commune de Oued Lilli,Terrains Nus (*),Terrain industriel,18 887,22 220,16 054,18 887,13 646,16 054,11 599,13 646
+Commune de Oued Lilli,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Oued Lilli,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Oued Lilli,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Oued Lilli,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Oued Lilli,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Oued Lilli,Terrains agricoles en pente (**),Potentialité faible,,,,,901 000,1 060 000,769 385,905 159
+Commune de Hammadia,Individuels (*),Standing,46 169,54 317,39 244,46 169,33 357,39 244,28 353,33 357
+Commune de Hammadia,Individuels (*),Amélioré,39 244,46 169,33 357,39 244,28 354,33 357,24 100,28 353
+Commune de Hammadia,Individuels (*),Economique,33 357,39 244,28 354,33 357,24 101,28 354,20 485,24 100
+Commune de Hammadia,Individuels (*),Précaire,28 354,33 357,24 101,28 354,20 486,24 101,17 413,20 485
+Commune de Hammadia,Collectifs et Semi- Collectifs (*),Standing,41 654,49 005,35 406,41 654,30 095,35 406,25 581,30 095
+Commune de Hammadia,Collectifs et Semi- Collectifs (*),Amélioré,35 406,41 654,30 095,35 406,25 581,30 095,21 744,25 581
+Commune de Hammadia,Collectifs et Semi- Collectifs (*),Economique,30 095,35 406,25 581,30 095,21 744,25 581,18 482,21 744
+Commune de Hammadia,Collectifs et Semi- Collectifs (*),Précaire,25 581,30 095,21 744,25 581,18 482,21 744,15 710,18 482
+Commune de Hammadia,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,86 510,101 777,73 534,86 510,62 504,73 534,53 128,62 504
+Commune de Hammadia,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,73 534,86 510,62 503,73 534,53 128,62 503,45 159,53 128
+Commune de Hammadia,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,62 504,73 534,53 128,62 503,45 158,53 128,38 385,45 159
+Commune de Hammadia,Hangars (*),Situé en zone urbaine,55 600,65 412,47 260,55 600,40 171,47 260,34 145,40 171
+Commune de Hammadia,Hangars (*),Situé en zone rurale,47 260,55 600,40 171,47 260,34 145,40 171,29 024,34 145
+Commune de Hammadia,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,29 769,35 022,25 304,29 769,21 508,25 304,18 282,21 508
+Commune de Hammadia,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,25 304,29 769,21 508,25 304,18 282,21 508,15 540,18 282
+Commune de Hammadia,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,28 351,33 354,24 098,28 351,20 483,24 098,17 411,20 483
+Commune de Hammadia,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,24 098,28 351,20 483,24 098,17 411,20 483,14 799,17 411
+Commune de Hammadia,Terrains Nus (*),Terrain dans l'indivision,22 100,26 000,18 785,22 100,16 044,18 875,13 637,16 044
+Commune de Hammadia,Terrains Nus (*),Terrain industriel,18 887,22 220,16 054,18 887,13 646,16 054,11 599,13 646
+Commune de Hammadia,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Hammadia,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Hammadia,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Hammadia,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Hammadia,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Hammadia,Terrains agricoles en pente (**),Potentialité faible,,,,,901 000,1 060 000,769 385,905 159
+Commune de Ksar Chellala,Individuels (*),Standing,46 169,54 317,39 244,46 169,33 357,39 244,28 353,33 357
+Commune de Ksar Chellala,Individuels (*),Amélioré,39 244,46 169,33 357,39 244,28 354,33 357,24 100,28 353
+Commune de Ksar Chellala,Individuels (*),Economique,33 357,39 244,28 354,33 357,24 101,28 354,20 485,24 100
+Commune de Ksar Chellala,Individuels (*),Précaire,28 354,33 357,24 101,28 354,20 486,24 101,17 413,20 485
+Commune de Ksar Chellala,Collectifs et Semi- Collectifs (*),Standing,41 654,49 005,35 406,41 654,30 095,35 406,25 581,30 095
+Commune de Ksar Chellala,Collectifs et Semi- Collectifs (*),Amélioré,35 406,41 654,30 095,35 406,25 581,30 095,21 744,25 581
+Commune de Ksar Chellala,Collectifs et Semi- Collectifs (*),Economique,30 095,35 406,25 581,30 095,21 744,25 581,18 482,21 744
+Commune de Ksar Chellala,Collectifs et Semi- Collectifs (*),Précaire,25 581,30 095,21 744,25 581,18 482,21 744,15 710,18 482
+Commune de Ksar Chellala,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,86 510,101 777,73 534,86 510,62 504,73 534,53 128,62 504
+Commune de Ksar Chellala,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,73 534,86 510,62 503,73 534,53 128,62 503,45 159,53 128
+Commune de Ksar Chellala,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,62 504,73 534,53 128,62 503,45 158,53 128,38 385,45 159
+Commune de Ksar Chellala,Hangars (*),Situé en zone urbaine,55 600,65 412,47 260,55 600,40 171,47 260,34 145,40 171
+Commune de Ksar Chellala,Hangars (*),Situé en zone rurale,47 260,55 600,40 171,47 260,34 145,40 171,29 024,34 145
+Commune de Ksar Chellala,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,29 769,35 022,25 304,29 769,21 508,25 304,18 282,21 508
+Commune de Ksar Chellala,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,25 304,29 769,21 508,25 304,18 282,21 508,15 540,18 282
+Commune de Ksar Chellala,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,28 351,33 354,24 098,28 351,20 483,24 098,17 411,20 483
+Commune de Ksar Chellala,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,24 098,28 351,20 483,24 098,17 411,20 483,14 799,17 411
+Commune de Ksar Chellala,Terrains Nus (*),Terrain dans l'indivision,22 100,26 000,18 785,22 100,16 044,18 875,13 637,16 044
+Commune de Ksar Chellala,Terrains Nus (*),Terrain industriel,18 887,22 220,16 054,18 887,13 646,16 054,11 599,13 646
+Commune de Ksar Chellala,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Ksar Chellala,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Ksar Chellala,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Ksar Chellala,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Ksar Chellala,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Ksar Chellala,Terrains agricoles en pente (**),Potentialité faible,,,,,901 000,1 060 000,769 385,905 159
+Commune de Mechraa Safaa,Individuels (*),Standing,46 169,54 317,39 244,46 169,33 357,39 244,28 353,33 357
+Commune de Mechraa Safaa,Individuels (*),Amélioré,39 244,46 169,33 357,39 244,28 354,33 357,24 100,28 353
+Commune de Mechraa Safaa,Individuels (*),Economique,33 357,39 244,28 354,33 357,24 101,28 354,20 485,24 100
+Commune de Mechraa Safaa,Individuels (*),Précaire,28 354,33 357,24 101,28 354,20 486,24 101,17 413,20 485
+Commune de Mechraa Safaa,Collectifs et Semi- Collectifs (*),Standing,41 654,49 005,35 406,41 654,30 095,35 406,25 581,30 095
+Commune de Mechraa Safaa,Collectifs et Semi- Collectifs (*),Amélioré,35 406,41 654,30 095,35 406,25 581,30 095,21 744,25 581
+Commune de Mechraa Safaa,Collectifs et Semi- Collectifs (*),Economique,30 095,35 406,25 581,30 095,21 744,25 581,18 482,21 744
+Commune de Mechraa Safaa,Collectifs et Semi- Collectifs (*),Précaire,25 581,30 095,21 744,25 581,18 482,21 744,15 710,18 482
+Commune de Mechraa Safaa,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,86 510,101 777,73 534,86 510,62 504,73 534,53 128,62 504
+Commune de Mechraa Safaa,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,73 534,86 510,62 503,73 534,53 128,62 503,45 159,53 128
+Commune de Mechraa Safaa,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,62 504,73 534,53 128,62 503,45 158,53 128,38 385,45 159
+Commune de Mechraa Safaa,Hangars (*),Situé en zone urbaine,55 600,65 412,47 260,55 600,40 171,47 260,34 145,40 171
+Commune de Mechraa Safaa,Hangars (*),Situé en zone rurale,47 260,55 600,40 171,47 260,34 145,40 171,29 024,34 145
+Commune de Mechraa Safaa,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,29 769,35 022,25 304,29 769,21 508,25 304,18 282,21 508
+Commune de Mechraa Safaa,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,25 304,29 769,21 508,25 304,18 282,21 508,15 540,18 282
+Commune de Mechraa Safaa,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,28 351,33 354,24 098,28 351,20 483,24 098,17 411,20 483
+Commune de Mechraa Safaa,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,24 098,28 351,20 483,24 098,17 411,20 483,14 799,17 411
+Commune de Mechraa Safaa,Terrains Nus (*),Terrain dans l'indivision,22 100,26 000,18 785,22 100,16 044,18 875,13 637,16 044
+Commune de Mechraa Safaa,Terrains Nus (*),Terrain industriel,18 887,22 220,16 054,18 887,13 646,16 054,11 599,13 646
+Commune de Mechraa Safaa,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Mechraa Safaa,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Mechraa Safaa,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Mechraa Safaa,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Mechraa Safaa,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Mechraa Safaa,Terrains agricoles en pente (**),Potentialité faible,,,,,901 000,1 060 000,769 385,905 159
+Commune de Chehaima,Individuels (*),Standing,43 605,51 300,39 641,46 636,33 695,39 641,28 641,33 695
+Commune de Chehaima,Individuels (*),Amélioré,37 064,43 605,33 695,39 641,28 641,33 695,24 345,28 641
+Commune de Chehaima,Individuels (*),Economique,31 505,37 064,28 640,33 695,24 345,28 641,20 693,24 345
+Commune de Chehaima,Individuels (*),Précaire,26 779,31 505,24 344,28 640,20 693,24 345,17 589,20 693
+Commune de Chehaima,Collectifs et Semi- Collectifs (*),Standing,39 339,46 281,35 763,42 074,30 399,35 763,25 839,30 399
+Commune de Chehaima,Collectifs et Semi- Collectifs (*),Amélioré,33 438,39 339,30 398,35 763,25 839,30 399,21 963,25 839
+Commune de Chehaima,Collectifs et Semi- Collectifs (*),Economique,28 422,33 438,25 839,30 398,21 963,25 839,18 669,21 963
+Commune de Chehaima,Collectifs et Semi- Collectifs (*),Précaire,24 159,28 422,21 963,25 839,18 669,21 963,15 868,18 669
+Commune de Chehaima,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,79 070,93 023,71 881,84 566,61 099,71 881,51 934,61 099
+Commune de Chehaima,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,67 209,79 070,61 099,71 881,51 934,61 099,44 144,51 934
+Commune de Chehaima,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,57 128,67 209,51 934,61 099,44 144,51 934,37 522,44 144
+Commune de Chehaima,Hangars (*),Situé en zone urbaine,51 934,61 099,44 144,51 934,37 522,44 144,31 894,37 522
+Commune de Chehaima,Hangars (*),Situé en zone rurale,44 144,51 934,37 522,44 144,31 894,37 522,27 110,31 894
+Commune de Chehaima,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,26 508,31 186,22 532,26 508,19 152,22 532,16 279,19 152
+Commune de Chehaima,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,22 532,26 508,19 152,22 532,16 279,19 152,13 837,16 279
+Commune de Chehaima,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,25 303,29 768,21 508,25 303,18 282,21 508,15 540,18 282
+Commune de Chehaima,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 508,25 303,18 282,21 508,15 540,18 282,13 209,15 540
+Commune de Chehaima,Terrains Nus (*),Terrain dans l'indivision,19 763,23 250,16 799,19 763,14 279,16 799,12 137,14 279
+Commune de Chehaima,Terrains Nus (*),Terrain industriel,16 898,19 880,15 363,18 074,13 059,15 363,11 100,13 059
+Commune de Chehaima,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Chehaima,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Chehaima,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Chehaima,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Chehaima,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Naima,Individuels (*),Standing,43 605,51 300,39 641,46 636,33 695,39 641,28 641,33 695
+Commune de Naima,Individuels (*),Amélioré,37 064,43 605,33 695,39 641,28 641,33 695,24 345,28 641
+Commune de Naima,Individuels (*),Economique,31 505,37 064,28 640,33 695,24 345,28 641,20 693,24 345
+Commune de Naima,Individuels (*),Précaire,26 779,31 505,24 344,28 640,20 693,24 345,17 589,20 693
+Commune de Naima,Collectifs et Semi- Collectifs (*),Standing,39 339,46 281,35 763,42 074,30 399,35 763,25 839,30 399
+Commune de Naima,Collectifs et Semi- Collectifs (*),Amélioré,33 438,39 339,30 398,35 763,25 839,30 399,21 963,25 839
+Commune de Naima,Collectifs et Semi- Collectifs (*),Economique,28 422,33 438,25 839,30 398,21 963,25 839,18 669,21 963
+Commune de Naima,Collectifs et Semi- Collectifs (*),Précaire,24 159,28 422,21 963,25 839,18 669,21 963,15 868,18 669
+Commune de Naima,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,79 070,93 023,71 881,84 566,61 099,71 881,51 934,61 099
+Commune de Naima,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,67 209,79 070,61 099,71 881,51 934,61 099,44 144,51 934
+Commune de Naima,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,57 128,67 209,51 934,61 099,44 144,51 934,37 522,44 144
+Commune de Naima,Hangars (*),Situé en zone urbaine,51 934,61 099,44 144,51 934,37 522,44 144,31 894,37 522
+Commune de Naima,Hangars (*),Situé en zone rurale,44 144,51 934,37 522,44 144,31 894,37 522,27 110,31 894
+Commune de Naima,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,26 508,31 186,22 532,26 508,19 152,22 532,16 279,19 152
+Commune de Naima,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,22 532,26 508,19 152,22 532,16 279,19 152,13 837,16 279
+Commune de Naima,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,25 303,29 768,21 508,25 303,18 282,21 508,15 540,18 282
+Commune de Naima,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 508,25 303,18 282,21 508,15 540,18 282,13 209,15 540
+Commune de Naima,Terrains Nus (*),Terrain dans l'indivision,19 763,23 250,16 799,19 763,14 279,16 799,12 137,14 279
+Commune de Naima,Terrains Nus (*),Terrain industriel,16 898,19 880,15 363,18 074,13 059,15 363,11 100,13 059
+Commune de Naima,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Naima,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Naima,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Naima,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Naima,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Djebilet Rosfa,Individuels (*),Standing,43 605,51 300,39 641,46 636,33 695,39 641,28 641,33 695
+Commune de Djebilet Rosfa,Individuels (*),Amélioré,37 064,43 605,33 695,39 641,28 641,33 695,24 345,28 641
+Commune de Djebilet Rosfa,Individuels (*),Economique,31 505,37 064,28 640,33 695,24 345,28 641,20 693,24 345
+Commune de Djebilet Rosfa,Individuels (*),Précaire,26 779,31 505,24 344,28 640,20 693,24 345,17 589,20 693
+Commune de Djebilet Rosfa,Collectifs et Semi- Collectifs (*),Standing,39 339,46 281,35 763,42 074,30 399,35 763,25 839,30 399
+Commune de Djebilet Rosfa,Collectifs et Semi- Collectifs (*),Amélioré,33 438,39 339,30 398,35 763,25 839,30 399,21 963,25 839
+Commune de Djebilet Rosfa,Collectifs et Semi- Collectifs (*),Economique,28 422,33 438,25 839,30 398,21 963,25 839,18 669,21 963
+Commune de Djebilet Rosfa,Collectifs et Semi- Collectifs (*),Précaire,24 159,28 422,21 963,25 839,18 669,21 963,15 868,18 669
+Commune de Djebilet Rosfa,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,79 070,93 023,71 881,84 566,61 099,71 881,51 934,61 099
+Commune de Djebilet Rosfa,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,67 209,79 070,61 099,71 881,51 934,61 099,44 144,51 934
+Commune de Djebilet Rosfa,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,57 128,67 209,51 934,61 099,44 144,51 934,37 522,44 144
+Commune de Djebilet Rosfa,Hangars (*),Situé en zone urbaine,51 934,61 099,44 144,51 934,37 522,44 144,31 894,37 522
+Commune de Djebilet Rosfa,Hangars (*),Situé en zone rurale,44 144,51 934,37 522,44 144,31 894,37 522,27 110,31 894
+Commune de Djebilet Rosfa,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,26 508,31 186,22 532,26 508,19 152,22 532,16 279,19 152
+Commune de Djebilet Rosfa,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,22 532,26 508,19 152,22 532,16 279,19 152,13 837,16 279
+Commune de Djebilet Rosfa,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,25 303,29 768,21 508,25 303,18 282,21 508,15 540,18 282
+Commune de Djebilet Rosfa,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 508,25 303,18 282,21 508,15 540,18 282,13 209,15 540
+Commune de Djebilet Rosfa,Terrains Nus (*),Terrain dans l'indivision,19 763,23 250,16 799,19 763,14 279,16 799,12 137,14 279
+Commune de Djebilet Rosfa,Terrains Nus (*),Terrain industriel,16 898,19 880,15 363,18 074,13 059,15 363,11 100,13 059
+Commune de Djebilet Rosfa,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Djebilet Rosfa,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Djebilet Rosfa,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Djebilet Rosfa,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Djebilet Rosfa,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Djebilet Rosfa,Terrains agricoles en pente (**),Potentialité faible,,,,,901 000,1 060 000,769 385,905 159
+Commune de Madna,Individuels (*),Standing,43 605,51 300,39 641,46 636,33 695,39 641,28 641,33 695
+Commune de Madna,Individuels (*),Amélioré,37 064,43 605,33 695,39 641,28 641,33 695,24 345,28 641
+Commune de Madna,Individuels (*),Economique,31 505,37 064,28 640,33 695,24 345,28 641,20 693,24 345
+Commune de Madna,Individuels (*),Précaire,26 779,31 505,24 344,28 640,20 693,24 345,17 589,20 693
+Commune de Madna,Collectifs et Semi- Collectifs (*),Standing,39 339,46 281,35 763,42 074,30 399,35 763,25 839,30 399
+Commune de Madna,Collectifs et Semi- Collectifs (*),Amélioré,33 438,39 339,30 398,35 763,25 839,30 399,21 963,25 839
+Commune de Madna,Collectifs et Semi- Collectifs (*),Economique,28 422,33 438,25 839,30 398,21 963,25 839,18 669,21 963
+Commune de Madna,Collectifs et Semi- Collectifs (*),Précaire,24 159,28 422,21 963,25 839,18 669,21 963,15 868,18 669
+Commune de Madna,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,79 070,93 023,71 881,84 566,61 099,71 881,51 934,61 099
+Commune de Madna,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,67 209,79 070,61 099,71 881,51 934,61 099,44 144,51 934
+Commune de Madna,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,57 128,67 209,51 934,61 099,44 144,51 934,37 522,44 144
+Commune de Madna,Hangars (*),Situé en zone urbaine,51 934,61 099,44 144,51 934,37 522,44 144,31 894,37 522
+Commune de Madna,Hangars (*),Situé en zone rurale,44 144,51 934,37 522,44 144,31 894,37 522,27 110,31 894
+Commune de Madna,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,26 508,31 186,22 532,26 508,19 152,22 532,16 279,19 152
+Commune de Madna,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,22 532,26 508,19 152,22 532,16 279,19 152,13 837,16 279
+Commune de Madna,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,25 303,29 768,21 508,25 303,18 282,21 508,15 540,18 282
+Commune de Madna,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 508,25 303,18 282,21 508,15 540,18 282,13 209,15 540
+Commune de Madna,Terrains Nus (*),Terrain dans l'indivision,19 763,23 250,16 799,19 763,14 279,16 799,12 137,14 279
+Commune de Madna,Terrains Nus (*),Terrain industriel,16 898,19 880,15 363,18 074,13 059,15 363,11 100,13 059
+Commune de Madna,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Madna,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Madna,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Madna,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Madna,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Medrissa,Individuels (*),Standing,43 605,51 300,39 641,46 636,33 695,39 641,28 641,33 695
+Commune de Medrissa,Individuels (*),Amélioré,37 064,43 605,33 695,39 641,28 641,33 695,24 345,28 641
+Commune de Medrissa,Individuels (*),Economique,31 505,37 064,28 640,33 695,24 345,28 641,20 693,24 345
+Commune de Medrissa,Individuels (*),Précaire,26 779,31 505,24 344,28 640,20 693,24 345,17 589,20 693
+Commune de Medrissa,Collectifs et Semi- Collectifs (*),Standing,39 339,46 281,35 763,42 074,30 399,35 763,25 839,30 399
+Commune de Medrissa,Collectifs et Semi- Collectifs (*),Amélioré,33 438,39 339,30 398,35 763,25 839,30 399,21 963,25 839
+Commune de Medrissa,Collectifs et Semi- Collectifs (*),Economique,28 422,33 438,25 839,30 398,21 963,25 839,18 669,21 963
+Commune de Medrissa,Collectifs et Semi- Collectifs (*),Précaire,24 159,28 422,21 963,25 839,18 669,21 963,15 868,18 669
+Commune de Medrissa,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,79 070,93 023,71 881,84 566,61 099,71 881,51 934,61 099
+Commune de Medrissa,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,67 209,79 070,61 099,71 881,51 934,61 099,44 144,51 934
+Commune de Medrissa,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,57 128,67 209,51 934,61 099,44 144,51 934,37 522,44 144
+Commune de Medrissa,Hangars (*),Situé en zone urbaine,51 934,61 099,44 144,51 934,37 522,44 144,31 894,37 522
+Commune de Medrissa,Hangars (*),Situé en zone rurale,44 144,51 934,37 522,44 144,31 894,37 522,27 110,31 894
+Commune de Medrissa,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,26 508,31 186,22 532,26 508,19 152,22 532,16 279,19 152
+Commune de Medrissa,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,22 532,26 508,19 152,22 532,16 279,19 152,13 837,16 279
+Commune de Medrissa,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,25 303,29 768,21 508,25 303,18 282,21 508,15 540,18 282
+Commune de Medrissa,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 508,25 303,18 282,21 508,15 540,18 282,13 209,15 540
+Commune de Medrissa,Terrains Nus (*),Terrain dans l'indivision,19 763,23 250,16 799,19 763,14 279,16 799,12 137,14 279
+Commune de Medrissa,Terrains Nus (*),Terrain industriel,16 898,19 880,15 363,18 074,13 059,15 363,11 100,13 059
+Commune de Medrissa,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Medrissa,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Medrissa,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Medrissa,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Medrissa,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Sidi Abderrahmane,Individuels (*),Standing,43 605,51 300,39 641,46 636,33 695,39 641,28 641,33 695
+Commune de Sidi Abderrahmane,Individuels (*),Amélioré,37 064,43 605,33 695,39 641,28 641,33 695,24 345,28 641
+Commune de Sidi Abderrahmane,Individuels (*),Economique,31 505,37 064,28 640,33 695,24 345,28 641,20 693,24 345
+Commune de Sidi Abderrahmane,Individuels (*),Précaire,26 779,31 505,24 344,28 640,20 693,24 345,17 589,20 693
+Commune de Sidi Abderrahmane,Collectifs et Semi- Collectifs (*),Standing,39 339,46 281,35 763,42 074,30 399,35 763,25 839,30 399
+Commune de Sidi Abderrahmane,Collectifs et Semi- Collectifs (*),Amélioré,33 438,39 339,30 398,35 763,25 839,30 399,21 963,25 839
+Commune de Sidi Abderrahmane,Collectifs et Semi- Collectifs (*),Economique,28 422,33 438,25 839,30 398,21 963,25 839,18 669,21 963
+Commune de Sidi Abderrahmane,Collectifs et Semi- Collectifs (*),Précaire,24 159,28 422,21 963,25 839,18 669,21 963,15 868,18 669
+Commune de Sidi Abderrahmane,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,79 070,93 023,71 881,84 566,61 099,71 881,51 934,61 099
+Commune de Sidi Abderrahmane,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,67 209,79 070,61 099,71 881,51 934,61 099,44 144,51 934
+Commune de Sidi Abderrahmane,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,57 128,67 209,51 934,61 099,44 144,51 934,37 522,44 144
+Commune de Sidi Abderrahmane,Hangars (*),Situé en zone urbaine,51 934,61 099,44 144,51 934,37 522,44 144,31 894,37 522
+Commune de Sidi Abderrahmane,Hangars (*),Situé en zone rurale,44 144,51 934,37 522,44 144,31 894,37 522,27 110,31 894
+Commune de Sidi Abderrahmane,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,26 508,31 186,22 532,26 508,19 152,22 532,16 279,19 152
+Commune de Sidi Abderrahmane,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,22 532,26 508,19 152,22 532,16 279,19 152,13 837,16 279
+Commune de Sidi Abderrahmane,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,25 303,29 768,21 508,25 303,18 282,21 508,15 540,18 282
+Commune de Sidi Abderrahmane,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 508,25 303,18 282,21 508,15 540,18 282,13 209,15 540
+Commune de Sidi Abderrahmane,Terrains Nus (*),Terrain dans l'indivision,19 763,23 250,16 799,19 763,14 279,16 799,12 137,14 279
+Commune de Sidi Abderrahmane,Terrains Nus (*),Terrain industriel,16 898,19 880,15 363,18 074,13 059,15 363,11 100,13 059
+Commune de Sidi Abderrahmane,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Sidi Abderrahmane,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Sidi Abderrahmane,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Sidi Abderrahmane,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Sidi Abderrahmane,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Ain Bouchakif,Individuels (*),Standing,43 605,51 300,39 641,46 636,33 695,39 641,28 641,33 695
+Commune de Ain Bouchakif,Individuels (*),Amélioré,37 064,43 605,33 695,39 641,28 641,33 695,24 345,28 641
+Commune de Ain Bouchakif,Individuels (*),Economique,31 505,37 064,28 640,33 695,24 345,28 641,20 693,24 345
+Commune de Ain Bouchakif,Individuels (*),Précaire,26 779,31 505,24 344,28 640,20 693,24 345,17 589,20 693
+Commune de Ain Bouchakif,Collectifs et Semi- Collectifs (*),Standing,39 339,46 281,35 763,42 074,30 399,35 763,25 839,30 399
+Commune de Ain Bouchakif,Collectifs et Semi- Collectifs (*),Amélioré,33 438,39 339,30 398,35 763,25 839,30 399,21 963,25 839
+Commune de Ain Bouchakif,Collectifs et Semi- Collectifs (*),Economique,28 422,33 438,25 839,30 398,21 963,25 839,18 669,21 963
+Commune de Ain Bouchakif,Collectifs et Semi- Collectifs (*),Précaire,24 159,28 422,21 963,25 839,18 669,21 963,15 868,18 669
+Commune de Ain Bouchakif,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,79 070,93 023,71 881,84 566,61 099,71 881,51 934,61 099
+Commune de Ain Bouchakif,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,67 209,79 070,61 099,71 881,51 934,61 099,44 144,51 934
+Commune de Ain Bouchakif,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,57 128,67 209,51 934,61 099,44 144,51 934,37 522,44 144
+Commune de Ain Bouchakif,Hangars (*),Situé en zone urbaine,51 934,61 099,44 144,51 934,37 522,44 144,31 894,37 522
+Commune de Ain Bouchakif,Hangars (*),Situé en zone rurale,44 144,51 934,37 522,44 144,31 894,37 522,27 110,31 894
+Commune de Ain Bouchakif,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,26 508,31 186,22 532,26 508,19 152,22 532,16 279,19 152
+Commune de Ain Bouchakif,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,22 532,26 508,19 152,22 532,16 279,19 152,13 837,16 279
+Commune de Ain Bouchakif,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,25 303,29 768,21 508,25 303,18 282,21 508,15 540,18 282
+Commune de Ain Bouchakif,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 508,25 303,18 282,21 508,15 540,18 282,13 209,15 540
+Commune de Ain Bouchakif,Terrains Nus (*),Terrain dans l'indivision,19 763,23 250,16 799,19 763,14 279,16 799,12 137,14 279
+Commune de Ain Bouchakif,Terrains Nus (*),Terrain industriel,16 898,19 880,15 363,18 074,13 059,15 363,11 100,13 059
+Commune de Ain Bouchakif,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Ain Bouchakif,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Ain Bouchakif,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Ain Bouchakif,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Ain Bouchakif,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Ain Bouchakif,Terrains agricoles en pente (**),Potentialité faible,,,,,901 000,1 060 000,769 385,905 159
+Commune de Ain El-hadid,Individuels (*),Standing,43 605,51 300,39 641,46 636,33 695,39 641,28 641,33 695
+Commune de Ain El-hadid,Individuels (*),Amélioré,37 064,43 605,33 695,39 641,28 641,33 695,24 345,28 641
+Commune de Ain El-hadid,Individuels (*),Economique,31 505,37 064,28 640,33 695,24 345,28 641,20 693,24 345
+Commune de Ain El-hadid,Individuels (*),Précaire,26 779,31 505,24 344,28 640,20 693,24 345,17 589,20 693
+Commune de Ain El-hadid,Collectifs et Semi- Collectifs (*),Standing,39 339,46 281,35 763,42 074,30 399,35 763,25 839,30 399
+Commune de Ain El-hadid,Collectifs et Semi- Collectifs (*),Amélioré,33 438,39 339,30 398,35 763,25 839,30 399,21 963,25 839
+Commune de Ain El-hadid,Collectifs et Semi- Collectifs (*),Economique,28 422,33 438,25 839,30 398,21 963,25 839,18 669,21 963
+Commune de Ain El-hadid,Collectifs et Semi- Collectifs (*),Précaire,24 159,28 422,21 963,25 839,18 669,21 963,15 868,18 669
+Commune de Ain El-hadid,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,79 070,93 023,71 881,84 566,61 099,71 881,51 934,61 099
+Commune de Ain El-hadid,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,67 209,79 070,61 099,71 881,51 934,61 099,44 144,51 934
+Commune de Ain El-hadid,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,57 128,67 209,51 934,61 099,44 144,51 934,37 522,44 144
+Commune de Ain El-hadid,Hangars (*),Situé en zone urbaine,51 934,61 099,44 144,51 934,37 522,44 144,31 894,37 522
+Commune de Ain El-hadid,Hangars (*),Situé en zone rurale,44 144,51 934,37 522,44 144,31 894,37 522,27 110,31 894
+Commune de Ain El-hadid,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,26 508,31 186,22 532,26 508,19 152,22 532,16 279,19 152
+Commune de Ain El-hadid,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,22 532,26 508,19 152,22 532,16 279,19 152,13 837,16 279
+Commune de Ain El-hadid,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,25 303,29 768,21 508,25 303,18 282,21 508,15 540,18 282
+Commune de Ain El-hadid,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 508,25 303,18 282,21 508,15 540,18 282,13 209,15 540
+Commune de Ain El-hadid,Terrains Nus (*),Terrain dans l'indivision,19 763,23 250,16 799,19 763,14 279,16 799,12 137,14 279
+Commune de Ain El-hadid,Terrains Nus (*),Terrain industriel,16 898,19 880,15 363,18 074,13 059,15 363,11 100,13 059
+Commune de Ain El-hadid,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Ain El-hadid,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Ain El-hadid,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Ain El-hadid,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Ain El-hadid,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Ain El-hadid,Terrains agricoles en pente (**),Potentialité faible,,,,,901 000,1 060 000,769 385,905 159
+Commune de Takhemaret,Nature de l'Immeuble,Standing,43 605,51 300,39 641,46 636,33 695,39 641,28 641,33 695
+Commune de Takhemaret,Nature de l'Immeuble,Amélioré,37 064,43 605,33 695,39 641,28 641,33 695,24 345,28 641
+Commune de Takhemaret,Individuels (*),Economique,31 505,37 064,28 640,33 695,24 345,28 641,20 693,24 345
+Commune de Takhemaret,Individuels (*),Précaire,26 779,31 505,24 344,28 640,20 693,24 345,17 589,20 693
+Commune de Takhemaret,Collectifs et Semi- Collectifs (*),Standing,39 339,46 281,35 763,42 074,30 399,35 763,25 839,30 399
+Commune de Takhemaret,Collectifs et Semi- Collectifs (*),Amélioré,33 438,39 339,30 398,35 763,25 839,30 399,21 963,25 839
+Commune de Takhemaret,Collectifs et Semi- Collectifs (*),Economique,28 422,33 438,25 839,30 398,21 963,25 839,18 669,21 963
+Commune de Takhemaret,Collectifs et Semi- Collectifs (*),Précaire,24 159,28 422,21 963,25 839,18 669,21 963,15 868,18 669
+Commune de Takhemaret,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,79 070,93 023,71 881,84 566,61 099,71 881,51 934,61 099
+Commune de Takhemaret,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,67 209,79 070,61 099,71 881,51 934,61 099,44 144,51 934
+Commune de Takhemaret,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,57 128,67 209,51 934,61 099,44 144,51 934,37 522,44 144
+Commune de Takhemaret,Hangars (*),Situé en zone urbaine,51 934,61 099,44 144,51 934,37 522,44 144,31 894,37 522
+Commune de Takhemaret,Hangars (*),Situé en zone rurale,44 144,51 934,37 522,44 144,31 894,37 522,27 110,31 894
+Commune de Takhemaret,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,26 508,31 186,22 532,26 508,19 152,22 532,16 279,19 152
+Commune de Takhemaret,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,22 532,26 508,19 152,22 532,16 279,19 152,13 837,16 279
+Commune de Takhemaret,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,25 303,29 768,21 508,25 303,18 282,21 508,15 540,18 282
+Commune de Takhemaret,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 508,25 303,18 282,21 508,15 540,18 282,13 209,15 540
+Commune de Takhemaret,Terrains Nus (*),Terrain dans l'indivision,19 763,23 250,16 799,19 763,14 279,16 799,12 137,14 279
+Commune de Takhemaret,Terrains Nus (*),Terrain industriel,16 898,19 880,15 363,18 074,13 059,15 363,11 100,13 059
+Commune de Takhemaret,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Takhemaret,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Takhemaret,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Takhemaret,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Takhemaret,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Takhemaret,Terrains agricoles en pente (**),Potentialité faible,,,,,901 000,1 060 000,769 385,905 159
+Commune de Bougara,Individuels (*),Standing,43 605,51 300,39 641,46 636,33 695,39 641,28 641,33 695
+Commune de Bougara,Individuels (*),Amélioré,37 064,43 605,33 695,39 641,28 641,33 695,24 345,28 641
+Commune de Bougara,Individuels (*),Economique,31 505,37 064,28 640,33 695,24 345,28 641,20 693,24 345
+Commune de Bougara,Individuels (*),Précaire,26 779,31 505,24 344,28 640,20 693,24 345,17 589,20 693
+Commune de Bougara,Collectifs et Semi- Collectifs (*),Standing,39 339,46 281,35 763,42 074,30 399,35 763,25 839,30 399
+Commune de Bougara,Collectifs et Semi- Collectifs (*),Amélioré,33 438,39 339,30 398,35 763,25 839,30 399,21 963,25 839
+Commune de Bougara,Collectifs et Semi- Collectifs (*),Economique,28 422,33 438,25 839,30 398,21 963,25 839,18 669,21 963
+Commune de Bougara,Collectifs et Semi- Collectifs (*),Précaire,24 159,28 422,21 963,25 839,18 669,21 963,15 868,18 669
+Commune de Bougara,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,79 070,93 023,71 881,84 566,61 099,71 881,51 934,61 099
+Commune de Bougara,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,67 209,79 070,61 099,71 881,51 934,61 099,44 144,51 934
+Commune de Bougara,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,57 128,67 209,51 934,61 099,44 144,51 934,37 522,44 144
+Commune de Bougara,Hangars (*),Situé en zone urbaine,51 934,61 099,44 144,51 934,37 522,44 144,31 894,37 522
+Commune de Bougara,Hangars (*),Situé en zone rurale,44 144,51 934,37 522,44 144,31 894,37 522,27 110,31 894
+Commune de Bougara,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,26 508,31 186,22 532,26 508,19 152,22 532,16 279,19 152
+Commune de Bougara,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,22 532,26 508,19 152,22 532,16 279,19 152,13 837,16 279
+Commune de Bougara,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,25 303,29 768,21 508,25 303,18 282,21 508,15 540,18 282
+Commune de Bougara,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 508,25 303,18 282,21 508,15 540,18 282,13 209,15 540
+Commune de Bougara,Terrains Nus (*),Terrain dans l'indivision,19 763,23 250,16 799,19 763,14 279,16 799,12 137,14 279
+Commune de Bougara,Terrains Nus (*),Terrain industriel,16 898,19 880,15 363,18 074,13 059,15 363,11 100,13 059
+Commune de Bougara,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Bougara,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Bougara,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Bougara,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Bougara,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Rechaiga,Individuels (*),Standing,43 605,51 300,39 641,46 636,33 695,39 641,28 641,33 695
+Commune de Rechaiga,Individuels (*),Amélioré,37 064,43 605,33 695,39 641,28 641,33 695,24 345,28 641
+Commune de Rechaiga,Individuels (*),Economique,31 505,37 064,28 640,33 695,24 345,28 641,20 693,24 345
+Commune de Rechaiga,Individuels (*),Précaire,26 779,31 505,24 344,28 640,20 693,24 345,17 589,20 693
+Commune de Rechaiga,Collectifs et Semi- Collectifs (*),Standing,39 339,46 281,35 763,42 074,30 399,35 763,25 839,30 399
+Commune de Rechaiga,Collectifs et Semi- Collectifs (*),Amélioré,33 438,39 339,30 398,35 763,25 839,30 399,21 963,25 839
+Commune de Rechaiga,Collectifs et Semi- Collectifs (*),Economique,28 422,33 438,25 839,30 398,21 963,25 839,18 669,21 963
+Commune de Rechaiga,Collectifs et Semi- Collectifs (*),Précaire,24 159,28 422,21 963,25 839,18 669,21 963,15 868,18 669
+Commune de Rechaiga,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,79 070,93 023,71 881,84 566,61 099,71 881,51 934,61 099
+Commune de Rechaiga,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,67 209,79 070,61 099,71 881,51 934,61 099,44 144,51 934
+Commune de Rechaiga,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,57 128,67 209,51 934,61 099,44 144,51 934,37 522,44 144
+Commune de Rechaiga,Hangars (*),Situé en zone urbaine,51 934,61 099,44 144,51 934,37 522,44 144,31 894,37 522
+Commune de Rechaiga,Hangars (*),Situé en zone rurale,44 144,51 934,37 522,44 144,31 894,37 522,27 110,31 894
+Commune de Rechaiga,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,26 508,31 186,22 532,26 508,19 152,22 532,16 279,19 152
+Commune de Rechaiga,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,22 532,26 508,19 152,22 532,16 279,19 152,13 837,16 279
+Commune de Rechaiga,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,25 303,29 768,21 508,25 303,18 282,21 508,15 540,18 282
+Commune de Rechaiga,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 508,25 303,18 282,21 508,15 540,18 282,13 209,15 540
+Commune de Rechaiga,Terrains Nus (*),Terrain dans l'indivision,19 763,23 250,16 799,19 763,14 279,16 799,12 137,14 279
+Commune de Rechaiga,Terrains Nus (*),Terrain industriel,16 898,19 880,15 363,18 074,13 059,15 363,11 100,13 059
+Commune de Rechaiga,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Rechaiga,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Rechaiga,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Rechaiga,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Rechaiga,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Unknown,Individuels (*),Standing,43 605,51 300,39 641,46 636,33 695,39 641,28 641,33 695
+Unknown,Individuels (*),Amélioré,37 064,43 605,33 695,39 641,28 641,33 695,24 345,28 641
+Unknown,Individuels (*),Economique,31 505,37 064,28 640,33 695,24 345,28 641,20 693,24 345
+Unknown,Individuels (*),Précaire,26 779,31 505,24 344,28 640,20 693,24 345,17 589,20 693
+Unknown,Collectifs et Semi- Collectifs (*),Standing,39 339,46 281,35 763,42 074,30 399,35 763,25 839,30 399
+Unknown,Collectifs et Semi- Collectifs (*),Amélioré,33 438,39 339,30 398,35 763,25 839,30 399,21 963,25 839
+Unknown,Collectifs et Semi- Collectifs (*),Economique,28 422,33 438,25 839,30 398,21 963,25 839,18 669,21 963
+Unknown,Collectifs et Semi- Collectifs (*),Précaire,24 159,28 422,21 963,25 839,18 669,21 963,15 868,18 669
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,79 070,93 023,71 881,84 566,61 099,71 881,51 934,61 099
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,67 209,79 070,61 099,71 881,51 934,61 099,44 144,51 934
+Unknown,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,57 128,67 209,51 934,61 099,44 144,51 934,37 522,44 144
+Unknown,Hangars (*),Situé en zone urbaine,51 934,61 099,44 144,51 934,37 522,44 144,31 894,37 522
+Unknown,Hangars (*),Situé en zone rurale,44 144,51 934,37 522,44 144,31 894,37 522,27 110,31 894
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,26 508,31 186,22 532,26 508,19 152,22 532,16 279,19 152
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,22 532,26 508,19 152,22 532,16 279,19 152,13 837,16 279
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,25 303,29 768,21 508,25 303,18 282,21 508,15 540,18 282
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 508,25 303,18 282,21 508,15 540,18 282,13 209,15 540
+Unknown,Terrains Nus (*),Terrain dans l'indivision,19 763,23 250,16 799,19 763,14 279,16 799,12 137,14 279
+Unknown,Terrains Nus (*),Terrain industriel,16 898,19 880,15 363,18 074,13 059,15 363,11 100,13 059
+Unknown,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Unknown,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Unknown,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Unknown,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Unknown,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Zmalet Emir Abdelkader,Individuels (*),Standing,43 605,51 300,39 641,46 636,33 695,39 641,28 641,33 695
+Commune de Zmalet Emir Abdelkader,Individuels (*),Amélioré,37 064,43 605,33 695,39 641,28 641,33 695,24 345,28 641
+Commune de Zmalet Emir Abdelkader,Individuels (*),Economique,31 505,37 064,28 640,33 695,24 345,28 641,20 693,24 345
+Commune de Zmalet Emir Abdelkader,Individuels (*),Précaire,26 779,31 505,24 344,28 640,20 693,24 345,17 589,20 693
+Commune de Zmalet Emir Abdelkader,Collectifs et Semi- Collectifs (*),Standing,39 339,46 281,35 763,42 074,30 399,35 763,25 839,30 399
+Commune de Zmalet Emir Abdelkader,Collectifs et Semi- Collectifs (*),Amélioré,33 438,39 339,30 398,35 763,25 839,30 399,21 963,25 839
+Commune de Zmalet Emir Abdelkader,Collectifs et Semi- Collectifs (*),Economique,28 422,33 438,25 839,30 398,21 963,25 839,18 669,21 963
+Commune de Zmalet Emir Abdelkader,Collectifs et Semi- Collectifs (*),Précaire,24 159,28 422,21 963,25 839,18 669,21 963,15 868,18 669
+Commune de Zmalet Emir Abdelkader,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,79 070,93 023,71 881,84 566,61 099,71 881,51 934,61 099
+Commune de Zmalet Emir Abdelkader,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,67 209,79 070,61 099,71 881,51 934,61 099,44 144,51 934
+Commune de Zmalet Emir Abdelkader,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,57 128,67 209,51 934,61 099,44 144,51 934,37 522,44 144
+Commune de Zmalet Emir Abdelkader,Hangars (*),Situé en zone urbaine,51 934,61 099,44 144,51 934,37 522,44 144,31 894,37 522
+Commune de Zmalet Emir Abdelkader,Hangars (*),Situé en zone rurale,44 144,51 934,37 522,44 144,31 894,37 522,27 110,31 894
+Commune de Zmalet Emir Abdelkader,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,26 508,31 186,22 532,26 508,19 152,22 532,16 279,19 152
+Commune de Zmalet Emir Abdelkader,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,22 532,26 508,19 152,22 532,16 279,19 152,13 837,16 279
+Commune de Zmalet Emir Abdelkader,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,25 303,29 768,21 508,25 303,18 282,21 508,15 540,18 282
+Commune de Zmalet Emir Abdelkader,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 508,25 303,18 282,21 508,15 540,18 282,13 209,15 540
+Commune de Zmalet Emir Abdelkader,Terrains Nus (*),Terrain dans l'indivision,19 763,23 250,16 799,19 763,14 279,16 799,12 137,14 279
+Commune de Zmalet Emir Abdelkader,Terrains Nus (*),Terrain industriel,16 898,19 880,15 363,18 074,13 059,15 363,11 100,13 059
+Commune de Zmalet Emir Abdelkader,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Zmalet Emir Abdelkader,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Zmalet Emir Abdelkader,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Zmalet Emir Abdelkader,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Zmalet Emir Abdelkader,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Ain Dzarit,Individuels (*),Standing,43 605,51 300,39 641,46 636,33 695,39 641,28 641,33 695
+Commune de Ain Dzarit,Individuels (*),Amélioré,37 064,43 605,33 695,39 641,28 641,33 695,24 345,28 641
+Commune de Ain Dzarit,Individuels (*),Economique,31 505,37 064,28 640,33 695,24 345,28 641,20 693,24 345
+Commune de Ain Dzarit,Individuels (*),Précaire,26 779,31 505,24 344,28 640,20 693,24 345,17 589,20 693
+Commune de Ain Dzarit,Collectifs et Semi- Collectifs (*),Standing,39 339,46 281,35 763,42 074,30 399,35 763,25 839,30 399
+Commune de Ain Dzarit,Collectifs et Semi- Collectifs (*),Amélioré,33 438,39 339,30 398,35 763,25 839,30 399,21 963,25 839
+Commune de Ain Dzarit,Collectifs et Semi- Collectifs (*),Economique,28 422,33 438,25 839,30 398,21 963,25 839,18 669,21 963
+Commune de Ain Dzarit,Collectifs et Semi- Collectifs (*),Précaire,24 159,28 422,21 963,25 839,18 669,21 963,15 868,18 669
+Commune de Ain Dzarit,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,79 070,93 023,71 881,84 566,61 099,71 881,51 934,61 099
+Commune de Ain Dzarit,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,67 209,79 070,61 099,71 881,51 934,61 099,44 144,51 934
+Commune de Ain Dzarit,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,57 128,67 209,51 934,61 099,44 144,51 934,37 522,44 144
+Commune de Ain Dzarit,Hangars (*),Situé en zone urbaine,51 934,61 099,44 144,51 934,37 522,44 144,31 894,37 522
+Commune de Ain Dzarit,Hangars (*),Situé en zone rurale,44 144,51 934,37 522,44 144,31 894,37 522,27 110,31 894
+Commune de Ain Dzarit,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,26 508,31 186,22 532,26 508,19 152,22 532,16 279,19 152
+Commune de Ain Dzarit,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,22 532,26 508,19 152,22 532,16 279,19 152,13 837,16 279
+Commune de Ain Dzarit,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,25 303,29 768,21 508,25 303,18 282,21 508,15 540,18 282
+Commune de Ain Dzarit,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 508,25 303,18 282,21 508,15 540,18 282,13 209,15 540
+Commune de Ain Dzarit,Terrains Nus (*),Terrain dans l'indivision,19 763,23 250,16 799,19 763,14 279,16 799,12 137,14 279
+Commune de Ain Dzarit,Terrains Nus (*),Terrain industriel,16 898,19 880,15 363,18 074,13 059,15 363,11 100,13 059
+Commune de Ain Dzarit,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Ain Dzarit,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Ain Dzarit,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Ain Dzarit,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Ain Dzarit,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Nadhoura,Individuels (*),Standing,43 605,51 300,39 641,46 636,33 695,39 641,28 641,33 695
+Commune de Nadhoura,Individuels (*),Amélioré,37 064,43 605,33 695,39 641,28 641,33 695,24 345,28 641
+Commune de Nadhoura,Individuels (*),Economique,31 505,37 064,28 640,33 695,24 345,28 641,20 693,24 345
+Commune de Nadhoura,Individuels (*),Précaire,26 779,31 505,24 344,28 640,20 693,24 345,17 589,20 693
+Commune de Nadhoura,Collectifs et Semi- Collectifs (*),Standing,39 339,46 281,35 763,42 074,30 399,35 763,25 839,30 399
+Commune de Nadhoura,Collectifs et Semi- Collectifs (*),Amélioré,33 438,39 339,30 398,35 763,25 839,30 399,21 963,25 839
+Commune de Nadhoura,Collectifs et Semi- Collectifs (*),Economique,28 422,33 438,25 839,30 398,21 963,25 839,18 669,21 963
+Commune de Nadhoura,Collectifs et Semi- Collectifs (*),Précaire,24 159,28 422,21 963,25 839,18 669,21 963,15 868,18 669
+Commune de Nadhoura,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,79 070,93 023,71 881,84 566,61 099,71 881,51 934,61 099
+Commune de Nadhoura,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,67 209,79 070,61 099,71 881,51 934,61 099,44 144,51 934
+Commune de Nadhoura,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,57 128,67 209,51 934,61 099,44 144,51 934,37 522,44 144
+Commune de Nadhoura,Hangars (*),Situé en zone urbaine,51 934,61 099,44 144,51 934,37 522,44 144,31 894,37 522
+Commune de Nadhoura,Hangars (*),Situé en zone rurale,44 144,51 934,37 522,44 144,31 894,37 522,27 110,31 894
+Commune de Nadhoura,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,26 508,31 186,22 532,26 508,19 152,22 532,16 279,19 152
+Commune de Nadhoura,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,22 532,26 508,19 152,22 532,16 279,19 152,13 837,16 279
+Commune de Nadhoura,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,25 303,29 768,21 508,25 303,18 282,21 508,15 540,18 282
+Commune de Nadhoura,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 508,25 303,18 282,21 508,15 540,18 282,13 209,15 540
+Commune de Nadhoura,Terrains Nus (*),Terrain dans l'indivision,19 763,23 250,16 799,19 763,14 279,16 799,12 137,14 279
+Commune de Nadhoura,Terrains Nus (*),Terrain industriel,16 898,19 880,15 363,18 074,13 059,15 363,11 100,13 059
+Commune de Nadhoura,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Nadhoura,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Nadhoura,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Nadhoura,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Nadhoura,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Nadhoura,Terrains agricoles en pente (**),Potentialité faible,,,,,901 000,1 060 000,769 385,905 159
+Commune de Sebaine,Individuels (*),Standing,43 605,51 300,39 641,46 636,33 695,39 641,28 641,33 695
+Commune de Sebaine,Individuels (*),Amélioré,37 064,43 605,33 695,39 641,28 641,33 695,24 345,28 641
+Commune de Sebaine,Individuels (*),Economique,31 505,37 064,28 640,33 695,24 345,28 641,20 693,24 345
+Commune de Sebaine,Individuels (*),Précaire,26 779,31 505,24 344,28 640,20 693,24 345,17 589,20 693
+Commune de Sebaine,Collectifs et Semi- Collectifs (*),Standing,39 339,46 281,35 763,42 074,30 399,35 763,25 839,30 399
+Commune de Sebaine,Collectifs et Semi- Collectifs (*),Amélioré,33 438,39 339,30 398,35 763,25 839,30 399,21 963,25 839
+Commune de Sebaine,Collectifs et Semi- Collectifs (*),Economique,28 422,33 438,25 839,30 398,21 963,25 839,18 669,21 963
+Commune de Sebaine,Collectifs et Semi- Collectifs (*),Précaire,24 159,28 422,21 963,25 839,18 669,21 963,15 868,18 669
+Commune de Sebaine,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,79 070,93 023,71 881,84 566,61 099,71 881,51 934,61 099
+Commune de Sebaine,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,67 209,79 070,61 099,71 881,51 934,61 099,44 144,51 934
+Commune de Sebaine,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,57 128,67 209,51 934,61 099,44 144,51 934,37 522,44 144
+Commune de Sebaine,Hangars (*),Situé en zone urbaine,51 934,61 099,44 144,51 934,37 522,44 144,31 894,37 522
+Commune de Sebaine,Hangars (*),Situé en zone rurale,44 144,51 934,37 522,44 144,31 894,37 522,27 110,31 894
+Commune de Sebaine,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,26 508,31 186,22 532,26 508,19 152,22 532,16 279,19 152
+Commune de Sebaine,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,22 532,26 508,19 152,22 532,16 279,19 152,13 837,16 279
+Commune de Sebaine,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,25 303,29 768,21 508,25 303,18 282,21 508,15 540,18 282
+Commune de Sebaine,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 508,25 303,18 282,21 508,15 540,18 282,13 209,15 540
+Commune de Sebaine,Terrains Nus (*),Terrain dans l'indivision,19 763,23 250,16 799,19 763,14 279,16 799,12 137,14 279
+Commune de Sebaine,Terrains Nus (*),Terrain industriel,16 898,19 880,15 363,18 074,13 059,15 363,11 100,13 059
+Commune de Sebaine,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Sebaine,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Sebaine,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Sebaine,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Sebaine,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Djillali Ben Ammar,Individuels (*),Standing,43 605,51 300,39 641,46 636,33 695,39 641,28 641,33 695
+Commune de Djillali Ben Ammar,Individuels (*),Amélioré,37 064,43 605,33 695,39 641,28 641,33 695,24 345,28 641
+Commune de Djillali Ben Ammar,Individuels (*),Economique,31 505,37 064,28 640,33 695,24 345,28 641,20 693,24 345
+Commune de Djillali Ben Ammar,Individuels (*),Précaire,26 779,31 505,24 344,28 640,20 693,24 345,17 589,20 693
+Commune de Djillali Ben Ammar,Collectifs et Semi- Collectifs (*),Standing,39 339,46 281,35 763,42 074,30 399,35 763,25 839,30 399
+Commune de Djillali Ben Ammar,Collectifs et Semi- Collectifs (*),Amélioré,33 438,39 339,30 398,35 763,25 839,30 399,21 963,25 839
+Commune de Djillali Ben Ammar,Collectifs et Semi- Collectifs (*),Economique,28 422,33 438,25 839,30 398,21 963,25 839,18 669,21 963
+Commune de Djillali Ben Ammar,Collectifs et Semi- Collectifs (*),Précaire,24 159,28 422,21 963,25 839,18 669,21 963,15 868,18 669
+Commune de Djillali Ben Ammar,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,79 070,93 023,71 881,84 566,61 099,71 881,51 934,61 099
+Commune de Djillali Ben Ammar,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,67 209,79 070,61 099,71 881,51 934,61 099,44 144,51 934
+Commune de Djillali Ben Ammar,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,57 128,67 209,51 934,61 099,44 144,51 934,37 522,44 144
+Commune de Djillali Ben Ammar,Hangars (*),Situé en zone urbaine,51 934,61 099,44 144,51 934,37 522,44 144,31 894,37 522
+Commune de Djillali Ben Ammar,Hangars (*),Situé en zone rurale,44 144,51 934,37 522,44 144,31 894,37 522,27 110,31 894
+Commune de Djillali Ben Ammar,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,26 508,31 186,22 532,26 508,19 152,22 532,16 279,19 152
+Commune de Djillali Ben Ammar,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,22 532,26 508,19 152,22 532,16 279,19 152,13 837,16 279
+Commune de Djillali Ben Ammar,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,25 303,29 768,21 508,25 303,18 282,21 508,15 540,18 282
+Commune de Djillali Ben Ammar,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 508,25 303,18 282,21 508,15 540,18 282,13 209,15 540
+Commune de Djillali Ben Ammar,Terrains Nus (*),Terrain dans l'indivision,19 763,23 250,16 799,19 763,14 279,16 799,12 137,14 279
+Commune de Djillali Ben Ammar,Terrains Nus (*),Terrain industriel,16 898,19 880,15 363,18 074,13 059,15 363,11 100,13 059
+Commune de Djillali Ben Ammar,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Djillali Ben Ammar,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Djillali Ben Ammar,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Djillali Ben Ammar,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Djillali Ben Ammar,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Tagdempt,Individuels (*),Standing,43 605,51 300,39 641,46 636,33 695,39 641,28 641,33 695
+Commune de Tagdempt,Individuels (*),Amélioré,37 064,43 605,33 695,39 641,28 641,33 695,24 345,28 641
+Commune de Tagdempt,Individuels (*),Economique,31 505,37 064,28 640,33 695,24 345,28 641,20 693,24 345
+Commune de Tagdempt,Individuels (*),Précaire,26 779,31 505,24 344,28 640,20 693,24 345,17 589,20 693
+Commune de Tagdempt,Collectifs et Semi- Collectifs (*),Standing,39 339,46 281,35 763,42 074,30 399,35 763,25 839,30 399
+Commune de Tagdempt,Collectifs et Semi- Collectifs (*),Amélioré,33 438,39 339,30 398,35 763,25 839,30 399,21 963,25 839
+Commune de Tagdempt,Collectifs et Semi- Collectifs (*),Economique,28 422,33 438,25 839,30 398,21 963,25 839,18 669,21 963
+Commune de Tagdempt,Collectifs et Semi- Collectifs (*),Précaire,24 159,28 422,21 963,25 839,18 669,21 963,15 868,18 669
+Commune de Tagdempt,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,79 070,93 023,71 881,84 566,61 099,71 881,51 934,61 099
+Commune de Tagdempt,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,67 209,79 070,61 099,71 881,51 934,61 099,44 144,51 934
+Commune de Tagdempt,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,57 128,67 209,51 934,61 099,44 144,51 934,37 522,44 144
+Commune de Tagdempt,Hangars (*),Situé en zone urbaine,51 934,61 099,44 144,51 934,37 522,44 144,31 894,37 522
+Commune de Tagdempt,Hangars (*),Situé en zone rurale,44 144,51 934,37 522,44 144,31 894,37 522,27 110,31 894
+Commune de Tagdempt,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,26 508,31 186,22 532,26 508,19 152,22 532,16 279,19 152
+Commune de Tagdempt,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,22 532,26 508,19 152,22 532,16 279,19 152,13 837,16 279
+Commune de Tagdempt,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,25 303,29 768,21 508,25 303,18 282,21 508,15 540,18 282
+Commune de Tagdempt,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 508,25 303,18 282,21 508,15 540,18 282,13 209,15 540
+Commune de Tagdempt,Terrains Nus (*),Terrain dans l'indivision,19 763,23 250,16 799,19 763,14 279,16 799,12 137,14 279
+Commune de Tagdempt,Terrains Nus (*),Terrain industriel,16 898,19 880,15 363,18 074,13 059,15 363,11 100,13 059
+Commune de Tagdempt,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Tagdempt,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Tagdempt,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Tagdempt,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Tagdempt,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Mellakou,Individuels (*),Standing,43 605,51 300,39 641,46 636,33 695,39 641,28 641,33 695
+Commune de Mellakou,Individuels (*),Amélioré,37 064,43 605,33 695,39 641,28 641,33 695,24 345,28 641
+Commune de Mellakou,Individuels (*),Economique,31 505,37 064,28 640,33 695,24 345,28 641,20 693,24 345
+Commune de Mellakou,Individuels (*),Précaire,26 779,31 505,24 344,28 640,20 693,24 345,17 589,20 693
+Commune de Mellakou,Collectifs et Semi- Collectifs (*),Standing,39 339,46 281,35 763,42 074,30 399,35 763,25 839,30 399
+Commune de Mellakou,Collectifs et Semi- Collectifs (*),Amélioré,33 438,39 339,30 398,35 763,25 839,30 399,21 963,25 839
+Commune de Mellakou,Collectifs et Semi- Collectifs (*),Economique,28 422,33 438,25 839,30 398,21 963,25 839,18 669,21 963
+Commune de Mellakou,Collectifs et Semi- Collectifs (*),Précaire,24 159,28 422,21 963,25 839,18 669,21 963,15 868,18 669
+Commune de Mellakou,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,79 070,93 023,71 881,84 566,61 099,71 881,51 934,61 099
+Commune de Mellakou,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,67 209,79 070,61 099,71 881,51 934,61 099,44 144,51 934
+Commune de Mellakou,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,57 128,67 209,51 934,61 099,44 144,51 934,37 522,44 144
+Commune de Mellakou,Hangars (*),Situé en zone urbaine,51 934,61 099,44 144,51 934,37 522,44 144,31 894,37 522
+Commune de Mellakou,Hangars (*),Situé en zone rurale,44 144,51 934,37 522,44 144,31 894,37 522,27 110,31 894
+Commune de Mellakou,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,26 508,31 186,22 532,26 508,19 152,22 532,16 279,19 152
+Commune de Mellakou,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,22 532,26 508,19 152,22 532,16 279,19 152,13 837,16 279
+Commune de Mellakou,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,25 303,29 768,21 508,25 303,18 282,21 508,15 540,18 282
+Commune de Mellakou,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 508,25 303,18 282,21 508,15 540,18 282,13 209,15 540
+Commune de Mellakou,Terrains Nus (*),Terrain dans l'indivision,19 763,23 250,16 799,19 763,14 279,16 799,12 137,14 279
+Commune de Mellakou,Terrains Nus (*),Terrain industriel,16 898,19 880,15 363,18 074,13 059,15 363,11 100,13 059
+Commune de Mellakou,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Mellakou,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Mellakou,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Mellakou,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Mellakou,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Sidi Bakheti,Individuels (*),Standing,43 605,51 300,39 641,46 636,33 695,39 641,28 641,33 695
+Commune de Sidi Bakheti,Individuels (*),Amélioré,37 064,43 605,33 695,39 641,28 641,33 695,24 345,28 641
+Commune de Sidi Bakheti,Individuels (*),Economique,31 505,37 064,28 640,33 695,24 345,28 641,20 693,24 345
+Commune de Sidi Bakheti,Individuels (*),Précaire,26 779,31 505,24 344,28 640,20 693,24 345,17 589,20 693
+Commune de Sidi Bakheti,Collectifs et Semi- Collectifs (*),Standing,39 339,46 281,35 763,42 074,30 399,35 763,25 839,30 399
+Commune de Sidi Bakheti,Collectifs et Semi- Collectifs (*),Amélioré,33 438,39 339,30 398,35 763,25 839,30 399,21 963,25 839
+Commune de Sidi Bakheti,Collectifs et Semi- Collectifs (*),Economique,28 422,33 438,25 839,30 398,21 963,25 839,18 669,21 963
+Commune de Sidi Bakheti,Collectifs et Semi- Collectifs (*),Précaire,24 159,28 422,21 963,25 839,18 669,21 963,15 868,18 669
+Commune de Sidi Bakheti,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,79 070,93 023,71 881,84 566,61 099,71 881,51 934,61 099
+Commune de Sidi Bakheti,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,67 209,79 070,61 099,71 881,51 934,61 099,44 144,51 934
+Commune de Sidi Bakheti,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,57 128,67 209,51 934,61 099,44 144,51 934,37 522,44 144
+Commune de Sidi Bakheti,Hangars (*),Situé en zone urbaine,51 934,61 099,44 144,51 934,37 522,44 144,31 894,37 522
+Commune de Sidi Bakheti,Hangars (*),Situé en zone rurale,44 144,51 934,37 522,44 144,31 894,37 522,27 110,31 894
+Commune de Sidi Bakheti,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,26 508,31 186,22 532,26 508,19 152,22 532,16 279,19 152
+Commune de Sidi Bakheti,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,22 532,26 508,19 152,22 532,16 279,19 152,13 837,16 279
+Commune de Sidi Bakheti,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,25 303,29 768,21 508,25 303,18 282,21 508,15 540,18 282
+Commune de Sidi Bakheti,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 508,25 303,18 282,21 508,15 540,18 282,13 209,15 540
+Commune de Sidi Bakheti,Terrains Nus (*),Terrain dans l'indivision,19 763,23 250,16 799,19 763,14 279,16 799,12 137,14 279
+Commune de Sidi Bakheti,Terrains Nus (*),Terrain industriel,16 898,19 880,15 363,18 074,13 059,15 363,11 100,13 059
+Commune de Sidi Bakheti,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Sidi Bakheti,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Sidi Bakheti,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Sidi Bakheti,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Sidi Bakheti,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Sidi Bakheti,Terrains agricoles en pente (**),Potentialité faible,,,,,901 000,1 060 000,769 385,905 159
+Commune de Sebt,Individuels (*),Standing,43 605,51 300,39 641,46 636,33 695,39 641,28 641,33 695
+Commune de Sebt,Individuels (*),Amélioré,37 064,43 605,33 695,39 641,28 641,33 695,24 345,28 641
+Commune de Sebt,Individuels (*),Economique,31 505,37 064,28 640,33 695,24 345,28 641,20 693,24 345
+Commune de Sebt,Individuels (*),Précaire,26 779,31 505,24 344,28 640,20 693,24 345,17 589,20 693
+Commune de Sebt,Collectifs et Semi- Collectifs (*),Standing,39 339,46 281,35 763,42 074,30 399,35 763,25 839,30 399
+Commune de Sebt,Collectifs et Semi- Collectifs (*),Amélioré,33 438,39 339,30 398,35 763,25 839,30 399,21 963,25 839
+Commune de Sebt,Collectifs et Semi- Collectifs (*),Economique,28 422,33 438,25 839,30 398,21 963,25 839,18 669,21 963
+Commune de Sebt,Collectifs et Semi- Collectifs (*),Précaire,24 159,28 422,21 963,25 839,18 669,21 963,15 868,18 669
+Commune de Sebt,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,79 070,93 023,71 881,84 566,61 099,71 881,51 934,61 099
+Commune de Sebt,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,67 209,79 070,61 099,71 881,51 934,61 099,44 144,51 934
+Commune de Sebt,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,57 128,67 209,51 934,61 099,44 144,51 934,37 522,44 144
+Commune de Sebt,Hangars (*),Situé en zone urbaine,51 934,61 099,44 144,51 934,37 522,44 144,31 894,37 522
+Commune de Sebt,Hangars (*),Situé en zone rurale,44 144,51 934,37 522,44 144,31 894,37 522,27 110,31 894
+Commune de Sebt,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,26 508,31 186,22 532,26 508,19 152,22 532,16 279,19 152
+Commune de Sebt,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,22 532,26 508,19 152,22 532,16 279,19 152,13 837,16 279
+Commune de Sebt,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,25 303,29 768,21 508,25 303,18 282,21 508,15 540,18 282
+Commune de Sebt,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 508,25 303,18 282,21 508,15 540,18 282,13 209,15 540
+Commune de Sebt,Terrains Nus (*),Terrain dans l'indivision,19 763,23 250,16 799,19 763,14 279,16 799,12 137,14 279
+Commune de Sebt,Terrains Nus (*),Terrain industriel,16 898,19 880,15 363,18 074,13 059,15 363,11 100,13 059
+Commune de Sebt,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Sebt,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Sebt,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Sebt,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Sebt,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Sidi Hosni,Individuels (*),Standing,43 605,51 300,39 641,46 636,33 695,39 641,28 641,33 695
+Commune de Sidi Hosni,Individuels (*),Amélioré,37 064,43 605,33 695,39 641,28 641,33 695,24 345,28 641
+Commune de Sidi Hosni,Individuels (*),Economique,31 505,37 064,28 640,33 695,24 345,28 641,20 693,24 345
+Commune de Sidi Hosni,Individuels (*),Précaire,26 779,31 505,24 344,28 640,20 693,24 345,17 589,20 693
+Commune de Sidi Hosni,Collectifs et Semi- Collectifs (*),Standing,39 339,46 281,35 763,42 074,30 399,35 763,25 839,30 399
+Commune de Sidi Hosni,Collectifs et Semi- Collectifs (*),Amélioré,33 438,39 339,30 398,35 763,25 839,30 399,21 963,25 839
+Commune de Sidi Hosni,Collectifs et Semi- Collectifs (*),Economique,28 422,33 438,25 839,30 398,21 963,25 839,18 669,21 963
+Commune de Sidi Hosni,Collectifs et Semi- Collectifs (*),Précaire,24 159,28 422,21 963,25 839,18 669,21 963,15 868,18 669
+Commune de Sidi Hosni,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,79 070,93 023,71 881,84 566,61 099,71 881,51 934,61 099
+Commune de Sidi Hosni,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,67 209,79 070,61 099,71 881,51 934,61 099,44 144,51 934
+Commune de Sidi Hosni,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,57 128,67 209,51 934,61 099,44 144,51 934,37 522,44 144
+Commune de Sidi Hosni,Hangars (*),Situé en zone urbaine,51 934,61 099,44 144,51 934,37 522,44 144,31 894,37 522
+Commune de Sidi Hosni,Hangars (*),Situé en zone rurale,44 144,51 934,37 522,44 144,31 894,37 522,27 110,31 894
+Commune de Sidi Hosni,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,26 508,31 186,22 532,26 508,19 152,22 532,16 279,19 152
+Commune de Sidi Hosni,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,22 532,26 508,19 152,22 532,16 279,19 152,13 837,16 279
+Commune de Sidi Hosni,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,25 303,29 768,21 508,25 303,18 282,21 508,15 540,18 282
+Commune de Sidi Hosni,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 508,25 303,18 282,21 508,15 540,18 282,13 209,15 540
+Commune de Sidi Hosni,Terrains Nus (*),Terrain dans l'indivision,19 763,23 250,16 799,19 763,14 279,16 799,12 137,14 279
+Commune de Sidi Hosni,Terrains Nus (*),Terrain industriel,16 898,19 880,15 363,18 074,13 059,15 363,11 100,13 059
+Commune de Sidi Hosni,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Sidi Hosni,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Sidi Hosni,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Sidi Hosni,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Sidi Hosni,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Sidi Ali Mellal,Individuels (*),Standing,43 605,51 300,39 641,46 636,33 695,39 641,28 641,33 695
+Commune de Sidi Ali Mellal,Individuels (*),Amélioré,37 064,43 605,33 695,39 641,28 641,33 695,24 345,28 641
+Commune de Sidi Ali Mellal,Individuels (*),Economique,31 505,37 064,28 640,33 695,24 345,28 641,20 693,24 345
+Commune de Sidi Ali Mellal,Individuels (*),Précaire,26 779,31 505,24 344,28 640,20 693,24 345,17 589,20 693
+Commune de Sidi Ali Mellal,Collectifs et Semi- Collectifs (*),Standing,39 339,46 281,35 763,42 074,30 399,35 763,25 839,30 399
+Commune de Sidi Ali Mellal,Collectifs et Semi- Collectifs (*),Amélioré,33 438,39 339,30 398,35 763,25 839,30 399,21 963,25 839
+Commune de Sidi Ali Mellal,Collectifs et Semi- Collectifs (*),Economique,28 422,33 438,25 839,30 398,21 963,25 839,18 669,21 963
+Commune de Sidi Ali Mellal,Collectifs et Semi- Collectifs (*),Précaire,24 159,28 422,21 963,25 839,18 669,21 963,15 868,18 669
+Commune de Sidi Ali Mellal,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,79 070,93 023,71 881,84 566,61 099,71 881,51 934,61 099
+Commune de Sidi Ali Mellal,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,67 209,79 070,61 099,71 881,51 934,61 099,44 144,51 934
+Commune de Sidi Ali Mellal,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,57 128,67 209,51 934,61 099,44 144,51 934,37 522,44 144
+Commune de Sidi Ali Mellal,Hangars (*),Situé en zone urbaine,51 934,61 099,44 144,51 934,37 522,44 144,31 894,37 522
+Commune de Sidi Ali Mellal,Hangars (*),Situé en zone rurale,44 144,51 934,37 522,44 144,31 894,37 522,27 110,31 894
+Commune de Sidi Ali Mellal,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,26 508,31 186,22 532,26 508,19 152,22 532,16 279,19 152
+Commune de Sidi Ali Mellal,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,22 532,26 508,19 152,22 532,16 279,19 152,13 837,16 279
+Commune de Sidi Ali Mellal,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,25 303,29 768,21 508,25 303,18 282,21 508,15 540,18 282
+Commune de Sidi Ali Mellal,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 508,25 303,18 282,21 508,15 540,18 282,13 209,15 540
+Commune de Sidi Ali Mellal,Terrains Nus (*),Terrain dans l'indivision,19 763,23 250,16 799,19 763,14 279,16 799,12 137,14 279
+Commune de Sidi Ali Mellal,Terrains Nus (*),Terrain industriel,16 898,19 880,15 363,18 074,13 059,15 363,11 100,13 059
+Commune de Sidi Ali Mellal,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Sidi Ali Mellal,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Sidi Ali Mellal,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Sidi Ali Mellal,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Sidi Ali Mellal,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Sidi Ali Mellal,Terrains agricoles en pente (**),Potentialité faible,,,,,901 000,1 060 000,769 385,905 159
+Commune de Tidda,Individuels (*),Standing,43 605,51 300,39 641,46 636,33 695,39 641,28 641,33 695
+Commune de Tidda,Individuels (*),Amélioré,37 064,43 605,33 695,39 641,28 641,33 695,24 345,28 641
+Commune de Tidda,Individuels (*),Economique,31 505,37 064,28 640,33 695,24 345,28 641,20 693,24 345
+Commune de Tidda,Individuels (*),Précaire,26 779,31 505,24 344,28 640,20 693,24 345,17 589,20 693
+Commune de Tidda,Collectifs et Semi- Collectifs (*),Standing,39 339,46 281,35 763,42 074,30 399,35 763,25 839,30 399
+Commune de Tidda,Collectifs et Semi- Collectifs (*),Amélioré,33 438,39 339,30 398,35 763,25 839,30 399,21 963,25 839
+Commune de Tidda,Collectifs et Semi- Collectifs (*),Economique,28 422,33 438,25 839,30 398,21 963,25 839,18 669,21 963
+Commune de Tidda,Collectifs et Semi- Collectifs (*),Précaire,24 159,28 422,21 963,25 839,18 669,21 963,15 868,18 669
+Commune de Tidda,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,79 070,93 023,71 881,84 566,61 099,71 881,51 934,61 099
+Commune de Tidda,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,67 209,79 070,61 099,71 881,51 934,61 099,44 144,51 934
+Commune de Tidda,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,57 128,67 209,51 934,61 099,44 144,51 934,37 522,44 144
+Commune de Tidda,Hangars (*),Situé en zone urbaine,51 934,61 099,44 144,51 934,37 522,44 144,31 894,37 522
+Commune de Tidda,Hangars (*),Situé en zone rurale,44 144,51 934,37 522,44 144,31 894,37 522,27 110,31 894
+Commune de Tidda,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,26 508,31 186,22 532,26 508,19 152,22 532,16 279,19 152
+Commune de Tidda,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,22 532,26 508,19 152,22 532,16 279,19 152,13 837,16 279
+Commune de Tidda,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,25 303,29 768,21 508,25 303,18 282,21 508,15 540,18 282
+Commune de Tidda,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 508,25 303,18 282,21 508,15 540,18 282,13 209,15 540
+Commune de Tidda,Terrains Nus (*),Terrain dans l'indivision,19 763,23 250,16 799,19 763,14 279,16 799,12 137,14 279
+Commune de Tidda,Terrains Nus (*),Terrain industriel,16 898,19 880,15 363,18 074,13 059,15 363,11 100,13 059
+Commune de Tidda,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Tidda,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Tidda,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Tidda,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Tidda,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Guertoufa,Individuels (*),Standing,43 605,51 300,39 641,46 636,33 695,39 641,28 641,33 695
+Commune de Guertoufa,Individuels (*),Amélioré,37 064,43 605,33 695,39 641,28 641,33 695,24 345,28 641
+Commune de Guertoufa,Individuels (*),Economique,31 505,37 064,28 640,33 695,24 345,28 641,20 693,24 345
+Commune de Guertoufa,Individuels (*),Précaire,26 779,31 505,24 344,28 640,20 693,24 345,17 589,20 693
+Commune de Guertoufa,Collectifs et Semi- Collectifs (*),Standing,39 339,46 281,35 763,42 074,30 399,35 763,25 839,30 399
+Commune de Guertoufa,Collectifs et Semi- Collectifs (*),Amélioré,33 438,39 339,30 398,35 763,25 839,30 399,21 963,25 839
+Commune de Guertoufa,Collectifs et Semi- Collectifs (*),Economique,28 422,33 438,25 839,30 398,21 963,25 839,18 669,21 963
+Commune de Guertoufa,Collectifs et Semi- Collectifs (*),Précaire,24 159,28 422,21 963,25 839,18 669,21 963,15 868,18 669
+Commune de Guertoufa,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,79 070,93 023,71 881,84 566,61 099,71 881,51 934,61 099
+Commune de Guertoufa,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,67 209,79 070,61 099,71 881,51 934,61 099,44 144,51 934
+Commune de Guertoufa,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,57 128,67 209,51 934,61 099,44 144,51 934,37 522,44 144
+Commune de Guertoufa,Hangars (*),Situé en zone urbaine,51 934,61 099,44 144,51 934,37 522,44 144,31 894,37 522
+Commune de Guertoufa,Hangars (*),Situé en zone rurale,44 144,51 934,37 522,44 144,31 894,37 522,27 110,31 894
+Commune de Guertoufa,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,26 508,31 186,22 532,26 508,19 152,22 532,16 279,19 152
+Commune de Guertoufa,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,22 532,26 508,19 152,22 532,16 279,19 152,13 837,16 279
+Commune de Guertoufa,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,25 303,29 768,21 508,25 303,18 282,21 508,15 540,18 282
+Commune de Guertoufa,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 508,25 303,18 282,21 508,15 540,18 282,13 209,15 540
+Commune de Guertoufa,Terrains Nus (*),Terrain dans l'indivision,19 763,23 250,16 799,19 763,14 279,16 799,12 137,14 279
+Commune de Guertoufa,Terrains Nus (*),Terrain industriel,16 898,19 880,15 363,18 074,13 059,15 363,11 100,13 059
+Commune de Guertoufa,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Guertoufa,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Guertoufa,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Guertoufa,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Guertoufa,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Faidja,Individuels (*),Standing,43 605,51 300,39 641,46 636,33 695,39 641,28 641,33 695
+Commune de Faidja,Individuels (*),Amélioré,37 064,43 605,33 695,39 641,28 641,33 695,24 345,28 641
+Commune de Faidja,Individuels (*),Economique,31 505,37 064,28 640,33 695,24 345,28 641,20 693,24 345
+Commune de Faidja,Individuels (*),Précaire,26 779,31 505,24 344,28 640,20 693,24 345,17 589,20 693
+Commune de Faidja,Collectifs et Semi- Collectifs (*),Standing,39 339,46 281,35 763,42 074,30 399,35 763,25 839,30 399
+Commune de Faidja,Collectifs et Semi- Collectifs (*),Amélioré,33 438,39 339,30 398,35 763,25 839,30 399,21 963,25 839
+Commune de Faidja,Collectifs et Semi- Collectifs (*),Economique,28 422,33 438,25 839,30 398,21 963,25 839,18 669,21 963
+Commune de Faidja,Collectifs et Semi- Collectifs (*),Précaire,24 159,28 422,21 963,25 839,18 669,21 963,15 868,18 669
+Commune de Faidja,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,79 070,93 023,71 881,84 566,61 099,71 881,51 934,61 099
+Commune de Faidja,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,67 209,79 070,61 099,71 881,51 934,61 099,44 144,51 934
+Commune de Faidja,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,57 128,67 209,51 934,61 099,44 144,51 934,37 522,44 144
+Commune de Faidja,Hangars (*),Situé en zone urbaine,51 934,61 099,44 144,51 934,37 522,44 144,31 894,37 522
+Commune de Faidja,Hangars (*),Situé en zone rurale,44 144,51 934,37 522,44 144,31 894,37 522,27 110,31 894
+Commune de Faidja,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,26 508,31 186,22 532,26 508,19 152,22 532,16 279,19 152
+Commune de Faidja,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,22 532,26 508,19 152,22 532,16 279,19 152,13 837,16 279
+Commune de Faidja,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,25 303,29 768,21 508,25 303,18 282,21 508,15 540,18 282
+Commune de Faidja,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 508,25 303,18 282,21 508,15 540,18 282,13 209,15 540
+Commune de Faidja,Terrains Nus (*),Terrain dans l'indivision,19 763,23 250,16 799,19 763,14 279,16 799,12 137,14 279
+Commune de Faidja,Terrains Nus (*),Terrain industriel,16 898,19 880,15 363,18 074,13 059,15 363,11 100,13 059
+Commune de Faidja,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Faidja,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Faidja,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Faidja,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Faidja,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Si Abdelghani,Individuels (*),Standing,43 605,51 300,39 641,46 636,33 695,39 641,28 641,33 695
+Commune de Si Abdelghani,Individuels (*),Amélioré,37 064,43 605,33 695,39 641,28 641,33 695,24 345,28 641
+Commune de Si Abdelghani,Individuels (*),Economique,31 505,37 064,28 640,33 695,24 345,28 641,20 693,24 345
+Commune de Si Abdelghani,Individuels (*),Précaire,26 779,31 505,24 344,28 640,20 693,24 345,17 589,20 693
+Commune de Si Abdelghani,Collectifs et Semi- Collectifs (*),Standing,39 339,46 281,35 763,42 074,30 399,35 763,25 839,30 399
+Commune de Si Abdelghani,Collectifs et Semi- Collectifs (*),Amélioré,33 438,39 339,30 398,35 763,25 839,30 399,21 963,25 839
+Commune de Si Abdelghani,Collectifs et Semi- Collectifs (*),Economique,28 422,33 438,25 839,30 398,21 963,25 839,18 669,21 963
+Commune de Si Abdelghani,Collectifs et Semi- Collectifs (*),Précaire,24 159,28 422,21 963,25 839,18 669,21 963,15 868,18 669
+Commune de Si Abdelghani,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,79 070,93 023,71 881,84 566,61 099,71 881,51 934,61 099
+Commune de Si Abdelghani,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,67 209,79 070,61 099,71 881,51 934,61 099,44 144,51 934
+Commune de Si Abdelghani,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,57 128,67 209,51 934,61 099,44 144,51 934,37 522,44 144
+Commune de Si Abdelghani,Hangars (*),Situé en zone urbaine,51 934,61 099,44 144,51 934,37 522,44 144,31 894,37 522
+Commune de Si Abdelghani,Hangars (*),Situé en zone rurale,44 144,51 934,37 522,44 144,31 894,37 522,27 110,31 894
+Commune de Si Abdelghani,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,26 508,31 186,22 532,26 508,19 152,22 532,16 279,19 152
+Commune de Si Abdelghani,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,22 532,26 508,19 152,22 532,16 279,19 152,13 837,16 279
+Commune de Si Abdelghani,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,25 303,29 768,21 508,25 303,18 282,21 508,15 540,18 282
+Commune de Si Abdelghani,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 508,25 303,18 282,21 508,15 540,18 282,13 209,15 540
+Commune de Si Abdelghani,Terrains Nus (*),Terrain dans l'indivision,19 763,23 250,16 799,19 763,14 279,16 799,12 137,14 279
+Commune de Si Abdelghani,Terrains Nus (*),Terrain industriel,16 898,19 880,15 363,18 074,13 059,15 363,11 100,13 059
+Commune de Si Abdelghani,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Si Abdelghani,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Si Abdelghani,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Si Abdelghani,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Si Abdelghani,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893
+Commune de Si Abdelghani,Terrains agricoles en pente (**),Potentialité faible,,,,,901 000,1 060 000,769 385,905 159
+Commune de Tousnina,Individuels (*),Standing,43 605,51 300,39 641,46 636,33 695,39 641,28 641,33 695
+Commune de Tousnina,Individuels (*),Amélioré,37 064,43 605,33 695,39 641,28 641,33 695,24 345,28 641
+Commune de Tousnina,Individuels (*),Economique,31 505,37 064,28 640,33 695,24 345,28 641,20 693,24 345
+Commune de Tousnina,Individuels (*),Précaire,26 779,31 505,24 344,28 640,20 693,24 345,17 589,20 693
+Commune de Tousnina,Collectifs et Semi- Collectifs (*),Standing,39 339,46 281,35 763,42 074,30 399,35 763,25 839,30 399
+Commune de Tousnina,Collectifs et Semi- Collectifs (*),Amélioré,33 438,39 339,30 398,35 763,25 839,30 399,21 963,25 839
+Commune de Tousnina,Collectifs et Semi- Collectifs (*),Economique,28 422,33 438,25 839,30 398,21 963,25 839,18 669,21 963
+Commune de Tousnina,Collectifs et Semi- Collectifs (*),Précaire,24 159,28 422,21 963,25 839,18 669,21 963,15 868,18 669
+Commune de Tousnina,Locaux Commerciaux et locaux à usage professionnels (*),Artère hautement commerciale,79 070,93 023,71 881,84 566,61 099,71 881,51 934,61 099
+Commune de Tousnina,Locaux Commerciaux et locaux à usage professionnels (*),Artère moyennement commerciale,67 209,79 070,61 099,71 881,51 934,61 099,44 144,51 934
+Commune de Tousnina,Locaux Commerciaux et locaux à usage professionnels (*),Artère peu commerciale,57 128,67 209,51 934,61 099,44 144,51 934,37 522,44 144
+Commune de Tousnina,Hangars (*),Situé en zone urbaine,51 934,61 099,44 144,51 934,37 522,44 144,31 894,37 522
+Commune de Tousnina,Hangars (*),Situé en zone rurale,44 144,51 934,37 522,44 144,31 894,37 522,27 110,31 894
+Commune de Tousnina,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,26 508,31 186,22 532,26 508,19 152,22 532,16 279,19 152
+Commune de Tousnina,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,22 532,26 508,19 152,22 532,16 279,19 152,13 837,16 279
+Commune de Tousnina,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,25 303,29 768,21 508,25 303,18 282,21 508,15 540,18 282
+Commune de Tousnina,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 508,25 303,18 282,21 508,15 540,18 282,13 209,15 540
+Commune de Tousnina,Terrains Nus (*),Terrain dans l'indivision,19 763,23 250,16 799,19 763,14 279,16 799,12 137,14 279
+Commune de Tousnina,Terrains Nus (*),Terrain industriel,16 898,19 880,15 363,18 074,13 059,15 363,11 100,13 059
+Commune de Tousnina,Terrains agricoles en plaine(**),Potentialité élevée,,,,,2 040 000,2 400 000,1 734 000,2 040 000
+Commune de Tousnina,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,1 734 000,2 040 000,1 473 900,1 734 000
+Commune de Tousnina,Terrains agricoles en plaine(**),Potentialité faible,,,,,1 470 500,1 730 000,1 252 815,1 473 900
+Commune de Tousnina,Terrains agricoles en pente (**),Potentialité élevée,,,,,1 249 500,1 470 000,1 064 893,1 252 815
+Commune de Tousnina,Terrains agricoles en pente (**),Potentialité moyenne,,,,,1 062 500,1 250 000,905 159,1 064 893

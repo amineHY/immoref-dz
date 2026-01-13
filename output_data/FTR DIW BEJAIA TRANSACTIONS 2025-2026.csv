@@ -1,0 +1,1250 @@
+﻿commune,nature_immeuble,type_immeuble,zone_residentielle_min,zone_residentielle_max,centre_ville_min,centre_ville_max,zone_peripherique_min,zone_peripherique_max,zone_eloignement_min,zone_eloignement_max
+,Individuels (*),Standing,175 000,200 000,165 000,190 000,125 000,140 000,80 000,92 000
+,Individuels (*),Amélioré,140 000,160 000,130 000,150 000,86 000,100 000,67 000,77 000
+,Individuels (*),Economique,95 000,110 000,85 000,95 000,75 000,86 000,57 000,65 000
+,Individuels (*),Précaire,65 000,75 000,57 000,66 000,50 000,60 000,23 000,26 000
+,Collectifs et Semi- Collectifs (*),Standing,155 000,170 000,140 000,160 000,120 000,135 000,80 000,92 000
+,Collectifs et Semi- Collectifs (*),Amélioré,125 000,145 000,120 000,135 000,105 000,120 000,65 000,75 000
+,Collectifs et Semi- Collectifs (*),Economique,70 000,80 000,64 000,74 000,60 000,70 000,45 000,51 000
+,Collectifs et Semi- Collectifs (*),Précaire,49 000,57 000,44 000,50 000,42 000,49 000,30 000,35 000
+,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,155 000,181 000,170 000,195 000,112 000,137 000,69 000,78 000
+,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,146 000,167 000,140 000,160 000,104 000,120 000,65 000,75 000
+,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,134 000,154 000,120 000,138 000,99 000,114 000,63 000,72 000
+,Hangars (*),Situé en zone urbaine,92 000,106 000,84 000,97 000,73 000,84 000,51 000,59 000
+,Hangars (*),Situé en zone rurale,63 000,72 000,54 000,62 000,44 000,51 000,30 000,34 000
+,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,75 000,86 000,74 000,85 000,42 000,48 000,17 000,20 000
+,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,62 000,71 000,61 000,70 000,39 000,45 000,12 000,15 000
+,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,56 000,64 000,54 000,62 000,30 000,35 000,10 000,12 000
+,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,47 000,54 000,39 000,45 000,27 000,31 000,9 000,10 000
+,Terrains Nus (*),Dans l'indivision,33 000,38 000,30 000,35 000,21 000,24 000,8 000,9 000
+,Terrains Nus (*),Terrain industriel,36 000,41 000,39 000,45 000,35 000,40 000,24 000,28 000
+,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Commune de Tichi,Nature de l'Immeuble,Standing,115 000,132 000,98 000,113 000,87 000,100 000,73 000,84 000
+Commune de Tichi,Nature de l'Immeuble,Amélioré,101 000,116 000,89 000,102 000,76 000,87 000,64 000,74 000
+Commune de Tichi,Individuels (*),Economique,89 000,102 000,79 000,91 000,69 000,79 000,55 000,63 000
+Commune de Tichi,Individuels (*),Précaire,61 000,70 000,52 000,60 000,39 000,45 000,33 000,38 000
+Commune de Tichi,Collectifs et Semi- Collectifs (*),Standing,97 000,111 000,85 000,98 000,77 000,88 000,56 000,64 000
+Commune de Tichi,Collectifs et Semi- Collectifs (*),Amélioré,85 000,98 000,75 000,86 000,69 000,79 000,50 000,57 000
+Commune de Tichi,Collectifs et Semi- Collectifs (*),Economique,76 000,87 000,67 000,77 000,60 000,69 000,41 000,47 000
+Commune de Tichi,Collectifs et Semi- Collectifs (*),Précaire,48 000,55 000,43 000,50 000,39 000,45 000,22 000,25 000
+Commune de Tichi,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,135 000,155 000,122 000,140 000,98 000,113 000,54 000,62 000
+Commune de Tichi,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,127 000,146 000,114 000,131 000,95 000,109 000,51 000,59 000
+Commune de Tichi,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,122 000,140 000,106 000,122 000,92 000,106 000,48 000,55 000
+Commune de Tichi,Hangars (*),Situé en zone urbaine,88 000,101 000,87 000,100 000,56 000,64 000,42 000,48 000
+Commune de Tichi,Hangars (*),Situé en zone rurale,71 000,82 000,66 000,76 000,46 000,53 000,35 000,40 000
+Commune de Tichi,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,40 000,46 000,36 000,41 000,21 000,24 000,8 000,9 000
+Commune de Tichi,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,34 000,39 000,32 000,37 000,17 000,20 000,7 000,8 000
+Commune de Tichi,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,36 000,41 000,33 000,38 000,15 000,17 000,6 000,7 000
+Commune de Tichi,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,32 000,37 000,26 000,30 000,14 000,16 000,5 000,6 000
+Commune de Tichi,Terrains Nus (*),Dans l'indivision,22 000,25 000,21 000,24 000,13 000,15 000,3 000,4 000
+Commune de Tichi,Terrains Nus (*),Terrain industriel,29 000,33 000,26 000,30 000,14 000,16 000,6 000,7 000
+Commune de Tichi,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Tichi,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Tichi,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Tichi,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Tichi,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Commune de Souk el tenine,Nature de l'Immeuble,Standing,115 000,132 000,98 000,113 000,87 000,100 000,73 000,84 000
+Commune de Souk el tenine,Nature de l'Immeuble,Amélioré,101 000,116 000,89 000,102 000,76 000,87 000,64 000,74 000
+Commune de Souk el tenine,Individuels (*),Economique,89 000,102 000,79 000,91 000,69 000,79 000,55 000,63 000
+Commune de Souk el tenine,Individuels (*),Précaire,61 000,70 000,52 000,60 000,39 000,45 000,33 000,38 000
+Commune de Souk el tenine,Collectifs et Semi- Collectifs (*),Standing,97 000,111 000,85 000,98 000,77 000,88 000,56 000,64 000
+Commune de Souk el tenine,Collectifs et Semi- Collectifs (*),Amélioré,85 000,98 000,75 000,86 000,69 000,79 000,50 000,57 000
+Commune de Souk el tenine,Collectifs et Semi- Collectifs (*),Economique,76 000,87 000,67 000,77 000,60 000,69 000,41 000,47 000
+Commune de Souk el tenine,Collectifs et Semi- Collectifs (*),Précaire,48 000,55 000,43 000,50 000,39 000,45 000,22 000,25 000
+Commune de Souk el tenine,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,135 000,155 000,122 000,140 000,98 000,113 000,54 000,62 000
+Commune de Souk el tenine,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,127 000,146 000,114 000,131 000,95 000,109 000,51 000,59 000
+Commune de Souk el tenine,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,122 000,140 000,106 000,122 000,92 000,106 000,48 000,55 000
+Commune de Souk el tenine,Hangars (*),Situé en zone urbaine,88 000,101 000,87 000,100 000,56 000,64 000,42 000,48 000
+Commune de Souk el tenine,Hangars (*),Situé en zone rurale,71 000,82 000,66 000,76 000,46 000,53 000,35 000,40 000
+Commune de Souk el tenine,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,40 000,46 000,36 000,41 000,21 000,24 000,8 000,9 000
+Commune de Souk el tenine,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,34 000,39 000,32 000,37 000,17 000,20 000,7 000,8 000
+Commune de Souk el tenine,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,36 000,41 000,33 000,38 000,15 000,17 000,6 000,7 000
+Commune de Souk el tenine,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,32 000,37 000,26 000,30 000,14 000,16 000,5 000,6 000
+Commune de Souk el tenine,Terrains Nus (*),Dans l'indivision,22 000,25 000,21 000,24 000,13 000,15 000,3 000,4 000
+Commune de Souk el tenine,Terrains Nus (*),Terrain industriel,29 000,33 000,26 000,30 000,14 000,16 000,6 000,7 000
+Commune de Souk el tenine,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Souk el tenine,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Souk el tenine,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Souk el tenine,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Souk el tenine,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Commune de Souk el tenine,Terrains Agricoles en Pente (**),Potentialité faible,,,,,4 000 000,5 500 000,3 500 000,4 000 000
+,Individuels (*),Standing,115 000,132 000,98 000,113 000,87 000,100 000,73 000,84 000
+,Individuels (*),Amélioré,101 000,116 000,89 000,102 000,76 000,87 000,64 000,74 000
+,Individuels (*),Economique,89 000,102 000,79 000,91 000,69 000,79 000,55 000,63 000
+,Individuels (*),Précaire,61 000,70 000,52 000,60 000,39 000,45 000,33 000,38 000
+,Collectifs et Semi- Collectifs (*),Standing,97 000,111 000,85 000,98 000,77 000,88 000,56 000,64 000
+,Collectifs et Semi- Collectifs (*),Amélioré,85 000,98 000,75 000,86 000,69 000,79 000,50 000,57 000
+,Collectifs et Semi- Collectifs (*),Economique,76 000,87 000,67 000,77 000,60 000,69 000,41 000,47 000
+,Collectifs et Semi- Collectifs (*),Précaire,48 000,55 000,43 000,50 000,39 000,45 000,22 000,25 000
+,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,135 000,155 000,122 000,140 000,98 000,113 000,54 000,62 000
+,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,127 000,146 000,114 000,131 000,95 000,109 000,51 000,59 000
+,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,122 000,140 000,106 000,122 000,92 000,106 000,48 000,55 000
+,Hangars (*),Situé en zone urbaine,88 000,101 000,87 000,100 000,56 000,64 000,42 000,48 000
+,Hangars (*),Situé en zone rurale,71 000,82 000,66 000,76 000,46 000,53 000,35 000,40 000
+,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,40 000,46 000,36 000,41 000,21 000,24 000,8 000,9 000
+,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,34 000,39 000,32 000,37 000,17 000,20 000,7 000,8 000
+,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,36 000,41 000,33 000,38 000,15 000,17 000,6 000,7 000
+,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,32 000,37 000,26 000,30 000,14 000,16 000,5 000,6 000
+,Terrains Nus (*),Dans l'indivision,22 000,25 000,21 000,24 000,13 000,15 000,3 000,4 000
+,Terrains Nus (*),Terrain industriel,29 000,33 000,26 000,30 000,14 000,16 000,6 000,7 000
+,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+,Terrains Agricoles en Pente (**),Potentialité moyenne Potentialité faible,,,,,5 500 000 4 000 000,5 500 000,3 500 000,4 000 000
+Commune de Boukhlifa,Nature de l'Immeuble,Standing,115 000,132 000,98 000,113 000,87 000,100 000,73 000,84 000
+Commune de Boukhlifa,Nature de l'Immeuble,Amélioré,101 000,116 000,89 000,102 000,76 000,87 000,64 000,74 000
+Commune de Boukhlifa,Individuels (*),Economique,89 000,102 000,79 000,91 000,69 000,79 000,55 000,63 000
+Commune de Boukhlifa,Individuels (*),Précaire,61 000,70 000,52 000,60 000,39 000,45 000,33 000,38 000
+Commune de Boukhlifa,Collectifs et Semi- Collectifs (*),Standing,97 000,111 000,85 000,98 000,77 000,88 000,56 000,64 000
+Commune de Boukhlifa,Collectifs et Semi- Collectifs (*),Amélioré,85 000,98 000,75 000,86 000,69 000,79 000,50 000,57 000
+Commune de Boukhlifa,Collectifs et Semi- Collectifs (*),Economique,76 000,87 000,67 000,77 000,60 000,69 000,41 000,47 000
+Commune de Boukhlifa,Collectifs et Semi- Collectifs (*),Précaire,48 000,55 000,43 000,50 000,39 000,45 000,22 000,25 000
+Commune de Boukhlifa,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,135 000,155 000,122 000,140 000,98 000,113 000,54 000,62 000
+Commune de Boukhlifa,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,127 000,146 000,114 000,131 000,95 000,109 000,51 000,59 000
+Commune de Boukhlifa,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,122 000,140 000,106 000,122 000,92 000,106 000,48 000,55 000
+Commune de Boukhlifa,Hangars (*),Situé en zone urbaine,88 000,101 000,87 000,100 000,56 000,64 000,42 000,48 000
+Commune de Boukhlifa,Hangars (*),Situé en zone rurale,71 000,82 000,66 000,76 000,46 000,53 000,35 000,40 000
+Commune de Boukhlifa,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,40 000,46 000,36 000,41 000,21 000,24 000,8 000,9 000
+Commune de Boukhlifa,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,34 000,39 000,32 000,37 000,17 000,20 000,7 000,8 000
+Commune de Boukhlifa,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,36 000,41 000,33 000,38 000,15 000,17 000,6 000,7 000
+Commune de Boukhlifa,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,32 000,37 000,26 000,30 000,14 000,16 000,5 000,6 000
+Commune de Boukhlifa,Terrains Nus (*),Dans l'indivision,22 000,25 000,21 000,24 000,13 000,15 000,3 000,4 000
+Commune de Boukhlifa,Terrains Nus (*),Terrain industriel,29 000,33 000,26 000,30 000,14 000,16 000,6 000,7 000
+Commune de Boukhlifa,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Boukhlifa,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Boukhlifa,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Boukhlifa,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Boukhlifa,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Unknown,Nature de l'Immeuble,Standing,115 000,132 000,98 000,113 000,87 000,100 000,73 000,84 000
+Unknown,Nature de l'Immeuble,Amélioré,101 000,116 000,89 000,102 000,76 000,87 000,64 000,74 000
+Unknown,Individuels (*),Economique,89 000,102 000,79 000,91 000,69 000,79 000,55 000,63 000
+Unknown,Individuels (*),Précaire,61 000,70 000,52 000,60 000,39 000,45 000,33 000,38 000
+Unknown,Collectifs et Semi- Collectifs (*),Standing,97 000,111 000,85 000,98 000,77 000,88 000,56 000,64 000
+Unknown,Collectifs et Semi- Collectifs (*),Amélioré,85 000,98 000,75 000,86 000,69 000,79 000,50 000,57 000
+Unknown,Collectifs et Semi- Collectifs (*),Economique,76 000,87 000,67 000,77 000,60 000,69 000,41 000,47 000
+Unknown,Collectifs et Semi- Collectifs (*),Précaire,48 000,55 000,43 000,50 000,39 000,45 000,22 000,25 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,135 000,155 000,122 000,140 000,98 000,113 000,54 000,62 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,127 000,146 000,114 000,131 000,95 000,109 000,51 000,59 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,122 000,140 000,106 000,122 000,92 000,106 000,48 000,55 000
+Unknown,Hangars (*),Situé en zone urbaine,88 000,101 000,87 000,100 000,56 000,64 000,42 000,48 000
+Unknown,Hangars (*),Situé en zone rurale,71 000,82 000,66 000,76 000,46 000,53 000,35 000,40 000
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,40 000,46 000,36 000,41 000,21 000,24 000,8 000,9 000
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,34 000,39 000,32 000,37 000,17 000,20 000,7 000,8 000
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,36 000,41 000,33 000,38 000,15 000,17 000,6 000,7 000
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,32 000,37 000,26 000,30 000,14 000,16 000,5 000,6 000
+Unknown,Terrains Nus (*),Dans l'indivision,22 000,25 000,21 000,24 000,13 000,15 000,3 000,4 000
+Unknown,Terrains Nus (*),Terrain industriel,29 000,33 000,26 000,30 000,14 000,16 000,6 000,7 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Unknown,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Unknown,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Unknown,Nature de l'Immeuble,Standing,98 000,113 000,86 000,99 000,85 000,98 000,70 000,80 000
+Unknown,Nature de l'Immeuble,Amélioré,84 000,97 000,77 000,88 000,75 000,86 000,63 000,72 000
+Unknown,Individuels (*),Economique,74 000,85 000,67 000,77 000,68 000,78 000,57 000,65 000
+Unknown,Individuels (*),Précaire,42 000,48 000,38 000,44 000,28 000,32 000,21 000,24 000
+Unknown,Collectifs et Semi- Collectifs (*),Standing,85 000,100 000,80 000,90 000,69 000,79 000,61 000,70 000
+Unknown,Collectifs et Semi- Collectifs (*),Amélioré,75 000,85 000,70 000,80 000,63 000,72 000,56 000,64 000
+Unknown,Collectifs et Semi- Collectifs (*),Economique,63 000,72 000,60 000,69 000,58 000,67 000,49 000,56 000
+Unknown,Collectifs et Semi- Collectifs (*),Précaire,38 000,44 000,35 000,40 000,32 000,37 000,24 000,28 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,103 000,118 000,113 000,130 000,85 000,98 000,59 000,68 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,87 000,100 000,93 000,107 000,74 000,85 000,58 000,67 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,66 000,76 000,75 000,87 000,66 000,76 000,55 000,63 000
+Unknown,Hangars (*),Situé en zone urbaine,140 000,161 000,131 000,151 000,109 000,125 000,83 000,95 000
+Unknown,Hangars (*),Situé en zone rurale,101 000,116 000,105 000,121 000,88 000,101 000,67 000,77 000
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,39 000,45 000,38 000,44 000,25 000,29 000,14 000,16 000
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,34 000,39 000,33 000,38 000,21 000,24 000,10 000,12 000
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,29 000,33 000,27 000,31 000,15 000,17 000,7 000,8 000
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,27 000,31 000,26 000,30 000,13 000,15 000,6 000,7 000
+Unknown,Terrains Nus (*),Dans l'indivision,25 000,29 000,24 000,28 000,11 000,13 000,5 000,6 000
+Unknown,Terrains Nus (*),Terrain industriel,37 000,43 000,40 000,46 000,22 000,26 000,17 000,20 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Unknown,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Unknown,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Unknown,Nature de l'Immeuble,Standing,98 000,113 000,86 000,99 000,85 000,98 000,70 000,80 000
+Unknown,Nature de l'Immeuble,Amélioré,84 000,97 000,77 000,88 000,75 000,86 000,63 000,72 000
+Unknown,Individuels (*),Economique,74 000,85 000,67 000,77 000,68 000,78 000,57 000,65 000
+Unknown,Individuels (*),Précaire,42 000,48 000,38 000,44 000,28 000,32 000,21 000,24 000
+Unknown,Collectifs et Semi- Collectifs (*),Standing,85 000,100 000,80 000,90 000,69 000,79 000,61 000,70 000
+Unknown,Collectifs et Semi- Collectifs (*),Amélioré,75 000,85 000,70 000,80 000,63 000,72 000,56 000,64 000
+Unknown,Collectifs et Semi- Collectifs (*),Economique,63 000,72 000,60 000,69 000,58 000,67 000,49 000,56 000
+Unknown,Collectifs et Semi- Collectifs (*),Précaire,38 000,44 000,35 000,40 000,32 000,37 000,24 000,28 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,103 000,118 000,113 000,130 000,85 000,98 000,59 000,68 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,87 000,100 000,93 000,107 000,74 000,85 000,58 000,67 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,66 000,76 000,75 000,87 000,66 000,76 000,55 000,63 000
+Unknown,Hangars (*),Situé en zone urbaine,140 000,161 000,131 000,151 000,109 000,125 000,83 000,95 000
+Unknown,Hangars (*),Situé en zone rurale,101 000,116 000,105 000,121 000,88 000,101 000,67 000,77 000
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,39 000,45 000,38 000,44 000,25 000,29 000,14 000,16 000
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,34 000,39 000,33 000,38 000,21 000,24 000,10 000,12 000
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,29 000,33 000,27 000,31 000,15 000,17 000,7 000,8 000
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,27 000,31 000,26 000,30 000,13 000,15 000,6 000,7 000
+Unknown,Terrains Nus (*),Dans l'indivision,25 000,29 000,24 000,28 000,11 000,13 000,5 000,6 000
+Unknown,Terrains Nus (*),Terrain industriel,37 000,43 000,40 000,46 000,22 000,26 000,17 000,20 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Unknown,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Unknown,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Commune de Tala hamza,Nature de l'Immeuble,Standing,98 000,113 000,86 000,99 000,85 000,98 000,70 000,80 000
+Commune de Tala hamza,Nature de l'Immeuble,Amélioré,84 000,97 000,77 000,88 000,75 000,86 000,63 000,72 000
+Commune de Tala hamza,Individuels (*),Economique,74 000,85 000,67 000,77 000,68 000,78 000,57 000,65 000
+Commune de Tala hamza,Individuels (*),Précaire,42 000,48 000,38 000,44 000,28 000,32 000,21 000,24 000
+Commune de Tala hamza,Collectifs et Semi- Collectifs (*),Standing,85 000,100 000,80 000,90 000,69 000,79 000,61 000,70 000
+Commune de Tala hamza,Collectifs et Semi- Collectifs (*),Amélioré,75 000,85 000,70 000,80 000,63 000,72 000,56 000,64 000
+Commune de Tala hamza,Collectifs et Semi- Collectifs (*),Economique,63 000,72 000,60 000,69 000,58 000,67 000,49 000,56 000
+Commune de Tala hamza,Collectifs et Semi- Collectifs (*),Précaire,38 000,44 000,35 000,40 000,32 000,37 000,24 000,28 000
+Commune de Tala hamza,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,103 000,118 000,113 000,130 000,85 000,98 000,59 000,68 000
+Commune de Tala hamza,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,87 000,100 000,93 000,107 000,74 000,85 000,58 000,67 000
+Commune de Tala hamza,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,66 000,76 000,75 000,87 000,66 000,76 000,55 000,63 000
+Commune de Tala hamza,Hangars (*),Situé en zone urbaine,140 000,161 000,131 000,151 000,109 000,125 000,83 000,95 000
+Commune de Tala hamza,Hangars (*),Situé en zone rurale,101 000,116 000,105 000,121 000,88 000,101 000,67 000,77 000
+Commune de Tala hamza,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,39 000,45 000,38 000,44 000,25 000,29 000,14 000,16 000
+Commune de Tala hamza,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,34 000,39 000,33 000,38 000,21 000,24 000,10 000,12 000
+Commune de Tala hamza,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,29 000,33 000,27 000,31 000,15 000,17 000,7 000,8 000
+Commune de Tala hamza,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,27 000,31 000,26 000,30 000,13 000,15 000,6 000,7 000
+Commune de Tala hamza,Terrains Nus (*),Dans l'indivision,25 000,29 000,24 000,28 000,11 000,13 000,5 000,6 000
+Commune de Tala hamza,Terrains Nus (*),Terrain industriel,37 000,43 000,40 000,46 000,22 000,26 000,17 000,20 000
+Commune de Tala hamza,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Tala hamza,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Tala hamza,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Tala hamza,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Tala hamza,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Commune de Oued ghir,Nature de l'Immeuble,Standing,98 000,113 000,86 000,99 000,85 000,98 000,70 000,80 000
+Commune de Oued ghir,Nature de l'Immeuble,Amélioré,84 000,97 000,77 000,88 000,75 000,86 000,63 000,72 000
+Commune de Oued ghir,Individuels (*),Economique,74 000,85 000,67 000,77 000,68 000,78 000,57 000,65 000
+Commune de Oued ghir,Individuels (*),Précaire,42 000,48 000,38 000,44 000,28 000,32 000,21 000,24 000
+Commune de Oued ghir,Collectifs et Semi- Collectifs (*),Standing,85 000,100 000,80 000,90 000,69 000,79 000,61 000,70 000
+Commune de Oued ghir,Collectifs et Semi- Collectifs (*),Amélioré,75 000,85 000,70 000,80 000,63 000,72 000,56 000,64 000
+Commune de Oued ghir,Collectifs et Semi- Collectifs (*),Economique,63 000,72 000,60 000,69 000,58 000,67 000,49 000,56 000
+Commune de Oued ghir,Collectifs et Semi- Collectifs (*),Précaire,38 000,44 000,35 000,40 000,32 000,37 000,24 000,28 000
+Commune de Oued ghir,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,103 000,118 000,113 000,130 000,85 000,98 000,59 000,68 000
+Commune de Oued ghir,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,87 000,100 000,93 000,107 000,74 000,85 000,58 000,67 000
+Commune de Oued ghir,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,66 000,76 000,75 000,87 000,66 000,76 000,55 000,63 000
+Commune de Oued ghir,Hangars (*),Situé en zone urbaine,140 000,161 000,131 000,151 000,109 000,125 000,83 000,95 000
+Commune de Oued ghir,Hangars (*),Situé en zone rurale,101 000,116 000,105 000,121 000,88 000,101 000,67 000,77 000
+Commune de Oued ghir,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,39 000,45 000,38 000,44 000,25 000,29 000,14 000,16 000
+Commune de Oued ghir,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,34 000,39 000,33 000,38 000,21 000,24 000,10 000,12 000
+Commune de Oued ghir,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,29 000,33 000,27 000,31 000,15 000,17 000,7 000,8 000
+Commune de Oued ghir,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,27 000,31 000,26 000,30 000,13 000,15 000,6 000,7 000
+Commune de Oued ghir,Terrains Nus (*),Dans l'indivision,25 000,29 000,24 000,28 000,11 000,13 000,5 000,6 000
+Commune de Oued ghir,Terrains Nus (*),Terrain industriel,37 000,43 000,40 000,46 000,22 000,26 000,17 000,20 000
+Commune de Oued ghir,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Oued ghir,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Oued ghir,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Oued ghir,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Oued ghir,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Commune de Tazmalt,Nature de l'Immeuble,Standing,97 000,111 000,85 000,98 000,74 000,85 000,63 000,72 000
+Commune de Tazmalt,Nature de l'Immeuble,Amélioré,84 000,97 000,78 000,90 000,66 000,76 000,57 000,65 000
+Commune de Tazmalt,Individuels (*),Economique,73 000,84 000,68 000,78 000,60 000,69 000,49 000,56 000
+Commune de Tazmalt,Individuels (*),Précaire,43 000,49 000,40 000,46 000,25 000,29 000,17 000,19 000
+Commune de Tazmalt,Collectifs et Semi- Collectifs (*),Standing,77 000,88 000,73 000,84 000,64 000,74 000,54 000,62 000
+Commune de Tazmalt,Collectifs et Semi- Collectifs (*),Amélioré,66 000,76 000,65 000,75 000,53 000,61 000,43 000,49 000
+Commune de Tazmalt,Collectifs et Semi- Collectifs (*),Economique,60 000,69 000,58 000,67 000,52 000,60 000,39 000,45 000
+Commune de Tazmalt,Collectifs et Semi- Collectifs (*),Précaire,30 000,34 000,29 000,33 000,23 000,26 000,20 000,23 000
+Commune de Tazmalt,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,103 000,118 000,94 000,108 000,73 000,84 000,52 000,60 000
+Commune de Tazmalt,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,96 000,110 000,88 000,101 000,69 000,79 000,50 000,57 000
+Commune de Tazmalt,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,78 000,90 000,82 000,94 000,65 000,75 000,48 000,55 000
+Commune de Tazmalt,Hangars (*),Situé en zone urbaine,85 000,98 000,84 000,97 000,57 000,65 000,33 000,38 000
+Commune de Tazmalt,Hangars (*),Situé en zone rurale,28 000,32 000,26 000,30 000,33 000,38 000,19 000,22 000
+Commune de Tazmalt,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,31 000,36 000,29 000,33 000,21 000,24 000,11 000,13 000
+Commune de Tazmalt,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,29 000,32 000,24 000,28 000,20 000,23 000,11 000,12 000
+Commune de Tazmalt,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,24 000,28 000,23 000,26 000,16 000,18 000,8 000,9 000
+Commune de Tazmalt,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,22 000,25 000,21 000,24 000,15 000,17 000,7 000,8 000
+Commune de Tazmalt,Terrains Nus (*),Dans l'indivision,20 000,23 000,19 000,21 000,13 000,15 000,6 000,7 000
+Commune de Tazmalt,Terrains Nus (*),Terrain industriel,37 000,43 000,32 000,37 000,23 000,26 000,16 000,18 000
+Commune de Tazmalt,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Tazmalt,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Tazmalt,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Tazmalt,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Tazmalt,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Unknown,Individuels (*),Standing,97 000,111 000,85 000,98 000,74 000,85 000,63 000,72 000
+Unknown,Individuels (*),Amélioré,84 000,97 000,78 000,90 000,66 000,76 000,57 000,65 000
+Unknown,Individuels (*),Economique,73 000,84 000,68 000,78 000,60 000,69 000,49 000,56 000
+Unknown,Individuels (*),Précaire,43 000,49 000,40 000,46 000,25 000,29 000,17 000,19 000
+Unknown,Collectifs et Semi- Collectifs (*),Standing,77 000,88 000,73 000,84 000,64 000,74 000,54 000,62 000
+Unknown,Collectifs et Semi- Collectifs (*),Amélioré,66 000,76 000,65 000,75 000,53 000,61 000,43 000,49 000
+Unknown,Collectifs et Semi- Collectifs (*),Economique,60 000,69 000,58 000,67 000,52 000,60 000,39 000,45 000
+Unknown,Collectifs et Semi- Collectifs (*),Précaire,30 000,34 000,29 000,33 000,23 000,26 000,20 000,23 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,103 000,118 000,94 000,108 000,73 000,84 000,52 000,60 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,96 000,110 000,88 000,101 000,69 000,79 000,50 000,57 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,78 000,90 000,82 000,94 000,65 000,75 000,48 000,55 000
+Unknown,Hangars (*),Situé en zone urbaine,85 000,98 000,84 000,97 000,57 000,65 000,33 000,38 000
+Unknown,Hangars (*),Situé en zone rurale,28 000,32 000,26 000,30 000,33 000,38 000,19 000,22 000
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,31 000,36 000,29 000,33 000,21 000,24 000,11 000,13 000
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,29 000,32 000,24 000,28 000,20 000,23 000,11 000,12 000
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,24 000,28 000,23 000,26 000,16 000,18 000,8 000,9 000
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,22 000,25 000,21 000,24 000,15 000,17 000,7 000,8 000
+Unknown,Terrains Nus (*),Dans l'indivision,20 000,23 000,19 000,21 000,13 000,15 000,6 000,7 000
+Unknown,Terrains Nus (*),Terrain industriel,37 000,43 000,32 000,37 000,23 000,26 000,16 000,18 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Unknown,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Unknown,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Commune de Beni ksila,Nature de l'Immeuble,Standing,97 000,111 000,85 000,98 000,74 000,85 000,63 000,72 000
+Commune de Beni ksila,Nature de l'Immeuble,Amélioré,84 000,97 000,78 000,90 000,66 000,76 000,57 000,65 000
+Commune de Beni ksila,Individuels (*),Economique,73 000,84 000,68 000,78 000,60 000,69 000,49 000,56 000
+Commune de Beni ksila,Individuels (*),Précaire,43 000,49 000,40 000,46 000,25 000,29 000,17 000,19 000
+Commune de Beni ksila,Collectifs et Semi- Collectifs (*),Standing,77 000,88 000,73 000,84 000,64 000,74 000,54 000,62 000
+Commune de Beni ksila,Collectifs et Semi- Collectifs (*),Amélioré,66 000,76 000,65 000,75 000,53 000,61 000,43 000,49 000
+Commune de Beni ksila,Collectifs et Semi- Collectifs (*),Economique,60 000,69 000,58 000,67 000,52 000,60 000,39 000,45 000
+Commune de Beni ksila,Collectifs et Semi- Collectifs (*),Précaire,30 000,34 000,29 000,33 000,23 000,26 000,20 000,23 000
+Commune de Beni ksila,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,103 000,118 000,94 000,108 000,73 000,84 000,52 000,60 000
+Commune de Beni ksila,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,96 000,110 000,88 000,101 000,69 000,79 000,50 000,57 000
+Commune de Beni ksila,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,78 000,90 000,82 000,94 000,65 000,75 000,48 000,55 000
+Commune de Beni ksila,Hangars (*),Situé en zone urbaine,85 000,98 000,84 000,97 000,57 000,65 000,33 000,38 000
+Commune de Beni ksila,Hangars (*),Situé en zone rurale,28 000,32 000,26 000,30 000,33 000,38 000,19 000,22 000
+Commune de Beni ksila,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,31 000,36 000,29 000,33 000,21 000,24 000,11 000,13 000
+Commune de Beni ksila,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,29 000,32 000,24 000,28 000,20 000,23 000,11 000,12 000
+Commune de Beni ksila,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,24 000,28 000,23 000,26 000,16 000,18 000,8 000,9 000
+Commune de Beni ksila,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,22 000,25 000,21 000,24 000,15 000,17 000,7 000,8 000
+Commune de Beni ksila,Terrains Nus (*),Dans l'indivision,20 000,23 000,19 000,21 000,13 000,15 000,6 000,7 000
+Commune de Beni ksila,Terrains Nus (*),Terrain industriel,37 000,43 000,32 000,37 000,23 000,26 000,16 000,18 000
+Commune de Beni ksila,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Beni ksila,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Beni ksila,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Beni ksila,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Beni ksila,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Commune de Kherrata,Nature de l'Immeuble,Standing,97 000,111 000,85 000,98 000,74 000,85 000,63 000,72 000
+Commune de Kherrata,Nature de l'Immeuble,Amélioré,84 000,97 000,78 000,90 000,66 000,76 000,57 000,65 000
+Commune de Kherrata,Individuels (*),Economique,73 000,84 000,68 000,78 000,60 000,69 000,49 000,56 000
+Commune de Kherrata,Individuels (*),Précaire,43 000,49 000,40 000,46 000,25 000,29 000,17 000,19 000
+Commune de Kherrata,Collectifs et Semi- Collectifs (*),Standing,77 000,88 000,73 000,84 000,64 000,74 000,54 000,62 000
+Commune de Kherrata,Collectifs et Semi- Collectifs (*),Amélioré,66 000,76 000,65 000,75 000,53 000,61 000,43 000,49 000
+Commune de Kherrata,Collectifs et Semi- Collectifs (*),Economique,60 000,69 000,58 000,67 000,52 000,60 000,39 000,45 000
+Commune de Kherrata,Collectifs et Semi- Collectifs (*),Précaire,30 000,34 000,29 000,33 000,23 000,26 000,20 000,23 000
+Commune de Kherrata,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,103 000,118 000,94 000,108 000,73 000,84 000,52 000,60 000
+Commune de Kherrata,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,96 000,110 000,88 000,101 000,69 000,79 000,50 000,57 000
+Commune de Kherrata,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,78 000,90 000,82 000,94 000,65 000,75 000,48 000,55 000
+Commune de Kherrata,Hangars (*),Situé en zone urbaine,85 000,98 000,84 000,97 000,57 000,65 000,33 000,38 000
+Commune de Kherrata,Hangars (*),Situé en zone rurale,28 000,32 000,26 000,30 000,33 000,38 000,19 000,22 000
+Commune de Kherrata,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,31 000,36 000,29 000,33 000,21 000,24 000,11 000,13 000
+Commune de Kherrata,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,29 000,32 000,24 000,28 000,20 000,23 000,11 000,12 000
+Commune de Kherrata,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,24 000,28 000,23 000,26 000,16 000,18 000,8 000,9 000
+Commune de Kherrata,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,22 000,25 000,21 000,24 000,15 000,17 000,7 000,8 000
+Commune de Kherrata,Terrains Nus (*),Dans l'indivision,20 000,23 000,19 000,21 000,13 000,15 000,6 000,7 000
+Commune de Kherrata,Terrains Nus (*),Terrain industriel,37 000,43 000,32 000,37 000,23 000,26 000,16 000,18 000
+Commune de Kherrata,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Kherrata,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Kherrata,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Kherrata,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Kherrata,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Unknown,Nature de l'Immeuble,Standing,97 000,111 000,85 000,98 000,74 000,85 000,63 000,72 000
+Unknown,Nature de l'Immeuble,Amélioré,84 000,97 000,78 000,90 000,66 000,76 000,57 000,65 000
+Unknown,Individuels (*),Economique,73 000,84 000,68 000,78 000,60 000,69 000,49 000,56 000
+Unknown,Individuels (*),Précaire,43 000,49 000,40 000,46 000,25 000,29 000,17 000,19 000
+Unknown,Collectifs et Semi- Collectifs (*),Standing,77 000,88 000,73 000,84 000,64 000,74 000,54 000,62 000
+Unknown,Collectifs et Semi- Collectifs (*),Amélioré,66 000,76 000,65 000,75 000,53 000,61 000,43 000,49 000
+Unknown,Collectifs et Semi- Collectifs (*),Economique,60 000,69 000,58 000,67 000,52 000,60 000,39 000,45 000
+Unknown,Collectifs et Semi- Collectifs (*),Précaire,30 000,34 000,29 000,33 000,23 000,26 000,20 000,23 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,103 000,118 000,94 000,108 000,73 000,84 000,52 000,60 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,96 000,110 000,88 000,101 000,69 000,79 000,50 000,57 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,78 000,90 000,82 000,94 000,65 000,75 000,48 000,55 000
+Unknown,Hangars (*),Situé en zone urbaine,85 000,98 000,84 000,97 000,57 000,65 000,33 000,38 000
+Unknown,Hangars (*),Situé en zone rurale,28 000,32 000,26 000,30 000,33 000,38 000,19 000,22 000
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,31 000,36 000,29 000,33 000,21 000,24 000,11 000,13 000
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,29 000,32 000,24 000,28 000,20 000,23 000,11 000,12 000
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,24 000,28 000,23 000,26 000,16 000,18 000,8 000,9 000
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,22 000,25 000,21 000,24 000,15 000,17 000,7 000,8 000
+Unknown,Terrains Nus (*),Dans l'indivision,20 000,23 000,19 000,21 000,13 000,15 000,6 000,7 000
+Unknown,Terrains Nus (*),Terrain industriel,37 000,43 000,32 000,37 000,23 000,26 000,16 000,18 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Unknown,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Unknown,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Commune de Seddouk,Individuels (*),Standing,97 000,111 000,85 000,98 000,74 000,85 000,63 000,72 000
+Commune de Seddouk,Individuels (*),Amélioré,84 000,97 000,78 000,90 000,66 000,76 000,57 000,65 000
+Commune de Seddouk,Individuels (*),Economique,73 000,84 000,68 000,78 000,60 000,69 000,49 000,56 000
+Commune de Seddouk,Individuels (*),Précaire,43 000,49 000,40 000,46 000,25 000,29 000,17 000,19 000
+Commune de Seddouk,Collectifs et Semi- Collectifs (*),Standing,77 000,88 000,73 000,84 000,64 000,74 000,54 000,62 000
+Commune de Seddouk,Collectifs et Semi- Collectifs (*),Amélioré,66 000,76 000,65 000,75 000,53 000,61 000,43 000,49 000
+Commune de Seddouk,Collectifs et Semi- Collectifs (*),Economique,60 000,69 000,58 000,67 000,52 000,60 000,39 000,45 000
+Commune de Seddouk,Collectifs et Semi- Collectifs (*),Précaire,30 000,34 000,29 000,33 000,23 000,26 000,20 000,23 000
+Commune de Seddouk,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,103 000,118 000,94 000,108 000,73 000,84 000,52 000,60 000
+Commune de Seddouk,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,96 000,110 000,88 000,101 000,69 000,79 000,50 000,57 000
+Commune de Seddouk,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,78 000,90 000,82 000,94 000,65 000,75 000,48 000,55 000
+Commune de Seddouk,Hangars (*),Situé en zone urbaine,85 000,98 000,84 000,97 000,57 000,65 000,33 000,38 000
+Commune de Seddouk,Hangars (*),Situé en zone rurale,28 000,32 000,26 000,30 000,33 000,38 000,19 000,22 000
+Commune de Seddouk,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,31 000,36 000,29 000,33 000,21 000,24 000,11 000,13 000
+Commune de Seddouk,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,29 000,32 000,24 000,28 000,20 000,23 000,11 000,12 000
+Commune de Seddouk,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,24 000,28 000,23 000,26 000,16 000,18 000,8 000,9 000
+Commune de Seddouk,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,22 000,25 000,21 000,24 000,15 000,17 000,7 000,8 000
+Commune de Seddouk,Terrains Nus (*),Dans l'indivision,20 000,23 000,19 000,21 000,13 000,15 000,6 000,7 000
+Commune de Seddouk,Terrains Nus (*),Terrain industriel,37 000,43 000,32 000,37 000,23 000,26 000,16 000,18 000
+Commune de Seddouk,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Seddouk,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Seddouk,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Seddouk,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Seddouk,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Commune de sidi aich,Nature de l'Immeuble,Standing,97 000,111 000,85 000,98 000,74 000,85 000,63 000,72 000
+Commune de sidi aich,Nature de l'Immeuble,Amélioré,84 000,97 000,78 000,90 000,66 000,76 000,57 000,65 000
+Commune de sidi aich,Individuels (*),Economique,73 000,84 000,68 000,78 000,60 000,69 000,49 000,56 000
+Commune de sidi aich,Individuels (*),Précaire,43 000,49 000,40 000,46 000,25 000,29 000,17 000,19 000
+Commune de sidi aich,Collectifs et Semi- Collectifs (*),Standing,77 000,88 000,73 000,84 000,64 000,74 000,54 000,62 000
+Commune de sidi aich,Collectifs et Semi- Collectifs (*),Amélioré,66 000,76 000,65 000,75 000,53 000,61 000,43 000,49 000
+Commune de sidi aich,Collectifs et Semi- Collectifs (*),Economique,60 000,69 000,58 000,67 000,52 000,60 000,39 000,45 000
+Commune de sidi aich,Collectifs et Semi- Collectifs (*),Précaire,30 000,34 000,29 000,33 000,23 000,26 000,20 000,23 000
+Commune de sidi aich,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,103 000,118 000,94 000,108 000,73 000,84 000,52 000,60 000
+Commune de sidi aich,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,96 000,110 000,88 000,101 000,69 000,79 000,50 000,57 000
+Commune de sidi aich,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,78 000,90 000,82 000,94 000,65 000,75 000,48 000,55 000
+Commune de sidi aich,Hangars (*),Situé en zone urbaine,85 000,98 000,84 000,97 000,57 000,65 000,33 000,38 000
+Commune de sidi aich,Hangars (*),Situé en zone rurale,28 000,32 000,26 000,30 000,33 000,38 000,19 000,22 000
+Commune de sidi aich,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,31 000,36 000,29 000,33 000,21 000,24 000,11 000,13 000
+Commune de sidi aich,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,29 000,32 000,24 000,28 000,20 000,23 000,11 000,12 000
+Commune de sidi aich,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,24 000,28 000,23 000,26 000,16 000,18 000,8 000,9 000
+Commune de sidi aich,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,22 000,25 000,21 000,24 000,15 000,17 000,7 000,8 000
+Commune de sidi aich,Terrains Nus (*),Dans l'indivision,20 000,23 000,19 000,21 000,13 000,15 000,6 000,7 000
+Commune de sidi aich,Terrains Nus (*),Terrain industriel,37 000,43 000,32 000,37 000,23 000,26 000,16 000,18 000
+Commune de sidi aich,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de sidi aich,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de sidi aich,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de sidi aich,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de sidi aich,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Commune de Fenaia el maten,Nature de l'Immeuble,Standing,97 000,111 000,85 000,98 000,74 000,85 000,63 000,72 000
+Commune de Fenaia el maten,Nature de l'Immeuble,Amélioré,84 000,97 000,78 000,90 000,66 000,76 000,57 000,65 000
+Commune de Fenaia el maten,Individuels (*),Economique,73 000,84 000,68 000,78 000,60 000,69 000,49 000,56 000
+Commune de Fenaia el maten,Individuels (*),Précaire,43 000,49 000,40 000,46 000,25 000,29 000,17 000,19 000
+Commune de Fenaia el maten,Collectifs et Semi- Collectifs (*),Standing,77 000,88 000,73 000,84 000,64 000,74 000,54 000,62 000
+Commune de Fenaia el maten,Collectifs et Semi- Collectifs (*),Amélioré,66 000,76 000,65 000,75 000,53 000,61 000,43 000,49 000
+Commune de Fenaia el maten,Collectifs et Semi- Collectifs (*),Economique,60 000,69 000,58 000,67 000,52 000,60 000,39 000,45 000
+Commune de Fenaia el maten,Collectifs et Semi- Collectifs (*),Précaire,30 000,34 000,29 000,33 000,23 000,26 000,20 000,23 000
+Commune de Fenaia el maten,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,103 000,118 000,94 000,108 000,73 000,84 000,52 000,60 000
+Commune de Fenaia el maten,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,96 000,110 000,88 000,101 000,69 000,79 000,50 000,57 000
+Commune de Fenaia el maten,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,78 000,90 000,82 000,94 000,65 000,75 000,48 000,55 000
+Commune de Fenaia el maten,Hangars (*),Situé en zone urbaine,85 000,98 000,84 000,97 000,57 000,65 000,33 000,38 000
+Commune de Fenaia el maten,Hangars (*),Situé en zone rurale,28 000,32 000,26 000,30 000,33 000,38 000,19 000,22 000
+Commune de Fenaia el maten,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,31 000,36 000,29 000,33 000,21 000,24 000,11 000,13 000
+Commune de Fenaia el maten,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,29 000,32 000,24 000,28 000,20 000,23 000,11 000,12 000
+Commune de Fenaia el maten,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,24 000,28 000,23 000,26 000,16 000,18 000,8 000,9 000
+Commune de Fenaia el maten,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,22 000,25 000,21 000,24 000,15 000,17 000,7 000,8 000
+Commune de Fenaia el maten,Terrains Nus (*),Dans l'indivision,20 000,23 000,19 000,21 000,13 000,15 000,6 000,7 000
+Commune de Fenaia el maten,Terrains Agricoles en Plaine(**),Terrain industriel,37 000,43 000,32 000,37 000,23 000,26 000,16 000,18 000
+Commune de Fenaia el maten,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Fenaia el maten,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Fenaia el maten,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Fenaia el maten,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Fenaia el maten,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Commune de Fenaia el maten,Terrains Agricoles en Pente (**),Potentialité faible,,,,,4 000 000,5 500 000,3 500 000,4 000 000
+Commune de Feraoun,Nature de l'Immeuble,Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+Commune de Feraoun,Nature de l'Immeuble,Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+Commune de Feraoun,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+Commune de Feraoun,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+Commune de Feraoun,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+Commune de Feraoun,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+Commune de Feraoun,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+Commune de Feraoun,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+Commune de Feraoun,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+Commune de Feraoun,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+Commune de Feraoun,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+Commune de Feraoun,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+Commune de Feraoun,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+Commune de Feraoun,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+Commune de Feraoun,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+Commune de Feraoun,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+Commune de Feraoun,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+Commune de Feraoun,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+Commune de Feraoun,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+Commune de Feraoun,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Feraoun,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Feraoun,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Feraoun,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Feraoun,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Commune de kendira,Nature de l'Immeuble,Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+Commune de kendira,Nature de l'Immeuble,Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+Commune de kendira,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+Commune de kendira,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+Commune de kendira,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+Commune de kendira,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+Commune de kendira,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+Commune de kendira,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+Commune de kendira,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+Commune de kendira,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+Commune de kendira,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+Commune de kendira,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+Commune de kendira,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+Commune de kendira,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+Commune de kendira,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+Commune de kendira,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+Commune de kendira,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+Commune de kendira,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+Commune de kendira,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+Commune de kendira,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de kendira,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de kendira,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de kendira,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de kendira,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+,Individuels (*),Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+,Individuels (*),Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+,Terrains Agricoles en Pente (**),Potentialité moyenne Potentialité faible,,,,,5 500 000 4 000 000,6 500 000 5 500 000,4 000 000 3 500 000,5 000 000 4 000 000
+Commune de Beni Djellil,Nature de l'Immeuble,Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+Commune de Beni Djellil,Nature de l'Immeuble,Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+Commune de Beni Djellil,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+Commune de Beni Djellil,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+Commune de Beni Djellil,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+Commune de Beni Djellil,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+Commune de Beni Djellil,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+Commune de Beni Djellil,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+Commune de Beni Djellil,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+Commune de Beni Djellil,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+Commune de Beni Djellil,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+Commune de Beni Djellil,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+Commune de Beni Djellil,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+Commune de Beni Djellil,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+Commune de Beni Djellil,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+Commune de Beni Djellil,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+Commune de Beni Djellil,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+Commune de Beni Djellil,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+Commune de Beni Djellil,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+Commune de Beni Djellil,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Beni Djellil,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Beni Djellil,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Beni Djellil,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Beni Djellil,Terrains Agricoles en Pente (**),Potentialité moyenne Potentialité faible,,,,,5 500 000 4 000 000,6 500 000 5 500 000,4 000 000 3 500 000,5 000 000 4 000 000
+Commune de Taourirt Ighil,Nature de l'Immeuble,Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+Commune de Taourirt Ighil,Nature de l'Immeuble,Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+Commune de Taourirt Ighil,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+Commune de Taourirt Ighil,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+Commune de Taourirt Ighil,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+Commune de Taourirt Ighil,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+Commune de Taourirt Ighil,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+Commune de Taourirt Ighil,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+Commune de Taourirt Ighil,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+Commune de Taourirt Ighil,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+Commune de Taourirt Ighil,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+Commune de Taourirt Ighil,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+Commune de Taourirt Ighil,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+Commune de Taourirt Ighil,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+Commune de Taourirt Ighil,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+Commune de Taourirt Ighil,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+Commune de Taourirt Ighil,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+Commune de Taourirt Ighil,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+Commune de Taourirt Ighil,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+Commune de Taourirt Ighil,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Taourirt Ighil,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Taourirt Ighil,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Taourirt Ighil,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Taourirt Ighil,Terrains Agricoles en Pente (**),Potentialité moyenne Potentialité faible,,,,,5 500 000 4 000 000,6 500 000 5 500 000,4 000 000 3 500 000,5 000 000 4 000 000
+Unknown,Nature de l'Immeuble,Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+Unknown,Nature de l'Immeuble,Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+Unknown,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+Unknown,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+Unknown,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+Unknown,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+Unknown,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+Unknown,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+Unknown,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+Unknown,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+Unknown,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+Unknown,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Unknown,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Unknown,Terrains Agricoles en Pente (**),Potentialité moyenne Potentialité faible,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Commune de Tinebdar,Nature de l'Immeuble,Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+Commune de Tinebdar,Nature de l'Immeuble,Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+Commune de Tinebdar,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+Commune de Tinebdar,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+Commune de Tinebdar,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+Commune de Tinebdar,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+Commune de Tinebdar,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+Commune de Tinebdar,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+Commune de Tinebdar,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+Commune de Tinebdar,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+Commune de Tinebdar,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+Commune de Tinebdar,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+Commune de Tinebdar,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+Commune de Tinebdar,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+Commune de Tinebdar,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+Commune de Tinebdar,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+Commune de Tinebdar,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+Commune de Tinebdar,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+Commune de Tinebdar,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+Commune de Tinebdar,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Tinebdar,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Tinebdar,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Tinebdar,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Tinebdar,Terrains Agricoles en Pente (**),Potentialité moyenne Potentialité faible,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Commune de Souk Oufela,Nature de l'Immeuble,Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+Commune de Souk Oufela,Nature de l'Immeuble,Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+Commune de Souk Oufela,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+Commune de Souk Oufela,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+Commune de Souk Oufela,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+Commune de Souk Oufela,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+Commune de Souk Oufela,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+Commune de Souk Oufela,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+Commune de Souk Oufela,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+Commune de Souk Oufela,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+Commune de Souk Oufela,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+Commune de Souk Oufela,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+Commune de Souk Oufela,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+Commune de Souk Oufela,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+Commune de Souk Oufela,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+Commune de Souk Oufela,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+Commune de Souk Oufela,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+Commune de Souk Oufela,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+Commune de Souk Oufela,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+Commune de Souk Oufela,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Souk Oufela,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Souk Oufela,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Souk Oufela,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Souk Oufela,Terrains Agricoles en Pente (**),Potentialité moyenne Potentialité faible,,,,,5 500 000 4 000 000,6 500 000 5 500 000,4 000 000 3 500 000,5 000 000 4 000 000
+Commune de Tibane,Nature de l'Immeuble,Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+Commune de Tibane,Nature de l'Immeuble,Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+Commune de Tibane,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+Commune de Tibane,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+Commune de Tibane,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+Commune de Tibane,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+Commune de Tibane,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+Commune de Tibane,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+Commune de Tibane,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+Commune de Tibane,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+Commune de Tibane,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+Commune de Tibane,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+Commune de Tibane,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+Commune de Tibane,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+Commune de Tibane,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+Commune de Tibane,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+Commune de Tibane,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+Commune de Tibane,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+Commune de Tibane,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+Commune de Tibane,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Tibane,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Tibane,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Tibane,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Tibane,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Commune de Tifra,Nature de l'Immeuble,Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+Commune de Tifra,Nature de l'Immeuble,Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+Commune de Tifra,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+Commune de Tifra,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+Commune de Tifra,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+Commune de Tifra,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+Commune de Tifra,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+Commune de Tifra,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+Commune de Tifra,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+Commune de Tifra,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+Commune de Tifra,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+Commune de Tifra,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+Commune de Tifra,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+Commune de Tifra,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+Commune de Tifra,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+Commune de Tifra,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+Commune de Tifra,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+Commune de Tifra,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+Commune de Tifra,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+Commune de Tifra,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Tifra,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Tifra,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Tifra,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Tifra,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Commune de akfadou,Nature de l'Immeuble,Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+Commune de akfadou,Nature de l'Immeuble,Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+Commune de akfadou,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+Commune de akfadou,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+Commune de akfadou,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+Commune de akfadou,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+Commune de akfadou,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+Commune de akfadou,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+Commune de akfadou,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+Commune de akfadou,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+Commune de akfadou,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+Commune de akfadou,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+Commune de akfadou,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+Commune de akfadou,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+Commune de akfadou,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+Commune de akfadou,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+Commune de akfadou,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+Commune de akfadou,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+Commune de akfadou,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+Commune de akfadou,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de akfadou,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de akfadou,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de akfadou,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de akfadou,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Commune de Amalou,Nature de l'Immeuble,Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+Commune de Amalou,Nature de l'Immeuble,Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+Commune de Amalou,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+Commune de Amalou,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+Commune de Amalou,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+Commune de Amalou,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+Commune de Amalou,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+Commune de Amalou,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+Commune de Amalou,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+Commune de Amalou,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+Commune de Amalou,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+Commune de Amalou,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+Commune de Amalou,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+Commune de Amalou,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+Commune de Amalou,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+Commune de Amalou,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+Commune de Amalou,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+Commune de Amalou,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+Commune de Amalou,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+Commune de Amalou,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Amalou,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Amalou,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Amalou,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Amalou,Terrains Agricoles en Pente (**),Potentialité moyenne Potentialité faible,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Commune de Bouhamza,Nature de l'Immeuble,Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+Commune de Bouhamza,Nature de l'Immeuble,Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+Commune de Bouhamza,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+Commune de Bouhamza,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+Commune de Bouhamza,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+Commune de Bouhamza,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+Commune de Bouhamza,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+Commune de Bouhamza,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+Commune de Bouhamza,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+Commune de Bouhamza,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+Commune de Bouhamza,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+Commune de Bouhamza,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+Commune de Bouhamza,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+Commune de Bouhamza,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+Commune de Bouhamza,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+Commune de Bouhamza,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+Commune de Bouhamza,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+Commune de Bouhamza,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+Commune de Bouhamza,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+Commune de Bouhamza,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Bouhamza,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Bouhamza,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Bouhamza,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Bouhamza,Terrains Agricoles en Pente (**),Potentialité moyenne Potentialité faible,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Commune de M'cisna,Nature de l'Immeuble,Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+Commune de M'cisna,Nature de l'Immeuble,Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+Commune de M'cisna,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+Commune de M'cisna,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+Commune de M'cisna,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+Commune de M'cisna,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+Commune de M'cisna,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+Commune de M'cisna,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+Commune de M'cisna,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+Commune de M'cisna,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+Commune de M'cisna,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+Commune de M'cisna,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+Commune de M'cisna,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+Commune de M'cisna,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+Commune de M'cisna,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+Commune de M'cisna,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+Commune de M'cisna,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+Commune de M'cisna,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+Commune de M'cisna,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+Commune de M'cisna,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de M'cisna,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de M'cisna,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de M'cisna,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de M'cisna,Terrains Agricoles en Pente (**),Potentialité moyenne Potentialité faible,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Unknown,Nature de l'Immeuble,Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+Unknown,Nature de l'Immeuble,Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+Unknown,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+Unknown,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+Unknown,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+Unknown,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+Unknown,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+Unknown,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+Unknown,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+Unknown,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+Unknown,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+Unknown,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Unknown,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Unknown,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Commune de Chellata,Nature de l'Immeuble,Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+Commune de Chellata,Nature de l'Immeuble,Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+Commune de Chellata,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+Commune de Chellata,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+Commune de Chellata,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+Commune de Chellata,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+Commune de Chellata,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+Commune de Chellata,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+Commune de Chellata,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+Commune de Chellata,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+Commune de Chellata,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+Commune de Chellata,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+Commune de Chellata,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+Commune de Chellata,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+Commune de Chellata,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+Commune de Chellata,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+Commune de Chellata,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+Commune de Chellata,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+Commune de Chellata,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+Commune de Chellata,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Chellata,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Chellata,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Chellata,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Chellata,Terrains Agricoles en Pente (**),Potentialité moyenne Potentialité faible,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Commune de Tamokra,Nature de l'Immeuble,Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+Commune de Tamokra,Nature de l'Immeuble,Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+Commune de Tamokra,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+Commune de Tamokra,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+Commune de Tamokra,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+Commune de Tamokra,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+Commune de Tamokra,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+Commune de Tamokra,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+Commune de Tamokra,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+Commune de Tamokra,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+Commune de Tamokra,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+Commune de Tamokra,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+Commune de Tamokra,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+Commune de Tamokra,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+Commune de Tamokra,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+Commune de Tamokra,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+Commune de Tamokra,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+Commune de Tamokra,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+Commune de Tamokra,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+Commune de Tamokra,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Tamokra,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Tamokra,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Tamokra,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Tamokra,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Commune de Boudjellil,Nature de l'Immeuble,Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+Commune de Boudjellil,Nature de l'Immeuble,Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+Commune de Boudjellil,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+Commune de Boudjellil,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+Commune de Boudjellil,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+Commune de Boudjellil,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+Commune de Boudjellil,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+Commune de Boudjellil,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+Commune de Boudjellil,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+Commune de Boudjellil,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+Commune de Boudjellil,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+Commune de Boudjellil,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+Commune de Boudjellil,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+Commune de Boudjellil,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+Commune de Boudjellil,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+Commune de Boudjellil,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+Commune de Boudjellil,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+Commune de Boudjellil,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+Commune de Boudjellil,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+Commune de Boudjellil,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Boudjellil,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Boudjellil,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Boudjellil,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Boudjellil,Terrains Agricoles en Pente (**),Potentialité moyenne Potentialité faible,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Commune de Beni M'likech,Nature de l'Immeuble,Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+Commune de Beni M'likech,Nature de l'Immeuble,Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+Commune de Beni M'likech,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+Commune de Beni M'likech,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+Commune de Beni M'likech,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+Commune de Beni M'likech,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+Commune de Beni M'likech,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+Commune de Beni M'likech,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+Commune de Beni M'likech,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+Commune de Beni M'likech,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+Commune de Beni M'likech,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+Commune de Beni M'likech,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+Commune de Beni M'likech,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+Commune de Beni M'likech,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+Commune de Beni M'likech,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+Commune de Beni M'likech,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+Commune de Beni M'likech,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+Commune de Beni M'likech,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+Commune de Beni M'likech,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+Commune de Beni M'likech,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Beni M'likech,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Beni M'likech,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Beni M'likech,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Beni M'likech,Terrains Agricoles en Pente (**),Potentialité moyenne Potentialité faible,,,,,5 500 000 4 000 000,6 500 000 5 500 000,4 000 000 3 500 000,5 000 000 4 000 000
+Unknown,Nature de l'Immeuble,Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+Unknown,Nature de l'Immeuble,Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+Unknown,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+Unknown,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+Unknown,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+Unknown,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+Unknown,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+Unknown,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+Unknown,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+Unknown,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+Unknown,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+Unknown,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Unknown,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Unknown,Terrains Agricoles en Pente (**),Potentialité moyenne Potentialité faible,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Commune de Tizi N'berber,Nature de l'Immeuble,Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+Commune de Tizi N'berber,Nature de l'Immeuble,Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+Commune de Tizi N'berber,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+Commune de Tizi N'berber,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+Commune de Tizi N'berber,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+Commune de Tizi N'berber,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+Commune de Tizi N'berber,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+Commune de Tizi N'berber,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+Commune de Tizi N'berber,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+Commune de Tizi N'berber,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+Commune de Tizi N'berber,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+Commune de Tizi N'berber,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+Commune de Tizi N'berber,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+Commune de Tizi N'berber,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+Commune de Tizi N'berber,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+Commune de Tizi N'berber,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+Commune de Tizi N'berber,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+Commune de Tizi N'berber,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+Commune de Tizi N'berber,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+Commune de Tizi N'berber,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Tizi N'berber,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Tizi N'berber,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Tizi N'berber,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Tizi N'berber,Terrains Agricoles en Pente (**),Potentialité moyenne Potentialité faible,,,,,5 500 000 4 000 000,6 500 000 5 500 000,4 000 000 3 500 000,5 000 000 4 000 000
+Commune de Tamridjte,Nature de l'Immeuble,Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+Commune de Tamridjte,Nature de l'Immeuble,Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+Commune de Tamridjte,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+Commune de Tamridjte,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+Commune de Tamridjte,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+Commune de Tamridjte,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+Commune de Tamridjte,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+Commune de Tamridjte,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+Commune de Tamridjte,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+Commune de Tamridjte,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+Commune de Tamridjte,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+Commune de Tamridjte,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+Commune de Tamridjte,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+Commune de Tamridjte,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+Commune de Tamridjte,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+Commune de Tamridjte,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+Commune de Tamridjte,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+Commune de Tamridjte,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+Commune de Tamridjte,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+Commune de Tamridjte,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Tamridjte,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Tamridjte,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Tamridjte,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Tamridjte,Terrains Agricoles en Pente (**),Potentialité moyenne Potentialité faible,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Commune de Draa EL Kaid,Nature de l'Immeuble,Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+Commune de Draa EL Kaid,Nature de l'Immeuble,Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+Commune de Draa EL Kaid,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+Commune de Draa EL Kaid,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+Commune de Draa EL Kaid,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+Commune de Draa EL Kaid,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+Commune de Draa EL Kaid,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+Commune de Draa EL Kaid,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+Commune de Draa EL Kaid,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+Commune de Draa EL Kaid,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+Commune de Draa EL Kaid,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+Commune de Draa EL Kaid,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+Commune de Draa EL Kaid,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+Commune de Draa EL Kaid,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+Commune de Draa EL Kaid,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+Commune de Draa EL Kaid,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+Commune de Draa EL Kaid,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+Commune de Draa EL Kaid,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+Commune de Draa EL Kaid,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+Commune de Draa EL Kaid,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Draa EL Kaid,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Draa EL Kaid,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Draa EL Kaid,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Draa EL Kaid,Terrains Agricoles en Pente (**),Potentialité moyenne Potentialité faible,,,,,5 500 000 4 000 000,6 500 000 5 500 000,4 000 000 3 500 000,5 000 000 4 000 000
+Commune de Taskerioute,Nature de l'Immeuble,Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+Commune de Taskerioute,Nature de l'Immeuble,Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+Commune de Taskerioute,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+Commune de Taskerioute,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+Commune de Taskerioute,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+Commune de Taskerioute,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+Commune de Taskerioute,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+Commune de Taskerioute,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+Commune de Taskerioute,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+Commune de Taskerioute,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+Commune de Taskerioute,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+Commune de Taskerioute,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+Commune de Taskerioute,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+Commune de Taskerioute,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+Commune de Taskerioute,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+Commune de Taskerioute,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+Commune de Taskerioute,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+Commune de Taskerioute,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+Commune de Taskerioute,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+Commune de Taskerioute,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Taskerioute,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Taskerioute,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Taskerioute,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Taskerioute,Terrains Agricoles en Pente (**),Potentialité moyenne Potentialité faible,,,,,5 500 000 4 000 000,6 500 000 5 500 000,4 000 000 3 500 000,5 000 000 4 000 000
+Commune de Beni Maouche,Nature de l'Immeuble,Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+Commune de Beni Maouche,Nature de l'Immeuble,Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+Commune de Beni Maouche,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+Commune de Beni Maouche,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+Commune de Beni Maouche,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+Commune de Beni Maouche,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+Commune de Beni Maouche,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+Commune de Beni Maouche,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+Commune de Beni Maouche,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+Commune de Beni Maouche,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+Commune de Beni Maouche,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+Commune de Beni Maouche,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+Commune de Beni Maouche,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+Commune de Beni Maouche,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+Commune de Beni Maouche,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+Commune de Beni Maouche,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+Commune de Beni Maouche,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+Commune de Beni Maouche,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+Commune de Beni Maouche,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+Commune de Beni Maouche,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Beni Maouche,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Beni Maouche,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Beni Maouche,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Beni Maouche,Terrains Agricoles en Pente (**),Potentialité moyenne Potentialité faible,,,,,5 500 000 4 000 000,6 500 000 5 500 000,4 000 000 3 500 000,5 000 000 4 000 000
+Unknown,Nature de l'Immeuble,Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+Unknown,Nature de l'Immeuble,Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+Unknown,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+Unknown,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+Unknown,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+Unknown,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+Unknown,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+Unknown,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+Unknown,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+Unknown,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+Unknown,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+Unknown,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Unknown,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Unknown,Terrains Agricoles en Pente (**),Potentialité moyenne Potentialité faible,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Unknown,Nature de l'Immeuble,Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+Unknown,Nature de l'Immeuble,Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+Unknown,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+Unknown,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+Unknown,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+Unknown,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+Unknown,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+Unknown,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+Unknown,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+Unknown,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+Unknown,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+Unknown,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Unknown,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Unknown,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+,Individuels (*),Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+,Individuels (*),Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+,Terrains Agricoles en Pente (**),Potentialité moyenne Potentialité faible,,,,,5 500 000 4 000 000,6 500 000 5 500 000,4 000 000 3 500 000,5 000 000 4 000 000
+Commune de Barbacha,Nature de l'Immeuble,Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+Commune de Barbacha,Nature de l'Immeuble,Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+Commune de Barbacha,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+Commune de Barbacha,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+Commune de Barbacha,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+Commune de Barbacha,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+Commune de Barbacha,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+Commune de Barbacha,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+Commune de Barbacha,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+Commune de Barbacha,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+Commune de Barbacha,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+Commune de Barbacha,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+Commune de Barbacha,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+Commune de Barbacha,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+Commune de Barbacha,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+Commune de Barbacha,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+Commune de Barbacha,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+Commune de Barbacha,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+Commune de Barbacha,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+Commune de Barbacha,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Barbacha,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Barbacha,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Barbacha,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Barbacha,Terrains Agricoles en Pente (**),Potentialité moyenne Potentialité faible,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Unknown,Nature de l'Immeuble,Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+Unknown,Nature de l'Immeuble,Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+Unknown,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+Unknown,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+Unknown,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+Unknown,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+Unknown,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+Unknown,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+Unknown,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+Unknown,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+Unknown,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+Unknown,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+Unknown,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+Unknown,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+Unknown,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Unknown,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Unknown,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Unknown,Terrains Agricoles en Pente (**),Potentialité moyenne Potentialité faible,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Commune de Derguina,Nature de l'Immeuble,Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+Commune de Derguina,Nature de l'Immeuble,Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+Commune de Derguina,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+Commune de Derguina,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+Commune de Derguina,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+Commune de Derguina,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+Commune de Derguina,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+Commune de Derguina,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+Commune de Derguina,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+Commune de Derguina,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+Commune de Derguina,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+Commune de Derguina,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+Commune de Derguina,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+Commune de Derguina,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+Commune de Derguina,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+Commune de Derguina,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+Commune de Derguina,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+Commune de Derguina,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+Commune de Derguina,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+Commune de Derguina,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Derguina,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Derguina,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Derguina,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Derguina,Terrains Agricoles en Pente (**),Potentialité moyenne Potentialité faible,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Commune de Sidi ayad,Nature de l'Immeuble,Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+Commune de Sidi ayad,Nature de l'Immeuble,Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+Commune de Sidi ayad,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+Commune de Sidi ayad,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+Commune de Sidi ayad,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+Commune de Sidi ayad,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+Commune de Sidi ayad,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+Commune de Sidi ayad,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+Commune de Sidi ayad,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+Commune de Sidi ayad,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+Commune de Sidi ayad,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+Commune de Sidi ayad,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+Commune de Sidi ayad,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+Commune de Sidi ayad,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+Commune de Sidi ayad,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+Commune de Sidi ayad,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+Commune de Sidi ayad,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+Commune de Sidi ayad,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+Commune de Sidi ayad,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+Commune de Sidi ayad,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Sidi ayad,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Sidi ayad,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Sidi ayad,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Sidi ayad,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Commune de Timezrite,Nature de l'Immeuble,Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+Commune de Timezrite,Nature de l'Immeuble,Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+Commune de Timezrite,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+Commune de Timezrite,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+Commune de Timezrite,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+Commune de Timezrite,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+Commune de Timezrite,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+Commune de Timezrite,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+Commune de Timezrite,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+Commune de Timezrite,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+Commune de Timezrite,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+Commune de Timezrite,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+Commune de Timezrite,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+Commune de Timezrite,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+Commune de Timezrite,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+Commune de Timezrite,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+Commune de Timezrite,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+Commune de Timezrite,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+Commune de Timezrite,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+Commune de Timezrite,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Timezrite,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Timezrite,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Timezrite,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Timezrite,Terrains Agricoles en Pente (**),Potentialité moyenne Potentialité faible,,,,,5 500 000,6 500 000,4 000 000,5 000 000
+Commune de Toudja,Nature de l'Immeuble,Standing,66 000,76 000,59 000,68 000,51 000,59 000,46 000,53 000
+Commune de Toudja,Nature de l'Immeuble,Amélioré,58 000,67 000,58 000,67 000,47 000,54 000,44 000,51 000
+Commune de Toudja,Individuels (*),Economique,51 000,59 000,49 000,56 000,42 000,48 000,23 000,26 000
+Commune de Toudja,Individuels (*),Précaire,29 000,33 000,27 000,31 000,22 000,25 000,16 000,18 000
+Commune de Toudja,Collectifs et Semi- Collectifs (*),Standing,58 000,67 000,65 000,75 000,60 000,69 000,55 000,63 000
+Commune de Toudja,Collectifs et Semi- Collectifs (*),Amélioré,54 000,62 000,51 000,59 000,50 000,57 000,40 000,45 000
+Commune de Toudja,Collectifs et Semi- Collectifs (*),Economique,48 000,55 000,45 000,52 000,42 000,48 000,33 000,38 000
+Commune de Toudja,Collectifs et Semi- Collectifs (*),Précaire,26 000,30 000,26 000,30 000,22 000,25 000,17 000,19 000
+Commune de Toudja,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,75 000,86 000,65 000,79 000,57 000,65 000,43 000,49 000
+Commune de Toudja,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,68 000,78 000,62 000,71 000,54 000,62 000,41 000,47 000
+Commune de Toudja,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,55 000,63 000,56 000,64 000,47 000,54 000,37 000,42 000
+Commune de Toudja,Hangars (*),Situé en zone urbaine,40 000,46 000,40 000,46 000,28 000,32 000,19 000,22 000
+Commune de Toudja,Hangars (*),Situé en zone rurale,24 000,28 000,22 000,25 000,15 000,17 000,11 000,13 000
+Commune de Toudja,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,32 000,37 000,29 000,33 000,15 000,17 000,8 000,9 000
+Commune de Toudja,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,28 000,32 000,26 000,30 000,13 000,15 000,7 000,8 000
+Commune de Toudja,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,22 000,25 000,21 000,24 000,11 000,13 000,6 000,7 000
+Commune de Toudja,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,21 000,24 000,20 000,23 000,9 000,10 000,5 000,6 000
+Commune de Toudja,Terrains Nus (*),Dans l'indivision,12 000,14 000,11 000,13 000,8 000,9 000,4 000,5 000
+Commune de Toudja,Terrains Nus (*),Terrain industriel,19 000,22 000,17 000,20 000,9 000,11 000,8 000,9 000
+Commune de Toudja,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,10 000 000,15 000 000,8 000 000,10 000 000
+Commune de Toudja,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,7 000 000,9 000 000,6 000 000,7 000 000
+Commune de Toudja,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,6 000 000,7 000 000,5 000 000,6 000 000
+Commune de Toudja,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,8 000 000,10 000 000,6 000 000,8 000 000
+Commune de Toudja,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,5 500 000,6 500 000,4 000 000,5 000 000

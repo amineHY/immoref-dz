@@ -1,0 +1,251 @@
+﻿commune,nature_immeuble,type_immeuble,zone_residentielle_min,zone_residentielle_max,centre_ville_min,centre_ville_max,zone_peripherique_min,zone_peripherique_max,zone_eloignement_min,zone_eloignement_max
+Unknown,Individuels(*),Standing,,,,,,,,
+Unknown,Individuels(*),Amélioré,,,26 000,50 000,15 000,17 250,12 000,13 800
+Unknown,Individuels(*),Economique,,,20 000,23 000,9 000,10 350,7 000,8 050
+Unknown,Individuels(*),Précaire,,,15 000,17 000,4 000,4 600,3 000,3 450
+Unknown,Collectifs et Semi- Collectifs(*),Standing,,,,,,,,
+Unknown,Collectifs et Semi- Collectifs(*),Amélioré,,,13 000,14 950,10 000,11 500,8 000,9 200
+Unknown,Collectifs et Semi- Collectifs(*),Economique,,,10 000,11 500,7 000,8 050,4 000,4 600
+Unknown,Collectifs et Semi- Collectifs(*),Précaire,,,5 000,5 750,4 000,4 600,3 500,4 000
+Unknown,Locaux Commerciaux et locaux à usage professionnels(*),Artère hautement commerciale,,,,,,,,
+Unknown,Locaux Commerciaux et locaux à usage professionnels(*),Artère moyennement commerciale,,,30 000,40 000,16 000,18 400,11 000,12 650
+Unknown,Locaux Commerciaux et locaux à usage professionnels(*),Artère peu commerciale,,,,,,,,
+Unknown,Hangars(*),En zone urbaine,,,,,,,,
+Unknown,Hangars(*),En zone rurale,,,,,,,,
+Unknown,Terrains Nus(*),Pleine propriété deux (02) facades avec raccordements,,,11 000,14 000,4 500,6 000,1 700,2 100
+Unknown,Terrains Nus(*),Pleine propriété une (01) facade avec raccordements,,,12 000,15 000,5 000,6 000,2 000,2 300
+Unknown,Terrains Nus(*),Pleine propriété deux (02) facades sans raccordements,,,10 800,12 400,4 300,4 900,1 600,1 850
+Unknown,Terrains Nus(*),Pleine propriété une (01) facade sans raccordements,,,11 800,13 500,4 800,5 500,1 800,2 100
+Unknown,Terrains Nus(*),Terrain dans l'indivision,,,,,,,,
+Unknown,Terrains Nus(*),Industriel,,,,,5 000,7 000,,
+Unknown,Terrains agricoles en plaine(**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,,,435 000,1 000 000
+Unknown,Terrains agricoles en plaine(**),Potentialité faible,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité moyenne,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité faible,,,,,,,,
+Unknown,Individuels(*),Standing,,,,,,,,
+Unknown,Individuels(*),Amélioré,,,11 000,20 000,8 000,9 200,5 000,5 750
+Unknown,Individuels(*),Economique,,,7 000,8 050,3 000,3 540,2 000,2 300
+Unknown,Individuels(*),Précaire,,,4 000,4 600,2 000,2 300,1 500,1 725
+Unknown,Collectifs et Semi- Collectifs(*),Standing,,,,,,,,
+Unknown,Collectifs et Semi- Collectifs(*),Amélioré,,,8 000,9 200,4 000,4 600,3 000,3 540
+Unknown,Collectifs et Semi- Collectifs(*),Economique,,,5 000,5 750,2 800,3 220,2 000,2 300
+Unknown,Collectifs et Semi- Collectifs(*),Précaire,,,4 000,4 600,2 500,2 875,1 800,2 070
+Unknown,Locaux Commerciaux et locaux à usage professionnels(*),Artère hautement commerciale,,,,,,,,
+Unknown,Locaux Commerciaux et locaux à usage professionnels(*),Artère moyennement commerciale,,,12 500,14 300,6 000,6 900,3 000,3 450
+Unknown,Locaux Commerciaux et locaux à usage professionnels(*),Artère peu commerciale,,,,,,,,
+Unknown,Hangars(*),En zone urbaine,,,,,,,,
+Unknown,Hangars(*),En zone rurale,,,,,,,,
+Unknown,Terrains Nus(*),Pleine propriété deux (02) facades avec raccordements,,,4 000,7 000,2 500,2 050,1 500,1 570
+Unknown,Terrains Nus(*),Pleine propriété une (01) facade avec raccordements,,,4 000,4 600,1 700,1 800,1 500,1 570
+Unknown,Terrains Nus(*),Pleine propriété deux (02) facades sans raccordements,,,2 500,2 850,1 400,1 460,1 400,1 440
+Unknown,Terrains Nus(*),Pleine propriété une (01) facade sans raccordements,,,3 000,3 450,1 500,1 570,1 500,1 540
+Unknown,Terrains Nus(*),Terrain dans l'indivision,,,,,,,,
+Unknown,Terrains Nus(*),Industriel,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,,,434 280,500 000
+Unknown,Terrains agricoles en plaine(**),Potentialité faible,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité moyenne,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité faible,,,,,,,,
+Unknown,Individuels(*),Standing,,,,,,,,
+Unknown,Individuels(*),Amélioré,,,11 000,20 000,8 000,9 200,5 000,5 750
+Unknown,Individuels(*),Economique,,,7 000,8 050,3 000,3 540,2 000,2 300
+Unknown,Individuels(*),Précaire,,,4 000,4 600,2 000,2 300,1 500,1 725
+Unknown,Collectifs et Semi- Collectifs(*),Standing,,,,,,,,
+Unknown,Collectifs et Semi- Collectifs(*),Amélioré,,,8 000,9 200,4 000,4 600,3 000,3 540
+Unknown,Collectifs et Semi- Collectifs(*),Economique,,,5 000,5 750,2 800,3 220,2 000,2 300
+Unknown,Collectifs et Semi- Collectifs(*),Précaire,,,4 000,4 600,2 500,2 875,1 800,2 070
+Unknown,Locaux Commerciaux et locaux à usage professionnels(*),Artère hautement commerciale,,,,,,,,
+Unknown,Locaux Commerciaux et locaux à usage professionnels(*),Artère moyennement commerciale,,,12 500,14 300,6 000,6 900,3 000,3 450
+Unknown,Locaux Commerciaux et locaux à usage professionnels(*),Artère peu commerciale,,,,,,,,
+Unknown,Hangars(*),En zone urbaine,,,,,,,,
+Unknown,Hangars(*),En zone rurale,,,,,,,,
+Unknown,Terrains Nus(*),Pleine propriété deux (02) facades avec raccordements,,,4 000,7 000,2 500,2 050,1 500,1 570
+Unknown,Terrains Nus(*),Pleine propriété une (01) facade avec raccordements,,,4 000,4 600,1 700,1 800,1 500,1 570
+Unknown,Terrains Nus(*),Pleine propriété deux (02) facades sans raccordements,,,2 500,2 850,1 400,1 460,1 400,1 440
+Unknown,Terrains Nus(*),Pleine propriété une (01) facade sans raccordements,,,3 000,3 450,1 500,1 570,1 500,1 540
+Unknown,Terrains Nus(*),Terrain dans l'indivision,,,,,,,,
+Unknown,Terrains Nus(*),Industriel,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,,,434 280,500 000
+Unknown,Terrains agricoles en plaine(**),Potentialité faible,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité moyenne,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité faible,,,,,,,,
+Unknown,Individuels(*),Standing,,,,,,,,
+Unknown,Individuels(*),Amélioré,,,11 000,20 000,8 000,9 200,5 000,5 750
+Unknown,Individuels(*),Economique,,,7 000,8 050,3 000,3 540,2 000,2 300
+Unknown,Individuels(*),Précaire,,,4 000,4 600,2 000,2 300,1 500,1 725
+Unknown,Collectifs et Semi- Collectifs(*),Standing,,,,,,,,
+Unknown,Collectifs et Semi- Collectifs(*),Amélioré,,,8 000,9 200,4 000,4 600,3 000,3 540
+Unknown,Collectifs et Semi- Collectifs(*),Economique,,,5 000,5 750,2 800,3 220,2 000,2 300
+Unknown,Collectifs et Semi- Collectifs(*),Précaire,,,4 000,4 600,2 500,2 875,1 800,2 070
+Unknown,Locaux Commerciaux et locaux à usage professionnels(*),Artère hautement commerciale,,,,,,,,
+Unknown,Locaux Commerciaux et locaux à usage professionnels(*),Artère moyennement commerciale,,,12 500,14 300,6 000,6 900,3 000,3 450
+Unknown,Locaux Commerciaux et locaux à usage professionnels(*),Artère peu commerciale,,,,,,,,
+Unknown,Hangars(*),En zone urbaine,,,,,,,,
+Unknown,Hangars(*),En zone rurale,,,,,,,,
+Unknown,Terrains Nus(*),Pleine propriété deux (02) facades avec raccordements,,,4 000,7 000,2 500,2 050,1 500,1 570
+Unknown,Terrains Nus(*),Pleine propriété une (01) facade avec raccordements,,,4 000,4 600,1 700,1 800,1 500,1 570
+Unknown,Terrains Nus(*),Pleine propriété deux (02) facades sans raccordements,,,2 500,2 850,1 400,1 460,1 400,1 440
+Unknown,Terrains Nus(*),Pleine propriété une (01) facade sans raccordements,,,3 000,3 450,1 500,1 570,1 500,1 540
+Unknown,Terrains Nus(*),Terrain dans l'indivision,,,,,,,,
+Unknown,Terrains Nus(*),Industriel,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,,,434 280,500 000
+Unknown,Terrains agricoles en plaine(**),Potentialité faible,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité moyenne,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité faible,,,,,,,,
+Unknown,Individuels(*),Standing,,,,,,,,
+Unknown,Individuels(*),Amélioré,,,11 000,20 000,8 000,9 200,5 000,5 750
+Unknown,Individuels(*),Economique,,,7 000,8 050,3 000,3 540,2 000,2 300
+Unknown,Individuels(*),Précaire,,,4 000,4 600,2 000,2 300,1 500,1 725
+Unknown,Collectifs et Semi- Collectifs(*),Standing,,,,,,,,
+Unknown,Collectifs et Semi- Collectifs(*),Amélioré,,,8 000,9 200,4 000,4 600,3 000,3 540
+Unknown,Collectifs et Semi- Collectifs(*),Economique,,,5 000,5 750,2 800,3 220,2 000,2 300
+Unknown,Collectifs et Semi- Collectifs(*),Précaire,,,4 000,4 600,2 500,2 875,1 800,2 070
+Unknown,Locaux Commerciaux et locaux à usage professionnels(*),Artère hautement commerciale,,,,,,,,
+Unknown,Locaux Commerciaux et locaux à usage professionnels(*),Artère moyennement commerciale,,,12 500,14 300,6 000,6 900,3 000,3 450
+Unknown,Locaux Commerciaux et locaux à usage professionnels(*),Artère peu commerciale,,,,,,,,
+Unknown,Hangars(*),En zone urbaine,,,,,,,,
+Unknown,Hangars(*),En zone rurale,,,,,,,,
+Unknown,Terrains Nus(*),Pleine propriété deux (02) facades avec raccordements,,,4 000,7 000,2 500,2 050,1 500,1 570
+Unknown,Terrains Nus(*),Pleine propriété une (01) facade avec raccordements,,,4 000,4 600,1 700,1 800,1 500,1 570
+Unknown,Terrains Nus(*),Pleine propriété deux (02) facades sans raccordements,,,2 500,2 850,1 400,1 460,1 400,1 440
+Unknown,Terrains Nus(*),Pleine propriété une (01) facade sans raccordements,,,3 000,3 450,1 500,1 570,1 500,1 540
+Unknown,Terrains Nus(*),Terrain dans l'indivision,,,,,,,,
+Unknown,Terrains Nus(*),Industriel,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,,,434 280,500 000
+Unknown,Terrains agricoles en plaine(**),Potentialité faible,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité moyenne,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité faible,,,,,,,,
+Unknown,Individuels(*),Standing,,,,,,,,
+Unknown,Individuels(*),Amélioré,,,11 000,20 000,8 000,9 200,5 000,5 750
+Unknown,Individuels(*),Economique,,,7 000,8 050,3 000,3 540,2 000,2 300
+Unknown,Individuels(*),Précaire,,,4 000,4 600,2 000,2 300,1 500,1 725
+Unknown,Collectifs et Semi- Collectifs(*),Standing,,,,,,,,
+Unknown,Collectifs et Semi- Collectifs(*),Amélioré,,,8 000,9 200,4 000,4 600,3 000,3 540
+Unknown,Collectifs et Semi- Collectifs(*),Economique,,,5 000,5 750,2 800,3 220,2 000,2 300
+Unknown,Collectifs et Semi- Collectifs(*),Précaire,,,4 000,4 600,2 500,2 875,1 800,2 070
+Unknown,Locaux Commerciaux et locaux à usage professionnels(*),Artère hautement commerciale,,,,,,,,
+Unknown,Locaux Commerciaux et locaux à usage professionnels(*),Artère moyennement commerciale,,,12 500,14 300,6 000,6 900,3 000,3 450
+Unknown,Locaux Commerciaux et locaux à usage professionnels(*),Artère peu commerciale,,,,,,,,
+Unknown,Hangars(*),En zone urbaine,,,,,,,,
+Unknown,Hangars(*),En zone rurale,,,,,,,,
+Unknown,Terrains Nus(*),Pleine propriété deux (02) facades avec raccordements,,,4 000,7 000,2 500,2 050,1 500,1 570
+Unknown,Terrains Nus(*),Pleine propriété une (01) facade avec raccordements,,,4 000,4 600,1 700,1 800,1 500,1 570
+Unknown,Terrains Nus(*),Pleine propriété deux (02) facades sans raccordements,,,2 500,2 850,1 400,1 460,1 400,1 440
+Unknown,Terrains Nus(*),Pleine propriété une (01) facade sans raccordements,,,3 000,3 450,1 500,1 570,1 500,1 540
+Unknown,Terrains Nus(*),Terrain dans l'indivision,,,,,,,,
+Unknown,Terrains Nus(*),Industriel,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,,,434 280,500 000
+Unknown,Terrains agricoles en plaine(**),Potentialité faible,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité moyenne,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité faible,,,,,,,,
+Unknown,Individuels(*),Standing,,,,,,,,
+Unknown,Individuels(*),Amélioré,,,11 000,20 000,8 000,9 200,5 000,5 750
+Unknown,Individuels(*),Economique,,,7 000,8 050,3 000,3 540,2 000,2 300
+Unknown,Individuels(*),Précaire,,,4 000,4 600,2 000,2 300,1 500,1 725
+Unknown,Collectifs et Semi- Collectifs(*),Standing,,,,,,,,
+Unknown,Collectifs et Semi- Collectifs(*),Amélioré,,,8 000,9 200,4 000,4 600,3 000,3 540
+Unknown,Collectifs et Semi- Collectifs(*),Economique,,,5 000,5 750,2 800,3 220,2 000,2 300
+Unknown,Collectifs et Semi- Collectifs(*),Précaire,,,4 000,4 600,2 500,2 875,1 800,2 070
+Unknown,Locaux Commerciaux et locaux à usage professionnels(*),Artère hautement commerciale,,,,,,,,
+Unknown,Locaux Commerciaux et locaux à usage professionnels(*),Artère moyennement commerciale,,,12 500,14 300,6 000,6 900,3 000,3 450
+Unknown,Locaux Commerciaux et locaux à usage professionnels(*),Artère peu commerciale,,,,,,,,
+Unknown,Hangars(*),En zone urbaine,,,,,,,,
+Unknown,Hangars(*),En zone rurale,,,,,,,,
+Unknown,Terrains Nus(*),Pleine propriété deux (02) facades avec raccordements,,,4 000,7 000,2 500,2 050,1 500,1 570
+Unknown,Terrains Nus(*),Pleine propriété une (01) facade avec raccordements,,,4 000,4 600,1 700,1 800,1 500,1 570
+Unknown,Terrains Nus(*),Pleine propriété deux (02) facades sans raccordements,,,2 500,2 850,1 400,1 460,1 400,1 440
+Unknown,Terrains Nus(*),Pleine propriété une (01) facade sans raccordements,,,3 000,3 450,1 500,1 570,1 500,1 540
+Unknown,Terrains Nus(*),Terrain dans l'indivision,,,,,,,,
+Unknown,Terrains Nus(*),Industriel,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,,,434 280,500 000
+Unknown,Terrains agricoles en plaine(**),Potentialité faible,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité élevée,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité moyenne,,,,,,,,
+Unknown,Terrains agricoles en pente (**),Potentialité faible,,,,,,,,
+Aougrout,Individuels(*),Standing,,,,,,,,
+Aougrout,Individuels(*),Amélioré,,,19 000,30 000,12 000,13 800,8 000,9 200
+Aougrout,Individuels(*),Economique,,,12 500,14 300,7 000,8 050,4 000,4 600
+Aougrout,Individuels(*),Précaire,,,5 500,6 300,3 000,3 450,2 500,2 875
+Aougrout,Collectifs et Semi- Collectifs(*),Standing,,,,,,,,
+Aougrout,Collectifs et Semi- Collectifs(*),Amélioré,,,9 000,10 350,7 900,9 085,6 000,6 900
+Aougrout,Collectifs et Semi- Collectifs(*),Economique,,,6 500,7 475,4 500,5 175,3 000,3 450
+Aougrout,Collectifs et Semi- Collectifs(*),Précaire,,,4 000,4 600,3 000,3 450,2 000,2 300
+Aougrout,Locaux Commerciaux et locaux à usage professionnels(*),Artère hautement commerciale,,,,,,,,
+Aougrout,Locaux Commerciaux et locaux à usage professionnels(*),Artère moyennement commerciale,,,16 000,18 400,14 000,16 100,9 000,10 350
+Aougrout,Locaux Commerciaux et locaux à usage professionnels(*),Artère peu commerciale,,,,,,,,
+Aougrout,Hangars(*),En zone urbaine,,,,,,,,
+Aougrout,Hangars(*),En zone rurale,,,,,,,,
+Aougrout,Terrains Nus(*),Pleine propriété deux (02) facades avec raccordements,,,4 000,6 000,2 200,4 000,1 500,2 200
+Aougrout,Terrains Nus(*),Pleine propriété une (01) facade avec raccordements,,,6 000,6 900,2 000,2 150,1 600,1 690
+Aougrout,Terrains Nus(*),Pleine propriété deux (02) facades sans raccordements,,,3 500,4 000,1 700,1 800,1 300,1 350
+Aougrout,Terrains Nus(*),Pleine propriété une (01) facade sans raccordements,,,5 500,6 300,1 800,1 950,1 400,1 450
+Aougrout,Terrains Nus(*),Terrain dans l'indivision,,,,,,,,
+Aougrout,Terrains Nus(*),Industriel,,,,,5 000,5 750,,
+Aougrout,Terrains agricoles en plaine(**),Potentialité élevée,,,,,,,,
+Aougrout,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,,,435 000,500 000
+Aougrout,Terrains agricoles en plaine(**),Potentialité faible,,,,,,,,
+Aougrout,Terrains agricoles en pente (**),Potentialité élevée,,,,,,,,
+Aougrout,Terrains agricoles en pente (**),Potentialité moyenne,,,,,,,,
+Aougrout,Terrains agricoles en pente (**),Potentialité faible,,,,,,,,
+Charouine,Individuels(*),Standing,,,,,,,,
+Charouine,Individuels(*),Amélioré,,,19 000,30 000,12 000,13 800,8 000,9 200
+Charouine,Individuels(*),Economique,,,12 500,14 300,7 000,8 050,4 000,4 600
+Charouine,Individuels(*),Précaire,,,5 500,6 300,3 000,3 450,2 500,2 875
+Charouine,Collectifs et Semi- Collectifs(*),Standing,,,,,,,,
+Charouine,Collectifs et Semi- Collectifs(*),Amélioré,,,9 000,10 350,7 900,9 085,6 000,6 900
+Charouine,Collectifs et Semi- Collectifs(*),Economique,,,6 500,7 475,4 500,5 175,3 000,3 450
+Charouine,Collectifs et Semi- Collectifs(*),Précaire,,,4 000,4 600,3 000,3 450,2 000,2 300
+Charouine,Locaux Commerciaux et locaux à usage professionnels(*),Artère hautement commerciale,,,,,,,,
+Charouine,Locaux Commerciaux et locaux à usage professionnels(*),Artère moyennement commerciale,,,16 000,18 400,14 000,16 100,9 000,10 350
+Charouine,Locaux Commerciaux et locaux à usage professionnels(*),Artère peu commerciale,,,,,,,,
+Charouine,Hangars(*),En zone urbaine,,,,,,,,
+Charouine,Hangars(*),En zone rurale,,,,,,,,
+Charouine,Terrains Nus(*),Pleine propriété deux (02) facades avec raccordements,,,4 000,6 000,2 200,4 000,1 500,2 200
+Charouine,Terrains Nus(*),Pleine propriété une (01) facade avec raccordements,,,6 000,6 900,2 000,2 150,1 600,1 690
+Charouine,Terrains Nus(*),Pleine propriété deux (02) facades sans raccordements,,,3 500,4 000,1 700,1 800,1 300,1 350
+Charouine,Terrains Nus(*),Pleine propriété une (01) facade sans raccordements,,,5 500,6 300,1 800,1 950,1 400,1 450
+Charouine,Terrains Nus(*),Terrain dans l'indivision,,,,,,,,
+Charouine,Terrains Nus(*),Industriel,,,,,5 000,5 750,,
+Charouine,Terrains agricoles en plaine(**),Potentialité élevée,,,,,,,,
+Charouine,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,,,435 000,500 000
+Charouine,Terrains agricoles en plaine(**),Potentialité faible,,,,,,,,
+Charouine,Terrains agricoles en pente (**),Potentialité élevée,,,,,,,,
+Charouine,Terrains agricoles en pente (**),Potentialité moyenne,,,,,,,,
+Charouine,Terrains agricoles en pente (**),Potentialité faible,,,,,,,,
+Tinerkouk,Individuels(*),Standing,,,,,,,,
+Tinerkouk,Individuels(*),Amélioré,,,19 000,30 000,12 000,13 800,8 000,9 200
+Tinerkouk,Individuels(*),Economique,,,12 500,14 300,7 000,8 050,4 000,4 600
+Tinerkouk,Individuels(*),Précaire,,,5 500,6 300,3 000,3 450,2 500,2 875
+Tinerkouk,Collectifs et Semi- Collectifs(*),Standing,,,,,,,,
+Tinerkouk,Collectifs et Semi- Collectifs(*),Amélioré,,,9 000,10 350,7 900,9 085,6 000,6 900
+Tinerkouk,Collectifs et Semi- Collectifs(*),Economique,,,6 500,7 475,4 500,5 175,3 000,3 450
+Tinerkouk,Collectifs et Semi- Collectifs(*),Précaire,,,4 000,4 600,3 000,3 450,2 000,2 300
+Tinerkouk,Locaux Commerciaux et locaux à usage professionnels(*),Artère hautement commerciale,,,,,,,,
+Tinerkouk,Locaux Commerciaux et locaux à usage professionnels(*),Artère moyennement commerciale,,,16 000,18 400,14 000,16 100,9 000,10 350
+Tinerkouk,Locaux Commerciaux et locaux à usage professionnels(*),Artère peu commerciale,,,,,,,,
+Tinerkouk,Hangars(*),En zone urbaine,,,,,,,,
+Tinerkouk,Hangars(*),En zone rurale,,,,,,,,
+Tinerkouk,Terrains Nus(*),Pleine propriété deux (02) facades avec raccordements,,,4 000,6 000,2 200,4 000,1 500,2 200
+Tinerkouk,Terrains Nus(*),Pleine propriété une (01) facade avec raccordements,,,6 000,6 900,2 000,2 150,1 600,1 690
+Tinerkouk,Terrains Nus(*),Pleine propriété deux (02) facades sans raccordements,,,3 500,4 000,1 700,1 800,1 300,1 350
+Tinerkouk,Terrains Nus(*),Pleine propriété une (01) facade sans raccordements,,,5 500,6 300,1 800,1 950,1 400,1 450
+Tinerkouk,Terrains Nus(*),Terrain dans l'indivision,,,,,,,,
+Tinerkouk,Terrains Nus(*),Industriel,,,,,5 000,5 750,,
+Tinerkouk,Terrains agricoles en plaine(**),Potentialité élevée,,,,,,,,
+Tinerkouk,Terrains agricoles en plaine(**),Potentialité moyenne,,,,,,,435 000,500 000
+Tinerkouk,Terrains agricoles en plaine(**),Potentialité faible,,,,,,,,
+Tinerkouk,Terrains agricoles en pente (**),Potentialité élevée,,,,,,,,
+Tinerkouk,Terrains agricoles en pente (**),Potentialité moyenne,,,,,,,,
+Tinerkouk,Terrains agricoles en pente (**),Potentialité faible,,,,,,,,

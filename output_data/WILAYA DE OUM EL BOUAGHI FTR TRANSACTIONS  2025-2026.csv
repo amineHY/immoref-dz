@@ -1,0 +1,726 @@
+﻿commune,nature_immeuble,type_immeuble,zone_residentielle_min,zone_residentielle_max,centre_ville_min,centre_ville_max,zone_peripherique_min,zone_peripherique_max,zone_eloignement_min,zone_eloignement_max
+OumEl Bouaghi,Individuels (*),Standing,42 400,48 800,49 900,57 400,34 000,39 100,23 900,27 500
+OumEl Bouaghi,Individuels (*),Amélioré,35 400,40 700,41 600,47 800,28 400,32 600,20 000,22 900
+OumEl Bouaghi,Individuels (*),Economique,29 500,33 900,34 700,39 800,23 600,27 200,16 600,19 100
+OumEl Bouaghi,Individuels (*),Précaire,20 700,23 800,24 300,27 900,16 600,19 100,11 700,13 400
+OumEl Bouaghi,Collectifs et Semi- Collectifs (*),Standing,50 000,57 500,66 000,75 900,37 500,43 100,28 000,32 200
+OumEl Bouaghi,Collectifs et Semi- Collectifs (*),Amélioré,41 000,47 200,55 000,63 300,31 000,35 700,23 500,27 000
+OumEl Bouaghi,Collectifs et Semi- Collectifs (*),Economique,35 000,40 300,46 000,52 900,26 500,30 500,20 000,23 000
+OumEl Bouaghi,Collectifs et Semi- Collectifs (*),Précaire,24 000,27 600,32 000,36 800,18 000,20 700,13 500,15 500
+OumEl Bouaghi,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,54 600,62 800,64 200,73 800,43 700,50 300,30 600,35 200
+OumEl Bouaghi,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,45 500,52 300,53 500,61 500,36 400,41 900,25 500,29 300
+OumEl Bouaghi,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,36 400,41 900,42 800,49 200,29 100,33 500,20 400,23 500
+OumEl Bouaghi,Hangars (*),Situé en zone urbaine,4 500,5 175,5 500,6 325,3 500,4 025,2 500,2 875
+OumEl Bouaghi,Hangars (*),Situé en zone rurale,,,,,3 200,3 680,2 300,2 645
+OumEl Bouaghi,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,17 800,20 500,20 900,24 000,14 300,16 400,10 000,11 500
+OumEl Bouaghi,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,15 100,17 400,17 800,20 400,12 200,14 000,8 500,9 800
+OumEl Bouaghi,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,10 700,12 300,14 600,16 800,7 200,8 200,4 000,4 600
+OumEl Bouaghi,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,9 100,10 500,12 400,14 300,6 100,7 000,3 400,3 900
+OumEl Bouaghi,Terrains Nus (*),Dans l' indivision,7 300,8 400,9 900,11 400,4 900,5 600,2 700,3 100
+OumEl Bouaghi,Terrains Nus (*),Industriel,4 400,5 100,5 500,6 300,3 400,3 900,2 200,2 500
+OumEl Bouaghi,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,662 800,762 200,385 000,442 800
+OumEl Bouaghi,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,552 800,635 700,275 000,316 300
+OumEl Bouaghi,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,442 800,509 200,165 000,189 800
+OumEl Bouaghi,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,363 000,417 500,220 000,253 000
+OumEl Bouaghi,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,308 000,354 200,165 000,189 800
+OumEl Bouaghi,Terrains Agricoles en Pente (**),Potentialité faible,,,,,253 000,291 000,110 000,126 500
+Ain Mlila,Individuels (*),Standing,46 200,53 100,54 400,62 500,37 100,42 600,25 900,29 800
+Ain Mlila,Individuels (*),Amélioré,38 500,44 300,45 400,52 200,30 900,35 500,21 600,24 900
+Ain Mlila,Individuels (*),Economique,32 100,36 900,37 800,43 500,25 700,29 600,18 100,20 800
+Ain Mlila,Individuels (*),Précaire,22 500,25 800,26 500,30 400,18 100,20 800,12 600,14 500
+Ain Mlila,Collectifs et Semi- Collectifs (*),Standing,50 000,57 500,66 000,75 900,37 500,43 100,28 000,32 200
+Ain Mlila,Collectifs et Semi- Collectifs (*),Amélioré,41 000,47 200,55 000,63 300,31 000,35 700,23 500,27 000
+Ain Mlila,Collectifs et Semi- Collectifs (*),Economique,35 000,40 300,46 000,52 900,26 500,30 500,20 000,23 000
+Ain Mlila,Collectifs et Semi- Collectifs (*),Précaire,24 000,27 600,32 000,36 800,18 000,20 700,13 500,15 500
+Ain Mlila,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,63 200,72 700,74 400,85 600,50 600,58 200,35 400,40 700
+Ain Mlila,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,52 700,60 600,62 000,71 300,42 200,48 500,29 500,33 900
+Ain Mlila,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,42 200,48 500,49 600,57 000,33 800,38 900,23 600,27 100
+Ain Mlila,Hangars (*),Situé en zone urbaine,4 500,5 175,5 500,6 325,3 500,4 025,2 500,2 875
+Ain Mlila,Hangars (*),Situé en zone rurale,,,,,3 200,3 680,2 300,2 645
+Ain Mlila,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,20 600,23 700,24 200,27 800,16 500,19 000,11 600,13 300
+Ain Mlila,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,17 500,20 100,20 600,23 700,14 000,16 100,9 800,11 300
+Ain Mlila,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,12 300,14 200,16 900,19 500,8 300,9 500,4 600,5 300
+Ain Mlila,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,10 500,12 100,14 400,16 600,7 000,8 100,3 900,4 500
+Ain Mlila,Terrains Nus (*),Dans l' indivision,8 400,9 700,11 500,13 200,5 600,6 500,3 100,3 600
+Ain Mlila,Terrains Nus (*),Industriel,4 800,5 500,6 000,6 900,3 600,4 100,2 400,2 800
+Ain Mlila,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,662 800,762 200,385 000,442 800
+Ain Mlila,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,552 800,635 700,275 000,316 300
+Ain Mlila,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,442 800,509 200,165 000,189 800
+Ain Mlila,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,363 000,417 500,220 000,253 000
+Ain Mlila,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,308 000,354 200,165 000,189 800
+Ain Mlila,Terrains Agricoles en Pente (**),Potentialité faible,,,,,253 000,291 000,110 000,126 500
+Ain Beida,Individuels (*),Standing,39 900,45 900,46 800,53 900,31 900,36 700,22 500,25 800
+Ain Beida,Individuels (*),Amélioré,33 300,38 300,39 100,44 900,26 600,30 500,18 700,21 500
+Ain Beida,Individuels (*),Economique,27 700,31 900,32 600,37 400,22 200,25 500,15 500,17 900
+Ain Beida,Individuels (*),Précaire,19 400,22 300,22 800,26 200,15 500,17 900,10 900,12 600
+Ain Beida,Collectifs et Semi- Collectifs (*),Standing,45 000,51 800,60 000,69 000,34 000,39 100,25 500,29 300
+Ain Beida,Collectifs et Semi- Collectifs (*),Amélioré,38 000,43 700,50 000,57 500,28 500,32 800,21 500,24 700
+Ain Beida,Collectifs et Semi- Collectifs (*),Economique,32 000,36 800,42 000,48 300,24 000,27 600,18 000,20 700
+Ain Beida,Collectifs et Semi- Collectifs (*),Précaire,22 000,25 300,29 000,33 400,16 500,19 000,12 500,14 400
+Ain Beida,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,52 600,60 500,61 800,71 100,42 000,48 300,29 400,33 800
+Ain Beida,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,43 800,50 400,51 500,59 200,35 000,40 300,24 500,28 200
+Ain Beida,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,35 000,40 300,41 200,47 400,28 000,32 200,19 600,22 500
+Ain Beida,Hangars (*),Situé en zone urbaine,4 500,5 175,5 500,6 325,3 500,4 025,2 500,2 875
+Ain Beida,Hangars (*),Situé en zone rurale,,,,,3 200,3 680,2 300,2 645
+Ain Beida,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,16 000,18 300,18 700,21 500,12 800,14 700,8 900,10 200
+Ain Beida,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,13 600,15 600,15 900,18 300,10 800,12 500,7 600,8 700
+Ain Beida,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,9 600,11 000,13 100,15 100,6 400,7 300,3 600,4 100
+Ain Beida,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,8 100,9 400,11 100,12 800,5 400,6 200,3 000,3 500
+Ain Beida,Terrains Nus (*),Dans l' indivision,6 500,7 500,8 900,10 200,4 300,5 000,2 400,2 800
+Ain Beida,Terrains Nus (*),Industriel,4 100,4 700,5 200,5 900,3 100,3 600,2 000,2 300
+Ain Beida,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,662 800,762 200,385 000,442 800
+Ain Beida,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,552 800,635 700,275 000,316 300
+Ain Beida,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,442 800,509 200,165 000,189 800
+Ain Beida,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,363 000,417 500,220 000,253 000
+Ain Beida,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,308 000,354 200,165 000,189 800
+Ain Beida,Terrains Agricoles en Pente (**),Potentialité faible,,,,,253 000,291 000,110 000,126 500
+Ain Fakroun,Individuels (*),Standing,39 900,45 900,46 800,53 900,31 900,36 700,22 500,25 800
+Ain Fakroun,Individuels (*),Amélioré,33 300,38 300,39 100,44 900,26 600,30 500,18 700,21 500
+Ain Fakroun,Individuels (*),Economique,27 700,31 900,32 600,37 400,22 200,25 500,15 500,17 900
+Ain Fakroun,Individuels (*),Précaire,19 400,22 300,22 800,26 200,15 500,17 900,10 900,12 600
+Ain Fakroun,Collectifs et Semi- Collectifs (*),Standing,45 000,51 800,60 000,69 000,34 000,39 100,25 500,29 300
+Ain Fakroun,Collectifs et Semi- Collectifs (*),Amélioré,38 000,43 700,50 000,57 500,28 500,32 800,21 500,24 700
+Ain Fakroun,Collectifs et Semi- Collectifs (*),Economique,32 000,36 800,42 000,48 300,24 000,27 600,18 000,20 700
+Ain Fakroun,Collectifs et Semi- Collectifs (*),Précaire,22 000,25 300,29 000,33 400,16 500,19 000,12 500,14 400
+Ain Fakroun,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,56 200,64 600,66 000,75 900,44 900,51 600,31 400,36 100
+Ain Fakroun,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,46 800,53 800,55 000,63 300,37 400,43 000,26 200,30 100
+Ain Fakroun,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,37 400,43 000,44 000,50 600,29 900,34 400,21 000,24 200
+Ain Fakroun,Hangars (*),Situé en zone urbaine,4 500,5 175,5 500,6 325,3 500,4 025,2 500,2 875
+Ain Fakroun,Hangars (*),Situé en zone rurale,,,,,3 200,3 680,2 300,2 645
+Ain Fakroun,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,16 000,18 300,18 700,21 500,12 800,14 700,8 900,10 200
+Ain Fakroun,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,13 600,15 600,15 900,18 300,10 800,12 500,7 600,8 700
+Ain Fakroun,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,9 600,11 000,13 100,15 100,6 400,7 300,3 600,4 100
+Ain Fakroun,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,8 100,9 400,11 100,12 800,5 400,6 200,3 000,3 500
+Ain Fakroun,Terrains Nus (*),Dans l' indivision,6 500,7 500,8 900,10 200,4 300,5 000,2 400,2 800
+Ain Fakroun,Terrains Nus (*),Industriel,4 100,4 700,5 200,5 900,3 100,3 600,2 000,2 300
+Ain Fakroun,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,662 800,762 200,385 000,442 800
+Ain Fakroun,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,552 800,635 700,275 000,316 300
+Ain Fakroun,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,442 800,509 200,165 000,189 800
+Ain Fakroun,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,363 000,417 500,220 000,253 000
+Ain Fakroun,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,308 000,354 200,165 000,189 800
+Ain Fakroun,Terrains Agricoles en Pente (**),Potentialité faible,,,,,253 000,291 000,110 000,126 500
+Ain Kercha,Individuels (*),Standing,22 100,25 415,25 900,29 785,17 500,20 125,12 200,14 030
+Ain Kercha,Individuels (*),Amélioré,18 400,21 160,21 600,24 840,14 600,16 790,10 200,11 730
+Ain Kercha,Individuels (*),Economique,15 300,17 595,18 000,20 700,12 200,14 030,8 500,9 775
+Ain Kercha,Individuels (*),Précaire,10 700,12 305,12 600,14 490,8 500,9 775,6 000,6 900
+Ain Kercha,Collectifs et Semi- Collectifs (*),Standing,23 600,27 140,27 800,31 970,18 800,21 620,13 200,15 180
+Ain Kercha,Collectifs et Semi- Collectifs (*),Amélioré,19 700,22 655,23 200,26 680,15 700,18 055,11 000,12 650
+Ain Kercha,Collectifs et Semi- Collectifs (*),Economique,16 400,18 860,19 300,22 195,13 100,15 065,9 200,10 580
+Ain Kercha,Collectifs et Semi- Collectifs (*),Précaire,11 500,13 225,13 500,15 525,9 200,10 580,6 400,7 360
+Ain Kercha,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,29 400,33 810,34 600,39 790,23 500,27 025,16 400,18 860
+Ain Kercha,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,24 500,28 175,28 800,33 120,19 600,22 540,13 700,15 755
+Ain Kercha,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,19 600,22 540,23 000,26 450,15 700,18 055,11 000,12 650
+Ain Kercha,Hangars (*),Situé en zone urbaine,3 700,4 255,4 500,5 175,2 800,3 220,2 000,2 300
+Ain Kercha,Hangars (*),Situé en zone rurale,,,,,2 500,2 875,1 800,2 070
+Ain Kercha,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,8 500,9 775,10 000,11 500,6 800,7 820,4 800,5 520
+Ain Kercha,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,7 225,8 309,8 500,9 775,5 780,6 647,4 080,4 692
+Ain Kercha,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,5 100,5 865,7 000,8 050,3 400,3 910,1 920,2 208
+Ain Kercha,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,4 335,4 985,5 950,6 843,2 890,3 324,1 632,1 877
+Ain Kercha,Terrains Nus (*),Dans l' indivision,3 468,3 988,4 760,5 474,2 312,2 659,1 306,1 501
+Ain Kercha,Terrains Nus (*),Industriel,2 000,2 300,2 500,2 875,1 500,1 725,1 000,1 150
+Ain Kercha,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,662 800,762 200,385 000,442 800
+Ain Kercha,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,552 800,635 700,275 000,316 300
+Ain Kercha,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,442 800,509 200,165 000,189 800
+Ain Kercha,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,363 000,417 500,220 000,253 000
+Ain Kercha,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,308 000,354 200,165 000,189 800
+Ain Kercha,Terrains Agricoles en Pente (**),Potentialité faible,,,,,253 000,291 000,110 000,126 500
+Sigus,Individuels (*),Standing,22 100,25 415,25 900,29 785,17 500,20 125,12 200,14 030
+Sigus,Individuels (*),Amélioré,18 400,21 160,21 600,24 840,14 600,16 790,10 200,11 730
+Sigus,Individuels (*),Economique,15 300,17 595,18 000,20 700,12 200,14 030,8 500,9 775
+Sigus,Individuels (*),Précaire,10 700,12 305,12 600,14 490,8 500,9 775,6 000,6 900
+Sigus,Collectifs et Semi- Collectifs (*),Standing,23 600,27 140,27 800,31 970,18 800,21 620,13 200,15 180
+Sigus,Collectifs et Semi- Collectifs (*),Amélioré,19 700,22 655,23 200,26 680,15 700,18 055,11 000,12 650
+Sigus,Collectifs et Semi- Collectifs (*),Economique,16 400,18 860,19 300,22 195,13 100,15 065,9 200,10 580
+Sigus,Collectifs et Semi- Collectifs (*),Précaire,11 500,13 225,13 500,15 525,9 200,10 580,6 400,7 360
+Sigus,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,29 400,33 810,34 600,39 790,23 500,27 025,16 400,18 860
+Sigus,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,24 500,28 175,28 800,33 120,19 600,22 540,13 700,15 755
+Sigus,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,19 600,22 540,23 000,26 450,15 700,18 055,11 000,12 650
+Sigus,Hangars (*),Situé en zone urbaine,3 700,4 255,4 500,5 175,2 800,3 220,2 000,2 300
+Sigus,Hangars (*),Situé en zone rurale,,,,,2 500,2 875,1 800,2 070
+Sigus,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,8 500,9 775,10 000,11 500,6 800,7 820,4 800,5 520
+Sigus,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,7 225,8 309,8 500,9 775,5 780,6 647,4 080,4 692
+Sigus,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,5 100,5 865,7 000,8 050,3 400,3 910,1 920,2 208
+Sigus,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,4 335,4 985,5 950,6 843,2 890,3 324,1 632,1 877
+Sigus,Terrains Nus (*),Dans l' indivision,3 468,3 988,4 760,5 474,2 312,2 659,1 306,1 501
+Sigus,Terrains Nus (*),Industriel,2 000,2 300,2 500,2 875,1 500,1 725,1 000,1 150
+Sigus,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,662 800,762 200,385 000,442 800
+Sigus,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,552 800,635 700,275 000,316 300
+Sigus,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,442 800,509 200,165 000,189 800
+Sigus,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,363 000,417 500,220 000,253 000
+Sigus,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,308 000,354 200,165 000,189 800
+Sigus,Terrains Agricoles en Pente (**),Potentialité faible,,,,,253 000,291 000,110 000,126 500
+Ain Babouche,Individuels (*),Standing,19 600,22 540,23 000,26 450,15 700,18 055,10 900,12 535
+Ain Babouche,Individuels (*),Amélioré,16 300,18 745,19 200,22 080,13 100,15 065,9 100,10 465
+Ain Babouche,Individuels (*),Economique,13 600,15 640,16 000,18 400,10 900,12 535,7 600,8 740
+Ain Babouche,Individuels (*),Précaire,9 500,10 925,11 200,12 880,7 600,8 740,5 300,6 095
+Ain Babouche,Collectifs et Semi- Collectifs (*),Standing,20 900,24 035,24 600,28 290,16 700,19 205,11 600,13 340
+Ain Babouche,Collectifs et Semi- Collectifs (*),Amélioré,17 400,20 010,20 500,23 575,13 900,15 985,9 700,11 155
+Ain Babouche,Collectifs et Semi- Collectifs (*),Economique,14 500,16 675,17 100,19 665,11 600,13 340,8 100,9 315
+Ain Babouche,Collectifs et Semi- Collectifs (*),Précaire,10 200,11 730,12 000,13 800,8 100,9 315,5 700,6 555
+Ain Babouche,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,26 200,30 130,30 700,35 305,20 900,24 035,14 600,16 790
+Ain Babouche,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,21 800,25 070,25 600,29 440,17 400,20 010,12 200,14 030
+Ain Babouche,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,17 400,20 010,20 500,23 575,13 900,15 985,9 800,11 270
+Ain Babouche,Hangars (*),Situé en zone urbaine,3 700,4 255,4 500,5 175,2 800,3 220,2 000,2 300
+Ain Babouche,Hangars (*),Situé en zone rurale,,,,,2 500,2 875,1 800,2 070
+Ain Babouche,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,6 800,7 820,8 000,9 200,5 400,6 210,3 800,4 370
+Ain Babouche,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,5 780,6 647,6 800,7 820,4 590,5 279,3 230,3 715
+Ain Babouche,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,4 080,4 692,5 600,6 440,2 700,3 105,1 520,1 748
+Ain Babouche,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,3 468,3 988,4 760,5 474,2 295,2 639,1 292,1 486
+Ain Babouche,Terrains Nus (*),Dans l' indivision,2 774,3 191,3 808,4 380,1 836,2 111,1 034,1 189
+Ain Babouche,Terrains Nus (*),Industriel,1 800,2 070,2 200,2 530,1 400,1 610,900,1 035
+Ain Babouche,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,662 800,762 200,385 000,442 800
+Ain Babouche,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,552 800,635 700,275 000,316 300
+Ain Babouche,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,442 800,509 200,165 000,189 800
+Ain Babouche,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,363 000,417 500,220 000,253 000
+Ain Babouche,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,308 000,354 200,165 000,189 800
+Ain Babouche,Terrains Agricoles en Pente (**),Potentialité faible,,,,,253 000,291 000,110 000,126 500
+Meskiana,Individuels (*),Standing,19 600,22 540,23 000,26 450,15 700,18 055,10 900,12 535
+Meskiana,Individuels (*),Amélioré,16 300,18 745,19 200,22 080,13 100,15 065,9 100,10 465
+Meskiana,Individuels (*),Economique,13 600,15 640,16 000,18 400,10 900,12 535,7 600,8 740
+Meskiana,Individuels (*),Précaire,9 500,10 925,11 200,12 880,7 600,8 740,5 300,6 095
+Meskiana,Collectifs et Semi- Collectifs (*),Standing,20 900,24 035,24 600,28 290,16 700,19 205,11 600,13 340
+Meskiana,Collectifs et Semi- Collectifs (*),Amélioré,17 400,20 010,20 500,23 575,13 900,15 985,9 700,11 155
+Meskiana,Collectifs et Semi- Collectifs (*),Economique,14 500,16 675,17 100,19 665,11 600,13 340,8 100,9 315
+Meskiana,Collectifs et Semi- Collectifs (*),Précaire,10 200,11 730,12 000,13 800,8 100,9 315,5 700,6 555
+Meskiana,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,26 200,30 130,30 700,35 305,20 900,24 035,14 600,16 790
+Meskiana,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,21 800,25 070,25 600,29 440,17 400,20 010,12 200,14 030
+Meskiana,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,17 400,20 010,20 500,23 575,13 900,15 985,9 800,11 270
+Meskiana,Hangars (*),Situé en zone urbaine,3 700,4 255,4 500,5 175,2 800,3 220,2 000,2 300
+Meskiana,Hangars (*),Situé en zone rurale,,,,,2 500,2 875,1 800,2 070
+Meskiana,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,6 800,7 820,8 000,9 200,5 400,6 210,3 800,4 370
+Meskiana,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,5 780,6 647,6 800,7 820,4 590,5 279,3 230,3 715
+Meskiana,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,4 080,4 692,5 600,6 440,2 700,3 105,1 520,1 748
+Meskiana,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,3 468,3 988,4 760,5 474,2 295,2 639,1 292,1 486
+Meskiana,Terrains Nus (*),Dans l' indivision,2 774,3 191,3 808,4 380,1 836,2 111,1 034,1 189
+Meskiana,Terrains Nus (*),Industriel,1 800,2 070,2 200,2 530,1 400,1 610,900,1 035
+Meskiana,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,662 800,762 200,385 000,442 800
+Meskiana,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,552 800,635 700,275 000,316 300
+Meskiana,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,442 800,509 200,165 000,189 800
+Meskiana,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,363 000,417 500,220 000,253 000
+Meskiana,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,308 000,354 200,165 000,189 800
+Meskiana,Terrains Agricoles en Pente (**),Potentialité faible,,,,,253 000,291 000,110 000,126 500
+Souk Naamane,Individuels (*),Standing,19 600,22 540,23 000,26 450,15 700,18 055,10 900,12 535
+Souk Naamane,Individuels (*),Amélioré,16 300,18 745,19 200,22 080,13 100,15 065,9 100,10 465
+Souk Naamane,Individuels (*),Economique,13 600,15 640,16 000,18 400,10 900,12 535,7 600,8 740
+Souk Naamane,Individuels (*),Précaire,9 500,10 925,11 200,12 880,7 600,8 740,5 300,6 095
+Souk Naamane,Collectifs et Semi- Collectifs (*),Standing,20 900,24 035,24 600,28 290,16 700,19 205,11 600,13 340
+Souk Naamane,Collectifs et Semi- Collectifs (*),Amélioré,17 400,20 010,20 500,23 575,13 900,15 985,9 700,11 155
+Souk Naamane,Collectifs et Semi- Collectifs (*),Economique,14 500,16 675,17 100,19 665,11 600,13 340,8 100,9 315
+Souk Naamane,Collectifs et Semi- Collectifs (*),Précaire,10 200,11 730,12 000,13 800,8 100,9 315,5 700,6 555
+Souk Naamane,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,26 200,30 130,30 700,35 305,20 900,24 035,14 600,16 790
+Souk Naamane,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,21 800,25 070,25 600,29 440,17 400,20 010,12 200,14 030
+Souk Naamane,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,17 400,20 010,20 500,23 575,13 900,15 985,9 800,11 270
+Souk Naamane,Hangars (*),Situé en zone urbaine,3 700,4 255,4 500,5 175,2 800,3 220,2 000,2 300
+Souk Naamane,Hangars (*),Situé en zone rurale,,,,,2 500,2 875,1 800,2 070
+Souk Naamane,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,6 800,7 820,8 000,9 200,5 400,6 210,3 800,4 370
+Souk Naamane,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,5 780,6 647,6 800,7 820,4 590,5 279,3 230,3 715
+Souk Naamane,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,4 080,4 692,5 600,6 440,2 700,3 105,1 520,1 748
+Souk Naamane,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,3 468,3 988,4 760,5 474,2 295,2 639,1 292,1 486
+Souk Naamane,Terrains Nus (*),Dans l' indivision,2 774,3 191,3 808,4 380,1 836,2 111,1 034,1 189
+Souk Naamane,Terrains Nus (*),Industriel,1 800,2 070,2 200,2 530,1 400,1 610,900,1 035
+Souk Naamane,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,662 800,762 200,385 000,442 800
+Souk Naamane,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,552 800,635 700,275 000,316 300
+Souk Naamane,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,442 800,509 200,165 000,189 800
+Souk Naamane,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,363 000,417 500,220 000,253 000
+Souk Naamane,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,308 000,354 200,165 000,189 800
+Souk Naamane,Terrains Agricoles en Pente (**),Potentialité faible,,,,,253 000,291 000,110 000,126 500
+Fkirina,Individuels (*),Standing,14 600,16 790,17 300,19 895,11 800,13 570,8 200,9 430
+Fkirina,Individuels (*),Amélioré,12 200,14 030,14 400,16 560,9 800,11 270,6 800,7 820
+Fkirina,Individuels (*),Economique,10 200,11 730,12 000,13 800,8 200,9 430,5 700,6 555
+Fkirina,Individuels (*),Précaire,7 100,8 165,8 400,9 660,5 700,6 555,4 000,4 600
+Fkirina,Collectifs et Semi- Collectifs (*),Standing,15 700,18 055,18 500,21 275,12 500,14 375,8 800,10 120
+Fkirina,Collectifs et Semi- Collectifs (*),Amélioré,13 100,15 065,15 400,17 710,10 400,11 960,7 300,8 395
+Fkirina,Collectifs et Semi- Collectifs (*),Economique,10 900,12 535,12 800,14 720,8 700,10 005,6 100,7 015
+Fkirina,Collectifs et Semi- Collectifs (*),Précaire,7 600,8 740,9 000,10 350,6 100,7 015,4 300,4 945
+Fkirina,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,19 600,22 540,23 000,26 450,15 600,17 940,10 900,12 535
+Fkirina,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,16 300,18 745,19 200,22 080,13 000,14 950,9 100,10 465
+Fkirina,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,13 000,14 950,15 400,17 710,10 400,11 960,7 300,8 395
+Fkirina,Hangars (*),Situé en zone urbaine,3 300,3 795,4 000,4 600,2 500,2 875,1 800,2 070
+Fkirina,Hangars (*),Situé en zone rurale,,,,,2 300,2 645,1 600,1 840
+Fkirina,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,5 100,5 865,6 000,6 900,4 100,4 715,2 900,3 335
+Fkirina,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,4 335,4 985,5 100,5 865,3 485,4 008,2 465,2 835
+Fkirina,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,3 060,3 519,4 200,4 830,2 050,2 358,1 160,1 334
+Fkirina,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,2 601,2 991,3 570,4 106,1 743,2 004,986,1 134
+Fkirina,Terrains Nus (*),Dans l' indivision,2 081,2 393,2 856,3 285,1 394,1 603,789,907
+Fkirina,Terrains Nus (*),Industriel,1 400,1 610,1 700,1 955,1 100,1 265,700,805
+Fkirina,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,662 800,762 200,385 000,442 800
+Fkirina,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,552 800,635 700,275 000,316 300
+Fkirina,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,442 800,509 200,165 000,189 800
+Fkirina,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,363 000,417 500,220 000,253 000
+Fkirina,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,308 000,354 200,165 000,189 800
+Fkirina,Terrains Agricoles en Pente (**),Potentialité faible,,,,,253 000,291 000,110 000,126 500
+Ksar Sbahi,Individuels (*),Standing,14 600,16 790,17 300,19 895,11 800,13 570,8 200,9 430
+Ksar Sbahi,Individuels (*),Amélioré,12 200,14 030,14 400,16 560,9 800,11 270,6 800,7 820
+Ksar Sbahi,Individuels (*),Economique,10 200,11 730,12 000,13 800,8 200,9 430,5 700,6 555
+Ksar Sbahi,Individuels (*),Précaire,7 100,8 165,8 400,9 660,5 700,6 555,4 000,4 600
+Ksar Sbahi,Collectifs et Semi- Collectifs (*),Standing,15 700,18 055,18 500,21 275,12 500,14 375,8 800,10 120
+Ksar Sbahi,Collectifs et Semi- Collectifs (*),Amélioré,13 100,15 065,15 400,17 710,10 400,11 960,7 300,8 395
+Ksar Sbahi,Collectifs et Semi- Collectifs (*),Economique,10 900,12 535,12 800,14 720,8 700,10 005,6 100,7 015
+Ksar Sbahi,Collectifs et Semi- Collectifs (*),Précaire,7 600,8 740,9 000,10 350,6 100,7 015,4 300,4 945
+Ksar Sbahi,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,19 600,22 540,23 000,26 450,15 600,17 940,10 900,12 535
+Ksar Sbahi,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,16 300,18 745,19 200,22 080,13 000,14 950,9 100,10 465
+Ksar Sbahi,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,13 000,14 950,15 400,17 710,10 400,11 960,7 300,8 395
+Ksar Sbahi,Hangars (*),Situé en zone urbaine,3 300,3 795,4 000,4 600,2 500,2 875,1 800,2 070
+Ksar Sbahi,Hangars (*),Situé en zone rurale,,,,,2 300,2 645,1 600,1 840
+Ksar Sbahi,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,5 100,5 865,6 000,6 900,4 100,4 715,2 900,3 335
+Ksar Sbahi,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,4 335,4 985,5 100,5 865,3 485,4 008,2 465,2 835
+Ksar Sbahi,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,3 060,3 519,4 200,4 830,2 050,2 358,1 160,1 334
+Ksar Sbahi,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,2 601,2 991,3 570,4 106,1 743,2 004,986,1 134
+Ksar Sbahi,Terrains Nus (*),Dans l' indivision,2 081,2 393,2 856,3 285,1 394,1 603,789,907
+Ksar Sbahi,Terrains Nus (*),Industriel,1 400,1 610,1 700,1 955,1 100,1 265,700,805
+Ksar Sbahi,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,662 800,762 200,385 000,442 800
+Ksar Sbahi,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,552 800,635 700,275 000,316 300
+Ksar Sbahi,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,442 800,509 200,165 000,189 800
+Ksar Sbahi,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,363 000,417 500,220 000,253 000
+Ksar Sbahi,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,308 000,354 200,165 000,189 800
+Ksar Sbahi,Terrains Agricoles en Pente (**),Potentialité faible,,,,,253 000,291 000,110 000,126 500
+Dhalaa,Individuels (*),Standing,12 200,14 030,14 400,16 560,9 800,11 270,7 000,8 050
+Dhalaa,Individuels (*),Amélioré,10 200,11 730,12 000,13 800,8 200,9 430,5 800,6 670
+Dhalaa,Individuels (*),Economique,8 500,9 775,10 000,11 500,6 800,7 820,4 800,5 520
+Dhalaa,Individuels (*),Précaire,6 000,6 900,7 000,8 050,4 800,5 520,3 400,3 910
+Dhalaa,Collectifs et Semi- Collectifs (*),Standing,13 100,15 065,15 400,17 710,10 600,12 190,7 300,8 395
+Dhalaa,Collectifs et Semi- Collectifs (*),Amélioré,10 900,12 535,12 800,14 720,8 800,10 120,6 100,7 015
+Dhalaa,Collectifs et Semi- Collectifs (*),Economique,9 100,10 465,10 700,12 305,7 300,8 395,5 100,5 865
+Dhalaa,Collectifs et Semi- Collectifs (*),Précaire,6 400,7 360,7 500,8 625,5 100,5 865,3 600,4 140
+Dhalaa,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,16 300,18 745,19 200,22 080,13 100,15 065,9 100,10 465
+Dhalaa,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,13 600,15 640,16 000,18 400,10 900,12 535,7 600,8 740
+Dhalaa,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,10 900,12 535,12 800,14 720,8 700,10 005,6 100,7 015
+Dhalaa,Hangars (*),Situé en zone urbaine,3 300,3 795,4 000,4 600,2 500,2 875,1 800,2 070
+Dhalaa,Hangars (*),Situé en zone rurale,,,,,2 300,2 645,1 600,1 840
+Dhalaa,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,3 400,3 910,4 000,4 600,2 700,3 105,1 900,2 185
+Dhalaa,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,2 890,3 324,3 400,3 910,2 295,2 639,1 615,1 857
+Dhalaa,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,2 040,2 346,2 800,3 220,1 350,1 553,760,874
+Dhalaa,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,1 734,1 994,2 380,2 737,1 148,1 320,646,743
+Dhalaa,Terrains Nus (*),Dans l' indivision,1 387,1 595,1 904,2 190,918,1 056,517,594
+Dhalaa,Terrains Nus (*),Industriel,1 100,1 265,1 400,1 610,800,920,500,575
+Dhalaa,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,662 800,762 200,385 000,442 800
+Dhalaa,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,552 800,635 700,275 000,316 300
+Dhalaa,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,442 800,509 200,165 000,189 800
+Dhalaa,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,363 000,417 500,220 000,253 000
+Dhalaa,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,308 000,354 200,165 000,189 800
+Dhalaa,Terrains Agricoles en Pente (**),Potentialité faible,,,,,253 000,291 000,110 000,126 500
+Ouled Hamla,Individuels (*),Standing,22 100,25 415,25 900,29 785,17 500,20 125,12 200,14 030
+Ouled Hamla,Individuels (*),Amélioré,18 400,21 160,21 600,24 840,14 600,16 790,10 200,11 730
+Ouled Hamla,Individuels (*),Economique,15 300,17 595,18 000,20 700,12 200,14 030,8 500,9 775
+Ouled Hamla,Individuels (*),Précaire,10 700,12 305,12 600,14 490,8 500,9 775,6 000,6 900
+Ouled Hamla,Collectifs et Semi- Collectifs (*),Standing,23 600,27 140,27 800,31 970,18 800,21 620,13 200,15 180
+Ouled Hamla,Collectifs et Semi- Collectifs (*),Amélioré,19 700,22 655,23 200,26 680,15 700,18 055,11 000,12 650
+Ouled Hamla,Collectifs et Semi- Collectifs (*),Economique,16 400,18 860,19 300,22 195,13 100,15 065,9 200,10 580
+Ouled Hamla,Collectifs et Semi- Collectifs (*),Précaire,11 500,13 225,13 500,15 525,9 200,10 580,6 400,7 360
+Ouled Hamla,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,29 400,33 810,34 600,39 790,23 500,27 025,16 400,18 860
+Ouled Hamla,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,24 500,28 175,28 800,33 120,19 600,22 540,13 700,15 755
+Ouled Hamla,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,19 600,22 540,23 000,26 450,15 700,18 055,11 000,12 650
+Ouled Hamla,Hangars (*),Situé en zone urbaine,3 700,4 255,4 500,5 175,2 800,3 220,2 000,2 300
+Ouled Hamla,Hangars (*),Situé en zone rurale,,,,,2 500,2 875,1 800,2 070
+Ouled Hamla,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,8 500,9 775,10 000,11 500,6 800,7 820,4 800,5 520
+Ouled Hamla,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,7 225,8 309,8 500,9 775,5 780,6 647,4 080,4 692
+Ouled Hamla,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,5 100,5 865,7 000,8 050,3 400,3 910,1 920,2 208
+Ouled Hamla,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,4 335,4 985,5 950,6 843,2 890,3 324,1 632,1 877
+Ouled Hamla,Terrains Nus (*),Dans l' indivision,3 468,3 988,4 760,5 474,2 312,2 659,1 306,1 501
+Ouled Hamla,Terrains Nus (*),Industriel,2 000,2 300,2 500,2 875,1 500,1 725,1 000,1 150
+Ouled Hamla,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,662 800,762 200,385 000,442 800
+Ouled Hamla,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,552 800,635 700,275 000,316 300
+Ouled Hamla,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,442 800,509 200,165 000,189 800
+Ouled Hamla,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,363 000,417 500,220 000,253 000
+Ouled Hamla,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,308 000,354 200,165 000,189 800
+Ouled Hamla,Terrains Agricoles en Pente (**),Potentialité faible,,,,,253 000,291 000,110 000,126 500
+Berriche,Individuels (*),Standing,14 600,16 790,17 300,19 895,11 800,13 570,8 200,9 430
+Berriche,Individuels (*),Amélioré,12 200,14 030,14 400,16 560,9 800,11 270,6 800,7 820
+Berriche,Individuels (*),Economique,10 200,11 730,12 000,13 800,8 200,9 430,5 700,6 555
+Berriche,Individuels (*),Précaire,7 100,8 165,8 400,9 660,5 700,6 555,4 000,4 600
+Berriche,Collectifs et Semi- Collectifs (*),Standing,15 700,18 055,18 500,21 275,12 500,14 375,8 800,10 120
+Berriche,Collectifs et Semi- Collectifs (*),Amélioré,13 100,15 065,15 400,17 710,10 400,11 960,7 300,8 395
+Berriche,Collectifs et Semi- Collectifs (*),Economique,10 900,12 535,12 800,14 720,8 700,10 005,6 100,7 015
+Berriche,Collectifs et Semi- Collectifs (*),Précaire,7 600,8 740,9 000,10 350,6 100,7 015,4 300,4 945
+Berriche,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,19 600,22 540,23 000,26 450,15 600,17 940,10 900,12 535
+Berriche,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,16 300,18 745,19 200,22 080,13 000,14 950,9 100,10 465
+Berriche,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,13 000,14 950,15 400,17 710,10 400,11 960,7 300,8 395
+Berriche,Hangars (*),Situé en zone urbaine,3 300,3 795,4 000,4 600,2 500,2 875,1 800,2 070
+Berriche,Hangars (*),Situé en zone rurale,,,,,2 300,2 645,1 600,1 840
+Berriche,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,5 100,5 865,6 000,6 900,4 100,4 715,2 900,3 335
+Berriche,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,4 335,4 985,5 100,5 865,3 485,4 008,2 465,2 835
+Berriche,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,3 060,3 519,4 200,4 830,2 050,2 358,1 160,1 334
+Berriche,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,2 601,2 991,3 570,4 106,1 743,2 004,986,1 134
+Berriche,Terrains Nus (*),Dans l' indivision,2 081,2 393,2 856,3 285,1 394,1 603,789,907
+Berriche,Terrains Nus (*),Industriel,1 400,1 610,1 700,1 955,1 100,1 265,700,805
+Berriche,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,662 800,762 200,385 000,442 800
+Berriche,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,552 800,635 700,275 000,316 300
+Berriche,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,442 800,509 200,165 000,189 800
+Berriche,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,363 000,417 500,220 000,253 000
+Berriche,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,308 000,354 200,165 000,189 800
+Berriche,Terrains Agricoles en Pente (**),Potentialité faible,,,,,253 000,291 000,110 000,126 500
+Hanchir Toumghani,Individuels (*),Standing,14 600,16 790,17 300,19 895,11 800,13 570,8 200,9 430
+Hanchir Toumghani,Individuels (*),Amélioré,12 200,14 030,14 400,16 560,9 800,11 270,6 800,7 820
+Hanchir Toumghani,Individuels (*),Economique,10 200,11 730,12 000,13 800,8 200,9 430,5 700,6 555
+Hanchir Toumghani,Individuels (*),Précaire,7 100,8 165,8 400,9 660,5 700,6 555,4 000,4 600
+Hanchir Toumghani,Collectifs et Semi- Collectifs (*),Standing,15 700,18 055,18 500,21 275,12 500,14 375,8 800,10 120
+Hanchir Toumghani,Collectifs et Semi- Collectifs (*),Amélioré,13 100,15 065,15 400,17 710,10 400,11 960,7 300,8 395
+Hanchir Toumghani,Collectifs et Semi- Collectifs (*),Economique,10 900,12 535,12 800,14 720,8 700,10 005,6 100,7 015
+Hanchir Toumghani,Collectifs et Semi- Collectifs (*),Précaire,7 600,8 740,9 000,10 350,6 100,7 015,4 300,4 945
+Hanchir Toumghani,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,19 600,22 540,23 000,26 450,15 600,17 940,10 900,12 535
+Hanchir Toumghani,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,16 300,18 745,19 200,22 080,13 000,14 950,9 100,10 465
+Hanchir Toumghani,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,13 000,14 950,15 400,17 710,10 400,11 960,7 300,8 395
+Hanchir Toumghani,Hangars (*),Situé en zone urbaine,3 300,3 795,4 000,4 600,2 500,2 875,1 800,2 070
+Hanchir Toumghani,Hangars (*),Situé en zone rurale,,,,,2 300,2 645,1 600,1 840
+Hanchir Toumghani,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,5 100,5 865,6 000,6 900,4 100,4 715,2 900,3 335
+Hanchir Toumghani,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,4 335,4 985,5 100,5 865,3 485,4 008,2 465,2 835
+Hanchir Toumghani,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,3 060,3 519,4 200,4 830,2 050,2 358,1 160,1 334
+Hanchir Toumghani,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,2 601,2 991,3 570,4 106,1 743,2 004,986,1 134
+Hanchir Toumghani,Terrains Nus (*),Dans l' indivision,2 081,2 393,2 856,3 285,1 394,1 603,789,907
+Hanchir Toumghani,Terrains Nus (*),Industriel,1 400,1 610,1 700,1 955,1 100,1 265,700,805
+Hanchir Toumghani,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,662 800,762 200,385 000,442 800
+Hanchir Toumghani,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,552 800,635 700,275 000,316 300
+Hanchir Toumghani,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,442 800,509 200,165 000,189 800
+Hanchir Toumghani,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,363 000,417 500,220 000,253 000
+Hanchir Toumghani,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,308 000,354 200,165 000,189 800
+Hanchir Toumghani,Terrains Agricoles en Pente (**),Potentialité faible,,,,,253 000,291 000,110 000,126 500
+Bir Chouhada,Individuels (*),Standing,12 200,14 030,14 400,16 560,9 800,11 270,7 000,8 050
+Bir Chouhada,Individuels (*),Amélioré,10 200,11 730,12 000,13 800,8 200,9 430,5 800,6 670
+Bir Chouhada,Individuels (*),Economique,8 500,9 775,10 000,11 500,6 800,7 820,4 800,5 520
+Bir Chouhada,Individuels (*),Précaire,6 000,6 900,7 000,8 050,4 800,5 520,3 400,3 910
+Bir Chouhada,Collectifs et Semi- Collectifs (*),Standing,13 100,15 065,15 400,17 710,10 600,12 190,7 300,8 395
+Bir Chouhada,Collectifs et Semi- Collectifs (*),Amélioré,10 900,12 535,12 800,14 720,8 800,10 120,6 100,7 015
+Bir Chouhada,Collectifs et Semi- Collectifs (*),Economique,9 100,10 465,10 700,12 305,7 300,8 395,5 100,5 865
+Bir Chouhada,Collectifs et Semi- Collectifs (*),Précaire,6 400,7 360,7 500,8 625,5 100,5 865,3 600,4 140
+Bir Chouhada,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,16 300,18 745,19 200,22 080,13 100,15 065,9 100,10 465
+Bir Chouhada,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,13 600,15 640,16 000,18 400,10 900,12 535,7 600,8 740
+Bir Chouhada,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,10 900,12 535,12 800,14 720,8 700,10 005,6 100,7 015
+Bir Chouhada,Hangars (*),Situé en zone urbaine,3 300,3 795,4 000,4 600,2 500,2 875,1 800,2 070
+Bir Chouhada,Hangars (*),Situé en zone rurale,,,,,2 300,2 645,1 600,1 840
+Bir Chouhada,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,3 400,3 910,4 000,4 600,2 700,3 105,1 900,2 185
+Bir Chouhada,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,2 890,3 324,3 400,3 910,2 295,2 639,1 615,1 857
+Bir Chouhada,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,2 040,2 346,2 800,3 220,1 350,1 553,760,874
+Bir Chouhada,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,1 734,1 994,2 380,2 737,1 148,1 320,646,743
+Bir Chouhada,Terrains Nus (*),Dans l' indivision,1 387,1 595,1 904,2 190,918,1 056,517,594
+Bir Chouhada,Terrains Nus (*),Industriel,1 100,1 265,1 400,1 610,800,920,500,575
+Bir Chouhada,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,662 800,762 200,385 000,442 800
+Bir Chouhada,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,552 800,635 700,275 000,316 300
+Bir Chouhada,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,442 800,509 200,165 000,189 800
+Bir Chouhada,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,363 000,417 500,220 000,253 000
+Bir Chouhada,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,308 000,354 200,165 000,189 800
+Bir Chouhada,Terrains Agricoles en Pente (**),Potentialité faible,,,,,253 000,291 000,110 000,126 500
+Ouled Gacem,Individuels (*),Standing,12 200,14 030,14 400,16 560,9 800,11 270,7 000,8 050
+Ouled Gacem,Individuels (*),Amélioré,10 200,11 730,12 000,13 800,8 200,9 430,5 800,6 670
+Ouled Gacem,Individuels (*),Economique,8 500,9 775,10 000,11 500,6 800,7 820,4 800,5 520
+Ouled Gacem,Individuels (*),Précaire,6 000,6 900,7 000,8 050,4 800,5 520,3 400,3 910
+Ouled Gacem,Collectifs et Semi- Collectifs (*),Standing,13 100,15 065,15 400,17 710,10 600,12 190,7 300,8 395
+Ouled Gacem,Collectifs et Semi- Collectifs (*),Amélioré,10 900,12 535,12 800,14 720,8 800,10 120,6 100,7 015
+Ouled Gacem,Collectifs et Semi- Collectifs (*),Economique,9 100,10 465,10 700,12 305,7 300,8 395,5 100,5 865
+Ouled Gacem,Collectifs et Semi- Collectifs (*),Précaire,6 400,7 360,7 500,8 625,5 100,5 865,3 600,4 140
+Ouled Gacem,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,16 300,18 745,19 200,22 080,13 100,15 065,9 100,10 465
+Ouled Gacem,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,13 600,15 640,16 000,18 400,10 900,12 535,7 600,8 740
+Ouled Gacem,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,10 900,12 535,12 800,14 720,8 700,10 005,6 100,7 015
+Ouled Gacem,Hangars (*),Situé en zone urbaine,3 300,3 795,4 000,4 600,2 500,2 875,1 800,2 070
+Ouled Gacem,Hangars (*),Situé en zone rurale,,,,,2 300,2 645,1 600,1 840
+Ouled Gacem,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,3 400,3 910,4 000,4 600,2 700,3 105,1 900,2 185
+Ouled Gacem,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,2 890,3 324,3 400,3 910,2 295,2 639,1 615,1 857
+Ouled Gacem,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,2 040,2 346,2 800,3 220,1 350,1 553,760,874
+Ouled Gacem,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,1 734,1 994,2 380,2 737,1 148,1 320,646,743
+Ouled Gacem,Terrains Nus (*),Dans l' indivision,1 387,1 595,1 904,2 190,918,1 056,517,594
+Ouled Gacem,Terrains Nus (*),Industriel,1 400,1 610,1 700,1 955,1 100,1 265,700,805
+Ouled Gacem,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,662 800,762 200,385 000,442 800
+Ouled Gacem,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,552 800,635 700,275 000,316 300
+Ouled Gacem,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,442 800,509 200,165 000,189 800
+Ouled Gacem,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,363 000,417 500,220 000,253 000
+Ouled Gacem,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,308 000,354 200,165 000,189 800
+Ouled Gacem,Terrains Agricoles en Pente (**),Potentialité faible,,,,,253 000,291 000,110 000,126 500
+El Harmilia,Individuels (*),Standing,12 200,14 030,14 400,16 560,9 800,11 270,7 000,8 050
+El Harmilia,Individuels (*),Amélioré,10 200,11 730,12 000,13 800,8 200,9 430,5 800,6 670
+El Harmilia,Individuels (*),Economique,8 500,9 775,10 000,11 500,6 800,7 820,4 800,5 520
+El Harmilia,Individuels (*),Précaire,6 000,6 900,7 000,8 050,4 800,5 520,3 400,3 910
+El Harmilia,Collectifs et Semi- Collectifs (*),Standing,13 100,15 065,15 400,17 710,10 600,12 190,7 300,8 395
+El Harmilia,Collectifs et Semi- Collectifs (*),Amélioré,10 900,12 535,12 800,14 720,8 800,10 120,6 100,7 015
+El Harmilia,Collectifs et Semi- Collectifs (*),Economique,9 100,10 465,10 700,12 305,7 300,8 395,5 100,5 865
+El Harmilia,Collectifs et Semi- Collectifs (*),Précaire,6 400,7 360,7 500,8 625,5 100,5 865,3 600,4 140
+El Harmilia,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,16 300,18 745,19 200,22 080,13 100,15 065,9 100,10 465
+El Harmilia,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,13 600,15 640,16 000,18 400,10 900,12 535,7 600,8 740
+El Harmilia,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,10 900,12 535,12 800,14 720,8 700,10 005,6 100,7 015
+El Harmilia,Hangars (*),Situé en zone urbaine,3 300,3 795,4 000,4 600,2 500,2 875,1 800,2 070
+El Harmilia,Hangars (*),Situé en zone rurale,,,,,2 300,2 645,1 600,1 840
+El Harmilia,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,3 400,3 910,4 000,4 600,2 700,3 105,1 900,2 185
+El Harmilia,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,2 890,3 324,3 400,3 910,2 295,2 639,1 615,1 857
+El Harmilia,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,2 040,2 346,2 800,3 220,1 350,1 553,760,874
+El Harmilia,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,1 734,1 994,2 380,2 737,1 148,1 320,646,743
+El Harmilia,Terrains Nus (*),Dans l' indivision,1 387,1 595,1 904,2 190,918,1 056,517,594
+El Harmilia,Terrains Nus (*),Industriel,1 100,1 265,1 400,1 610,800,920,500,575
+El Harmilia,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,662 800,762 200,385 000,442 800
+El Harmilia,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,552 800,635 700,275 000,316 300
+El Harmilia,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,442 800,509 200,165 000,189 800
+El Harmilia,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,363 000,417 500,220 000,253 000
+El Harmilia,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,308 000,354 200,165 000,189 800
+El Harmilia,Terrains Agricoles en Pente (**),Potentialité faible,,,,,253 000,291 000,110 000,126 500
+Boughrara Saoudi,Individuels (*),Standing,12 200,14 030,14 400,16 560,9 800,11 270,7 000,8 050
+Boughrara Saoudi,Individuels (*),Amélioré,10 200,11 730,12 000,13 800,8 200,9 430,5 800,6 670
+Boughrara Saoudi,Individuels (*),Economique,8 500,9 775,10 000,11 500,6 800,7 820,4 800,5 520
+Boughrara Saoudi,Individuels (*),Précaire,6 000,6 900,7 000,8 050,4 800,5 520,3 400,3 910
+Boughrara Saoudi,Collectifs et Semi- Collectifs (*),Standing,13 100,15 065,15 400,17 710,10 600,12 190,7 300,8 395
+Boughrara Saoudi,Collectifs et Semi- Collectifs (*),Amélioré,10 900,12 535,12 800,14 720,8 800,10 120,6 100,7 015
+Boughrara Saoudi,Collectifs et Semi- Collectifs (*),Economique,9 100,10 465,10 700,12 305,7 300,8 395,5 100,5 865
+Boughrara Saoudi,Collectifs et Semi- Collectifs (*),Précaire,6 400,7 360,7 500,8 625,5 100,5 865,3 600,4 140
+Boughrara Saoudi,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,16 300,18 745,19 200,22 080,13 100,15 065,9 100,10 465
+Boughrara Saoudi,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,13 600,15 640,16 000,18 400,10 900,12 535,7 600,8 740
+Boughrara Saoudi,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,10 900,12 535,12 800,14 720,8 700,10 005,6 100,7 015
+Boughrara Saoudi,Hangars (*),Situé en zone urbaine,3 300,3 795,4 000,4 600,2 500,2 875,1 800,2 070
+Boughrara Saoudi,Hangars (*),Situé en zone rurale,,,,,2 300,2 645,1 600,1 840
+Boughrara Saoudi,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,3 400,3 910,4 000,4 600,2 700,3 105,1 900,2 185
+Boughrara Saoudi,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,2 890,3 324,3 400,3 910,2 295,2 639,1 615,1 857
+Boughrara Saoudi,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,2 040,2 346,2 800,3 220,1 350,1 553,760,874
+Boughrara Saoudi,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,1 734,1 994,2 380,2 737,1 148,1 320,646,743
+Boughrara Saoudi,Terrains Nus (*),Dans l' indivision,1 387,1 595,1 904,2 190,918,1 056,517,594
+Boughrara Saoudi,Terrains Nus (*),Industriel,1 100,1 265,1 400,1 610,800,920,500,575
+Boughrara Saoudi,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,662 800,762 200,385 000,442 800
+Boughrara Saoudi,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,552 800,635 700,275 000,316 300
+Boughrara Saoudi,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,442 800,509 200,165 000,189 800
+Boughrara Saoudi,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,363 000,417 500,220 000,253 000
+Boughrara Saoudi,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,308 000,354 200,165 000,189 800
+Boughrara Saoudi,Terrains Agricoles en Pente (**),Potentialité faible,,,,,253 000,291 000,110 000,126 500
+Oued Nini,Individuels (*),Standing,12 200,14 030,14 400,16 560,9 800,11 270,7 000,8 050
+Oued Nini,Individuels (*),Amélioré,10 200,11 730,12 000,13 800,8 200,9 430,5 800,6 670
+Oued Nini,Individuels (*),Economique,8 500,9 775,10 000,11 500,6 800,7 820,4 800,5 520
+Oued Nini,Individuels (*),Précaire,6 000,6 900,7 000,8 050,4 800,5 520,3 400,3 910
+Oued Nini,Collectifs et Semi- Collectifs (*),Standing,13 100,15 065,15 400,17 710,10 600,12 190,7 300,8 395
+Oued Nini,Collectifs et Semi- Collectifs (*),Amélioré,10 900,12 535,12 800,14 720,8 800,10 120,6 100,7 015
+Oued Nini,Collectifs et Semi- Collectifs (*),Economique,9 100,10 465,10 700,12 305,7 300,8 395,5 100,5 865
+Oued Nini,Collectifs et Semi- Collectifs (*),Précaire,6 400,7 360,7 500,8 625,5 100,5 865,3 600,4 140
+Oued Nini,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,16 300,18 745,19 200,22 080,13 100,15 065,9 100,10 465
+Oued Nini,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,13 600,15 640,16 000,18 400,10 900,12 535,7 600,8 740
+Oued Nini,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,10 900,12 535,12 800,14 720,8 700,10 005,6 100,7 015
+Oued Nini,Hangars (*),Situé en zone urbaine,3 300,3 795,4 000,4 600,2 500,2 875,1 800,2 070
+Oued Nini,Hangars (*),Situé en zone rurale,,,,,2 300,2 645,1 600,1 840
+Oued Nini,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,3 400,3 910,4 000,4 600,2 700,3 105,1 900,2 185
+Oued Nini,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,2 890,3 324,3 400,3 910,2 295,2 639,1 615,1 857
+Oued Nini,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,2 040,2 346,2 800,3 220,1 350,1 553,760,874
+Oued Nini,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,1 734,1 994,2 380,2 737,1 148,1 320,646,743
+Oued Nini,Terrains Nus (*),Dans l' indivision,1 387,1 595,1 904,2 190,918,1 056,517,594
+Oued Nini,Terrains Nus (*),Industriel,1 100,1 265,1 400,1 610,800,920,500,575
+Oued Nini,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,662 800,762 200,385 000,442 800
+Oued Nini,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,552 800,635 700,275 000,316 300
+Oued Nini,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,442 800,509 200,165 000,189 800
+Oued Nini,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,363 000,417 500,220 000,253 000
+Oued Nini,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,308 000,354 200,165 000,189 800
+Oued Nini,Terrains Agricoles en Pente (**),Potentialité faible,,,,,253 000,291 000,110 000,126 500
+Ain Zitoun,Individuels (*),Standing,12 200,14 030,14 400,16 560,9 800,11 270,7 000,8 050
+Ain Zitoun,Individuels (*),Amélioré,10 200,11 730,12 000,13 800,8 200,9 430,5 800,6 670
+Ain Zitoun,Individuels (*),Economique,8 500,9 775,10 000,11 500,6 800,7 820,4 800,5 520
+Ain Zitoun,Individuels (*),Précaire,6 000,6 900,7 000,8 050,4 800,5 520,3 400,3 910
+Ain Zitoun,Collectifs et Semi- Collectifs (*),Standing,13 100,15 065,15 400,17 710,10 600,12 190,7 300,8 395
+Ain Zitoun,Collectifs et Semi- Collectifs (*),Amélioré,10 900,12 535,12 800,14 720,8 800,10 120,6 100,7 015
+Ain Zitoun,Collectifs et Semi- Collectifs (*),Economique,9 100,10 465,10 700,12 305,7 300,8 395,5 100,5 865
+Ain Zitoun,Collectifs et Semi- Collectifs (*),Précaire,6 400,7 360,7 500,8 625,5 100,5 865,3 600,4 140
+Ain Zitoun,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,16 300,18 745,19 200,22 080,13 100,15 065,9 100,10 465
+Ain Zitoun,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,13 600,15 640,16 000,18 400,10 900,12 535,7 600,8 740
+Ain Zitoun,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,10 900,12 535,12 800,14 720,8 700,10 005,6 100,7 015
+Ain Zitoun,Hangars (*),Situé en zone urbaine,3 300,3 795,4 000,4 600,2 500,2 875,1 800,2 070
+Ain Zitoun,Hangars (*),Situé en zone rurale,,,,,2 300,2 645,1 600,1 840
+Ain Zitoun,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,3 400,3 910,4 000,4 600,2 700,3 105,1 900,2 185
+Ain Zitoun,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,2 890,3 324,3 400,3 910,2 295,2 639,1 615,1 857
+Ain Zitoun,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,2 040,2 346,2 800,3 220,1 350,1 553,760,874
+Ain Zitoun,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,1 734,1 994,2 380,2 737,1 148,1 320,646,743
+Ain Zitoun,Terrains Nus (*),Dans l' indivision,1 387,1 595,1 904,2 190,918,1 056,517,594
+Ain Zitoun,Terrains Nus (*),Industriel,1 100,1 265,1 400,1 610,800,920,500,575
+Ain Zitoun,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,662 800,762 200,385 000,442 800
+Ain Zitoun,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,552 800,635 700,275 000,316 300
+Ain Zitoun,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,442 800,509 200,165 000,189 800
+Ain Zitoun,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,363 000,417 500,220 000,253 000
+Ain Zitoun,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,308 000,354 200,165 000,189 800
+Ain Zitoun,Terrains Agricoles en Pente (**),Potentialité faible,,,,,253 000,291 000,110 000,126 500
+El Amiria,Individuels (*),Standing,12 200,14 030,14 400,16 560,9 800,11 270,7 000,8 050
+El Amiria,Individuels (*),Amélioré,10 200,11 730,12 000,13 800,8 200,9 430,5 800,6 670
+El Amiria,Individuels (*),Economique,8 500,9 775,10 000,11 500,6 800,7 820,4 800,5 520
+El Amiria,Individuels (*),Précaire,6 000,6 900,7 000,8 050,4 800,5 520,3 400,3 910
+El Amiria,Collectifs et Semi- Collectifs (*),Standing,13 100,15 065,15 400,17 710,10 600,12 190,7 300,8 395
+El Amiria,Collectifs et Semi- Collectifs (*),Amélioré,10 900,12 535,12 800,14 720,8 800,10 120,6 100,7 015
+El Amiria,Collectifs et Semi- Collectifs (*),Economique,9 100,10 465,10 700,12 305,7 300,8 395,5 100,5 865
+El Amiria,Collectifs et Semi- Collectifs (*),Précaire,6 400,7 360,7 500,8 625,5 100,5 865,3 600,4 140
+El Amiria,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,16 300,18 745,19 200,22 080,13 100,15 065,9 100,10 465
+El Amiria,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,13 600,15 640,16 000,18 400,10 900,12 535,7 600,8 740
+El Amiria,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,10 900,12 535,12 800,14 720,8 700,10 005,6 100,7 015
+El Amiria,Hangars (*),Situé en zone urbaine,3 300,3 795,4 000,4 600,2 500,2 875,1 800,2 070
+El Amiria,Hangars (*),Situé en zone rurale,,,,,2 300,2 645,1 600,1 840
+El Amiria,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,3 400,3 910,4 000,4 600,2 700,3 105,1 900,2 185
+El Amiria,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,2 890,3 324,3 400,3 910,2 295,2 639,1 615,1 857
+El Amiria,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,2 040,2 346,2 800,3 220,1 350,1 553,760,874
+El Amiria,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,1 734,1 994,2 380,2 737,1 148,1 320,646,743
+El Amiria,Terrains Nus (*),Dans l' indivision,1 387,1 595,1 904,2 190,918,1 056,517,594
+El Amiria,Terrains Nus (*),Industriel,1 100,1 265,1 400,1 610,800,920,500,575
+El Amiria,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,662 800,762 200,385 000,442 800
+El Amiria,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,552 800,635 700,275 000,316 300
+El Amiria,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,442 800,509 200,165 000,189 800
+El Amiria,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,363 000,417 500,220 000,253 000
+El Amiria,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,308 000,354 200,165 000,189 800
+El Amiria,Terrains Agricoles en Pente (**),Potentialité faible,,,,,253 000,291 000,110 000,126 500
+Ouled Zouai,Individuels (*),Standing,12 200,14 030,14 400,16 560,9 800,11 270,7 000,8 050
+Ouled Zouai,Individuels (*),Amélioré,10 200,11 730,12 000,13 800,8 200,9 430,5 800,6 670
+Ouled Zouai,Individuels (*),Economique,8 500,9 775,10 000,11 500,6 800,7 820,4 800,5 520
+Ouled Zouai,Individuels (*),Précaire,6 000,6 900,7 000,8 050,4 800,5 520,3 400,3 910
+Ouled Zouai,Collectifs et Semi- Collectifs (*),Standing,13 100,15 065,15 400,17 710,10 600,12 190,7 300,8 395
+Ouled Zouai,Collectifs et Semi- Collectifs (*),Amélioré,10 900,12 535,12 800,14 720,8 800,10 120,6 100,7 015
+Ouled Zouai,Collectifs et Semi- Collectifs (*),Economique,9 100,10 465,10 700,12 305,7 300,8 395,5 100,5 865
+Ouled Zouai,Collectifs et Semi- Collectifs (*),Précaire,6 400,7 360,7 500,8 625,5 100,5 865,3 600,4 140
+Ouled Zouai,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,16 300,18 745,19 200,22 080,13 100,15 065,9 100,10 465
+Ouled Zouai,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,13 600,15 640,16 000,18 400,10 900,12 535,7 600,8 740
+Ouled Zouai,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,10 900,12 535,12 800,14 720,8 700,10 005,6 100,7 015
+Ouled Zouai,Hangars (*),Situé en zone urbaine,3 300,3 795,4 000,4 600,2 500,2 875,1 800,2 070
+Ouled Zouai,Hangars (*),Situé en zone rurale,,,,,2 300,2 645,1 600,1 840
+Ouled Zouai,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,3 400,3 910,4 000,4 600,2 700,3 105,1 900,2 185
+Ouled Zouai,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,2 890,3 324,3 400,3 910,2 295,2 639,1 615,1 857
+Ouled Zouai,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,2 040,2 346,2 800,3 220,1 350,1 553,760,874
+Ouled Zouai,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,1 734,1 994,2 380,2 737,1 148,1 320,646,743
+Ouled Zouai,Terrains Nus (*),Dans l' indivision,1 387,1 595,1 904,2 190,918,1 056,517,594
+Ouled Zouai,Terrains Nus (*),Industriel,1 100,1 265,1 400,1 610,800,920,500,575
+Ouled Zouai,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,662 800,762 200,385 000,442 800
+Ouled Zouai,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,552 800,635 700,275 000,316 300
+Ouled Zouai,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,442 800,509 200,165 000,189 800
+Ouled Zouai,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,363 000,417 500,220 000,253 000
+Ouled Zouai,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,308 000,354 200,165 000,189 800
+Ouled Zouai,Terrains Agricoles en Pente (**),Potentialité faible,,,,,253 000,291 000,110 000,126 500
+Ain Diss,Individuels (*),Standing,12 200,14 030,14 400,16 560,9 800,11 270,7 000,8 050
+Ain Diss,Individuels (*),Amélioré,10 200,11 730,12 000,13 800,8 200,9 430,5 800,6 670
+Ain Diss,Individuels (*),Economique,8 500,9 775,10 000,11 500,6 800,7 820,4 800,5 520
+Ain Diss,Individuels (*),Précaire,6 000,6 900,7 000,8 050,4 800,5 520,3 400,3 910
+Ain Diss,Collectifs et Semi- Collectifs (*),Standing,13 100,15 065,15 400,17 710,10 600,12 190,7 300,8 395
+Ain Diss,Collectifs et Semi- Collectifs (*),Amélioré,10 900,12 535,12 800,14 720,8 800,10 120,6 100,7 015
+Ain Diss,Collectifs et Semi- Collectifs (*),Economique,9 100,10 465,10 700,12 305,7 300,8 395,5 100,5 865
+Ain Diss,Collectifs et Semi- Collectifs (*),Précaire,6 400,7 360,7 500,8 625,5 100,5 865,3 600,4 140
+Ain Diss,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,16 300,18 745,19 200,22 080,13 100,15 065,9 100,10 465
+Ain Diss,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,13 600,15 640,16 000,18 400,10 900,12 535,7 600,8 740
+Ain Diss,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,10 900,12 535,12 800,14 720,8 700,10 005,6 100,7 015
+Ain Diss,Hangars (*),Situé en zone urbaine,3 300,3 795,4 000,4 600,2 500,2 875,1 800,2 070
+Ain Diss,Hangars (*),Situé en zone rurale,,,,,2 300,2 645,1 600,1 840
+Ain Diss,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,3 400,3 910,4 000,4 600,2 700,3 105,1 900,2 185
+Ain Diss,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,2 890,3 324,3 400,3 910,2 295,2 639,1 615,1 857
+Ain Diss,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,2 040,2 346,2 800,3 220,1 350,1 553,760,874
+Ain Diss,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,1 734,1 994,2 380,2 737,1 148,1 320,646,743
+Ain Diss,Terrains Nus (*),Dans l' indivision,1 387,1 595,1 904,2 190,918,1 056,517,594
+Ain Diss,Terrains Nus (*),Industriel,1 100,1 265,1 400,1 610,800,920,500,575
+Ain Diss,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,662 800,762 200,385 000,442 800
+Ain Diss,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,552 800,635 700,275 000,316 300
+Ain Diss,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,442 800,509 200,165 000,189 800
+Ain Diss,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,363 000,417 500,220 000,253 000
+Ain Diss,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,308 000,354 200,165 000,189 800
+Ain Diss,Terrains Agricoles en Pente (**),Potentialité faible,,,,,253 000,291 000,110 000,126 500
+El Zorg,Individuels (*),Standing,12 200,14 030,14 400,16 560,9 800,11 270,7 000,8 050
+El Zorg,Individuels (*),Amélioré,10 200,11 730,12 000,13 800,8 200,9 430,5 800,6 670
+El Zorg,Individuels (*),Economique,8 500,9 775,10 000,11 500,6 800,7 820,4 800,5 520
+El Zorg,Individuels (*),Précaire,6 000,6 900,7 000,8 050,4 800,5 520,3 400,3 910
+El Zorg,Collectifs et Semi- Collectifs (*),Standing,13 100,15 065,15 400,17 710,10 600,12 190,7 300,8 395
+El Zorg,Collectifs et Semi- Collectifs (*),Amélioré,10 900,12 535,12 800,14 720,8 800,10 120,6 100,7 015
+El Zorg,Collectifs et Semi- Collectifs (*),Economique,9 100,10 465,10 700,12 305,7 300,8 395,5 100,5 865
+El Zorg,Collectifs et Semi- Collectifs (*),Précaire,6 400,7 360,7 500,8 625,5 100,5 865,3 600,4 140
+El Zorg,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,16 300,18 745,19 200,22 080,13 100,15 065,9 100,10 465
+El Zorg,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,13 600,15 640,16 000,18 400,10 900,12 535,7 600,8 740
+El Zorg,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,10 900,12 535,12 800,14 720,8 700,10 005,6 100,7 015
+El Zorg,Hangars (*),Situé en zone urbaine,3 300,3 795,4 000,4 600,2 500,2 875,1 800,2 070
+El Zorg,Hangars (*),Situé en zone rurale,,,,,2 300,2 645,1 600,1 840
+El Zorg,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,3 400,3 910,4 000,4 600,2 700,3 105,1 900,2 185
+El Zorg,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,2 890,3 324,3 400,3 910,2 295,2 639,1 615,1 857
+El Zorg,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,2 040,2 346,2 800,3 220,1 350,1 553,760,874
+El Zorg,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,1 734,1 994,2 380,2 737,1 148,1 320,646,743
+El Zorg,Terrains Nus (*),Dans l' indivision,1 387,1 595,1 904,2 190,918,1 056,517,594
+El Zorg,Terrains Nus (*),Industriel,1 100,1 265,1 400,1 610,800,920,500,575
+El Zorg,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,662 800,762 200,385 000,442 800
+El Zorg,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,552 800,635 700,275 000,316 300
+El Zorg,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,442 800,509 200,165 000,189 800
+El Zorg,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,363 000,417 500,220 000,253 000
+El Zorg,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,308 000,354 200,165 000,189 800
+El Zorg,Terrains Agricoles en Pente (**),Potentialité faible,,,,,253 000,291 000,110 000,126 500
+El Djazia,Individuels (*),Standing,12 200,14 030,14 400,16 560,9 800,11 270,7 000,8 050
+El Djazia,Individuels (*),Amélioré,10 200,11 730,12 000,13 800,8 200,9 430,5 800,6 670
+El Djazia,Individuels (*),Economique,8 500,9 775,10 000,11 500,6 800,7 820,4 800,5 520
+El Djazia,Individuels (*),Précaire,6 000,6 900,7 000,8 050,4 800,5 520,3 400,3 910
+El Djazia,Collectifs et Semi- Collectifs (*),Standing,13 100,15 065,15 400,17 710,10 600,12 190,7 300,8 395
+El Djazia,Collectifs et Semi- Collectifs (*),Amélioré,10 900,12 535,12 800,14 720,8 800,10 120,6 100,7 015
+El Djazia,Collectifs et Semi- Collectifs (*),Economique,9 100,10 465,10 700,12 305,7 300,8 395,5 100,5 865
+El Djazia,Collectifs et Semi- Collectifs (*),Précaire,6 400,7 360,7 500,8 625,5 100,5 865,3 600,4 140
+El Djazia,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,16 300,18 745,19 200,22 080,13 100,15 065,9 100,10 465
+El Djazia,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,13 600,15 640,16 000,18 400,10 900,12 535,7 600,8 740
+El Djazia,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,10 900,12 535,12 800,14 720,8 700,10 005,6 100,7 015
+El Djazia,Hangars (*),Situé en zone urbaine,3 300,3 795,4 000,4 600,2 500,2 875,1 800,2 070
+El Djazia,Hangars (*),Situé en zone rurale,,,,,2 300,2 645,1 600,1 840
+El Djazia,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,3 400,3 910,4 000,4 600,2 700,3 105,1 900,2 185
+El Djazia,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,2 890,3 324,3 400,3 910,2 295,2 639,1 615,1 857
+El Djazia,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,2 040,2 346,2 800,3 220,1 350,1 553,760,874
+El Djazia,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,1 734,1 994,2 380,2 737,1 148,1 320,646,743
+El Djazia,Terrains Nus (*),Dans l' indivision,1 387,1 595,1 904,2 190,918,1 056,517,594
+El Djazia,Terrains Nus (*),Industriel,1 100,1 265,1 400,1 610,800,920,500,575
+El Djazia,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,662 800,762 200,385 000,442 800
+El Djazia,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,552 800,635 700,275 000,316 300
+El Djazia,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,442 800,509 200,165 000,189 800
+El Djazia,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,363 000,417 500,220 000,253 000
+El Djazia,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,308 000,354 200,165 000,189 800
+El Djazia,Terrains Agricoles en Pente (**),Potentialité faible,,,,,253 000,291 000,110 000,126 500
+Behir Chergui,Individuels (*),Standing,12 200,14 030,14 400,16 560,9 800,11 270,7 000,8 050
+Behir Chergui,Individuels (*),Amélioré,10 200,11 730,12 000,13 800,8 200,9 430,5 800,6 670
+Behir Chergui,Individuels (*),Economique,8 500,9 775,10 000,11 500,6 800,7 820,4 800,5 520
+Behir Chergui,Individuels (*),Précaire,6 000,6 900,7 000,8 050,4 800,5 520,3 400,3 910
+Behir Chergui,Collectifs et Semi- Collectifs (*),Standing,13 100,15 065,15 400,17 710,10 600,12 190,7 300,8 395
+Behir Chergui,Collectifs et Semi- Collectifs (*),Amélioré,10 900,12 535,12 800,14 720,8 800,10 120,6 100,7 015
+Behir Chergui,Collectifs et Semi- Collectifs (*),Economique,9 100,10 465,10 700,12 305,7 300,8 395,5 100,5 865
+Behir Chergui,Collectifs et Semi- Collectifs (*),Précaire,6 400,7 360,7 500,8 625,5 100,5 865,3 600,4 140
+Behir Chergui,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,16 300,18 745,19 200,22 080,13 100,15 065,9 100,10 465
+Behir Chergui,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,13 600,15 640,16 000,18 400,10 900,12 535,7 600,8 740
+Behir Chergui,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,10 900,12 535,12 800,14 720,8 700,10 005,6 100,7 015
+Behir Chergui,Hangars (*),Situé en zone urbaine,3 300,3 795,4 000,4 600,2 500,2 875,1 800,2 070
+Behir Chergui,Hangars (*),Situé en zone rurale,,,,,2 300,2 645,1 600,1 840
+Behir Chergui,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,3 400,3 910,4 000,4 600,2 700,3 105,1 900,2 185
+Behir Chergui,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,2 890,3 324,3 400,3 910,2 295,2 639,1 615,1 857
+Behir Chergui,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,2 040,2 346,2 800,3 220,1 350,1 553,760,874
+Behir Chergui,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,1 734,1 994,2 380,2 737,1 148,1 320,646,743
+Behir Chergui,Terrains Nus (*),Dans l' indivision,1 387,1 595,1 904,2 190,918,1 056,517,594
+Behir Chergui,Terrains Nus (*),Industriel,1 100,1 265,1 400,1 610,800,920,500,575
+Behir Chergui,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,662 800,762 200,385 000,442 800
+Behir Chergui,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,552 800,635 700,275 000,316 300
+Behir Chergui,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,442 800,509 200,165 000,189 800
+Behir Chergui,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,363 000,417 500,220 000,253 000
+Behir Chergui,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,308 000,354 200,165 000,189 800
+Behir Chergui,Terrains Agricoles en Pente (**),Potentialité faible,,,,,253 000,291 000,110 000,126 500
+El Belala,Individuels (*),Standing,12 200,14 030,14 400,16 560,9 800,11 270,7 000,8 050
+El Belala,Individuels (*),Amélioré,10 200,11 730,12 000,13 800,8 200,9 430,5 800,6 670
+El Belala,Individuels (*),Economique,8 500,9 775,10 000,11 500,6 800,7 820,4 800,5 520
+El Belala,Individuels (*),Précaire,6 000,6 900,7 000,8 050,4 800,5 520,3 400,3 910
+El Belala,Collectifs et Semi- Collectifs (*),Standing,13 100,15 065,15 400,17 710,10 600,12 190,7 300,8 395
+El Belala,Collectifs et Semi- Collectifs (*),Amélioré,10 900,12 535,12 800,14 720,8 800,10 120,6 100,7 015
+El Belala,Collectifs et Semi- Collectifs (*),Economique,9 100,10 465,10 700,12 305,7 300,8 395,5 100,5 865
+El Belala,Collectifs et Semi- Collectifs (*),Précaire,6 400,7 360,7 500,8 625,5 100,5 865,3 600,4 140
+El Belala,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,16 300,18 745,19 200,22 080,13 100,15 065,9 100,10 465
+El Belala,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,13 600,15 640,16 000,18 400,10 900,12 535,7 600,8 740
+El Belala,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,10 900,12 535,12 800,14 720,8 700,10 005,6 100,7 015
+El Belala,Hangars (*),Situé en zone urbaine,3 300,3 795,4 000,4 600,2 500,2 875,1 800,2 070
+El Belala,Hangars (*),Situé en zone rurale,,,,,2 300,2 645,1 600,1 840
+El Belala,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,3 400,3 910,4 000,4 600,2 700,3 105,1 900,2 185
+El Belala,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,2 890,3 324,3 400,3 910,2 295,2 639,1 615,1 857
+El Belala,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,2 040,2 346,2 800,3 220,1 350,1 553,760,874
+El Belala,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,1 734,1 994,2 380,2 737,1 148,1 320,646,743
+El Belala,Terrains Nus (*),Dans l' indivision,1 387,1 595,1 904,2 190,918,1 056,517,594
+El Belala,Terrains Nus (*),Industriel,1 100,1 265,1 400,1 610,800,920,500,575
+El Belala,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,662 800,762 200,385 000,442 800
+El Belala,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,552 800,635 700,275 000,316 300
+El Belala,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,442 800,509 200,165 000,189 800
+El Belala,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,363 000,417 500,220 000,253 000
+El Belala,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,308 000,354 200,165 000,189 800
+El Belala,Terrains Agricoles en Pente (**),Potentialité faible,,,,,253 000,291 000,110 000,126 500
+Rahia,Individuels (*),Standing,12 200,14 030,14 400,16 560,9 800,11 270,7 000,8 050
+Rahia,Individuels (*),Amélioré,10 200,11 730,12 000,13 800,8 200,9 430,5 800,6 670
+Rahia,Individuels (*),Economique,8 500,9 775,10 000,11 500,6 800,7 820,4 800,5 520
+Rahia,Individuels (*),Précaire,6 000,6 900,7 000,8 050,4 800,5 520,3 400,3 910
+Rahia,Collectifs et Semi- Collectifs (*),Standing,13 100,15 065,15 400,17 710,10 600,12 190,7 300,8 395
+Rahia,Collectifs et Semi- Collectifs (*),Amélioré,10 900,12 535,12 800,14 720,8 800,10 120,6 100,7 015
+Rahia,Collectifs et Semi- Collectifs (*),Economique,9 100,10 465,10 700,12 305,7 300,8 395,5 100,5 865
+Rahia,Collectifs et Semi- Collectifs (*),Précaire,6 400,7 360,7 500,8 625,5 100,5 865,3 600,4 140
+Rahia,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère hautement commerciale,16 300,18 745,19 200,22 080,13 100,15 065,9 100,10 465
+Rahia,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère moyennement commerciale,13 600,15 640,16 000,18 400,10 900,12 535,7 600,8 740
+Rahia,Locaux Commerciaux et Locaux à Usage Professionnels (*),Artère peu commerciale,10 900,12 535,12 800,14 720,8 700,10 005,6 100,7 015
+Rahia,Hangars (*),Situé en zone urbaine,3 300,3 795,4 000,4 600,2 500,2 875,1 800,2 070
+Rahia,Hangars (*),Situé en zone rurale,,,,,2 300,2 645,1 600,1 840
+Rahia,Terrains Nus (*),Pleine propriété deux (02) façades avec raccordements,3 400,3 910,4 000,4 600,2 700,3 105,1 900,2 185
+Rahia,Terrains Nus (*),Pleine propriété une (01) façade avec raccordements,2 890,3 324,3 400,3 910,2 295,2 639,1 615,1 857
+Rahia,Terrains Nus (*),Pleine propriété deux (02) façades sans raccordements,2 040,2 346,2 800,3 220,1 350,1 553,760,874
+Rahia,Terrains Nus (*),Pleine propriété une (01) façade sans raccordements,1 734,1 994,2 380,2 737,1 148,1 320,646,743
+Rahia,Terrains Nus (*),Dans l' indivision,1 387,1 595,1 904,2 190,918,1 056,517,594
+Rahia,Terrains Nus (*),Industriel,1 100,1 265,1 400,1 610,800,920,500,575
+Rahia,Terrains Agricoles en Plaine(**),Potentialité élevée,,,,,662 800,762 200,385 000,442 800
+Rahia,Terrains Agricoles en Plaine(**),Potentialité moyenne,,,,,552 800,635 700,275 000,316 300
+Rahia,Terrains Agricoles en Plaine(**),Potentialité faible,,,,,442 800,509 200,165 000,189 800
+Rahia,Terrains Agricoles en Pente (**),Potentialité élevée,,,,,363 000,417 500,220 000,253 000
+Rahia,Terrains Agricoles en Pente (**),Potentialité moyenne,,,,,308 000,354 200,165 000,189 800
+Rahia,Terrains Agricoles en Pente (**),Potentialité faible,,,,,253 000,291 000,110 000,126 500
