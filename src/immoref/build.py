@@ -9,6 +9,7 @@ from pathlib import Path
 
 import pandas as pd
 
+from .amenities import sync_to_web as sync_amenities
 from .catalog import NATURES, VALUE_COLS, ZONES, series_keys
 from .clean import clean
 from .geo import load_communes, load_provinces, match_communes, to_feature
@@ -83,7 +84,7 @@ def build(raw_csv: Path, out_dir: Path) -> dict:
             g.geometry,
             {
                 "id": g.id,
-                "n": communes[g.id]["n"] if g.id in communes else (g.name or "Commune sans nom"),
+                "n": communes[g.id]["n"] if g.id in communes else g.name,
                 # la wilaya des prix prime : certaines communes ont changé de wilaya depuis le fond de carte
                 "w": communes[g.id]["w"] if g.id in communes else g.wilaya_code,
             },
@@ -159,4 +160,5 @@ def build(raw_csv: Path, out_dir: Path) -> dict:
     }
     report = {"summary": summary, "unmatched_communes": unmatched}
     _dump(PROCESSED_DIR / "quality.json", report)
+    sync_amenities(PROCESSED_DIR, out_dir)
     return report

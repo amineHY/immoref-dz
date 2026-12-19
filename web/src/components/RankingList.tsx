@@ -46,7 +46,7 @@ export function RankingList({ title, rows, unit, lang, selectedId, t, onPick, on
             data-testid={`rank-${m}`}
             onClick={() => setMode(m)}
           >
-            {m === "top" ? t("panel.ranking.top") : m === "bottom" ? t("panel.ranking.bottom") : `${rows.length}`}
+            {m === "top" ? t("panel.ranking.top") : m === "bottom" ? t("panel.ranking.bottom") : t("panel.ranking.all", { n: rows.length })}
           </button>
         ))}
       </div>

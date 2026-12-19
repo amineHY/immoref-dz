@@ -165,6 +165,20 @@ select, input[type="number"] { padding: 9px 10px; border-radius: 10px; border: 1
 .map-controls button + button { border-top: 1px solid var(--border); }
 .map-controls button:hover { background: color-mix(in srgb, var(--accent) 18%, transparent); }
 
+.map-attrib { position: absolute; bottom: 4px; inset-inline-start: 420px; z-index: 3; font-size: 10.5px; color: var(--muted); background: var(--panel); border-radius: 6px; padding: 1px 6px; max-width: calc(100% - 840px); pointer-events: none; }
+.map-attrib:empty { display: none; }
+
+.layers { display: flex; flex-direction: column; gap: 10px; }
+.layers .field { margin: 0; }
+.layers input[type="range"] { width: 100%; accent-color: var(--accent); }
+.amenities { border: 0; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
+.amenities legend { padding: 0; font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+.check { display: flex; align-items: center; gap: 8px; cursor: pointer; }
+.check .count { margin-inline-start: auto; }
+.dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; border: 1.5px solid #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.25); flex-shrink: 0; }
+.amenity-summary ul { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+.amenity-summary li { display: flex; align-items: center; gap: 8px; }
+
 .breadcrumb {
   position: absolute; top: 84px; inset-inline-start: 364px; z-index: 4; background: var(--panel); border: 1px solid var(--border);
   backdrop-filter: blur(12px); border-radius: 999px; padding: 6px 14px; box-shadow: var(--shadow);
@@ -177,6 +191,7 @@ select, input[type="number"] { padding: 9px 10px; border-radius: 10px; border: 1
   .col.left { width: 300px; }
   .col.right { width: 330px; }
   .map-controls, .breadcrumb { inset-inline-start: 328px; }
+  .map-attrib { inset-inline-start: 384px; max-width: calc(100% - 740px); }
   .brand p { display: none; }
 }
 @media (max-width: 820px) {
@@ -194,5 +209,6 @@ select, input[type="number"] { padding: 9px 10px; border-radius: 10px; border: 1
   .mobile-tabs button.on { background: var(--accent); color: var(--accent-ink); }
   .map-controls { bottom: auto; top: 150px; inset-inline-start: auto; inset-inline-end: 8px; }
   .breadcrumb { top: 118px; inset-inline-start: 8px; }
+  .map-attrib { bottom: auto; top: 154px; inset-inline-start: 8px; max-width: calc(100% - 70px); }
 }
 @media (prefers-reduced-motion: reduce) { .spinner { animation: none; } }

@@ -37,6 +37,8 @@ Autres commandes (`make help` pour la liste) :
 
 - **Carte fluide** : wilayas → communes avec zoom progressif, couleurs par rang (robustes aux valeurs extrêmes).
 - **Navigation à la SeLoger** : un clic sur une wilaya zoome dessus en gardant le reste du pays visible (atténué) ; on peut cliquer une autre wilaya directement, zoomer/dézoomer (molette, boutons +/−, double-clic), revenir via le fil d'Ariane, le bouton « Algérie », Échap ou le bouton Précédent du navigateur.
+- **Fond de carte réel** : plan, relief (ombrage du terrain), satellite ou aucun, avec transparence réglable des couleurs — on voit montagnes et déserts sous les prix.
+- **Équipements OpenStreetMap** (hôpitaux/cliniques, écoles, universités, mosquées) activables sur la carte ; la fiche d'un lieu indique le nombre d'équipements recensés et signale les zones sans aucun équipement (probablement peu ou pas habitées).
 - **Interface en français** par défaut (EN et عربي disponibles).
 - **Filtres** : type de bien (individuel, collectif, commercial, hangar, terrain nu, agricole), standing / catégorie
   (standing, amélioré, économique, précaire, artères…), zone (centre-ville, résidentielle, périphérique, éloignement),
@@ -56,6 +58,8 @@ flowchart LR
   B --> C[clean<br/>natures, catégories, nombres, qualité]
   C --> D[geo<br/>rattachement commune ↔ polygone]
   G[reference_data/geo] --> D
+  O[OpenStreetMap / Overpass] -->|immoref amenities| P[(data/processed<br/>amenities.geojson, stats)]
+  P --> E
   D --> E[build]
   E --> F[(web/public/data<br/>meta, prices, aggregates, geo)]
   E --> H[(data/processed<br/>prix_communes.csv, quality.json)]
@@ -70,6 +74,13 @@ data/processed/   données ouvertes générées (CSV + rapport qualité)
 web/              application (Vite, React 19, TypeScript, MapLibre GL)
 legacy/           anciens scripts Docling (conservés pour mémoire)
 ```
+
+### Équipements (OpenStreetMap)
+
+`make amenities` interroge l'API Overpass (miroir `overpass.openstreetmap.fr`, repli `overpass-api.de`), déduplique les points,
+les rattache aux polygones de communes et écrit `data/processed/amenities.geojson` + `amenities_stats.json`.
+Ces fichiers sont versionnés : `make build` et la CI fonctionnent sans réseau. Relancer `make amenities` pour les actualiser.
+L'exhaustivité d'OpenStreetMap varie selon les régions : un décompte nul est un indice, pas une preuve.
 
 ### Qualité des données
 
@@ -98,5 +109,8 @@ Trois wilayas (Mostaganem, Ouargla, Tissemsilt) publient encore le barème 2023-
 ## Sources et licence
 
 Données : Direction Générale des Impôts (Algérie), termes de référence FTR — transactions d'immeubles.
-Fonds de carte : [geoBoundaries](https://www.geoboundaries.org/) (ADM1 / ADM3).
+Limites administratives : [geoBoundaries](https://www.geoboundaries.org/) (ADM1 / ADM3).
+Fond de carte : plan, relief et imagerie © Esri (HERE, Garmin, Maxar, Earthstar Geographics) ; ombrage du relief : Mapzen / AWS Terrain Tiles.
+Équipements : © contributeurs [OpenStreetMap](https://www.openstreetmap.org/copyright), licence ODbL.
+Les tuiles Esri sont soumises à leurs conditions d'utilisation : pour un déploiement à fort trafic, prévoir un fournisseur dédié (clé API).
 Le code est publié sous licence MIT (voir `LICENSE`). Les données dérivées sont fournies à titre informatif, sans garantie.

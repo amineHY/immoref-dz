@@ -5,7 +5,7 @@ from __future__ import annotations
 import argparse
 import logging
 
-from .paths import INTERIM_DIR, PDF_DIR, WEB_DATA_DIR
+from .paths import GEO_DIR, INTERIM_DIR, PDF_DIR, PROCESSED_DIR, WEB_DATA_DIR
 
 RAW_CSV = INTERIM_DIR / "extracted_raw.csv"
 
@@ -27,6 +27,18 @@ def cmd_build(args: argparse.Namespace) -> None:
     logging.getLogger("immoref").info("%s", report["summary"])
 
 
+def cmd_amenities(args: argparse.Namespace) -> None:
+    from . import amenities
+    from .geo import load_communes, load_provinces
+
+    provinces = load_provinces(GEO_DIR / "algeria-provinces.geojson")
+    communes = load_communes(GEO_DIR / "algeria-communes.geojson", provinces)
+    points = amenities.fetch_all(refresh=args.refresh)
+    geojson, stats = amenities.compute(points, communes, provinces)
+    amenities.write_outputs(geojson, stats, PROCESSED_DIR, WEB_DATA_DIR)
+    logging.getLogger("immoref").info("Équipements : %s -> %s", stats["total"], PROCESSED_DIR)
+
+
 def cmd_all(args: argparse.Namespace) -> None:
     cmd_extract(args)
     cmd_build(args)
@@ -40,9 +52,12 @@ def main(argv: list[str] | None = None) -> None:
         ("extract", cmd_extract, "PDF DGI -> data/interim/extracted_raw.csv"),
         ("build", cmd_build, "CSV brut -> JSON/GeoJSON pour le site web"),
         ("all", cmd_all, "extract + build"),
+        ("amenities", cmd_amenities, "équipements OpenStreetMap (santé, écoles, universités, mosquées)"),
     ):
         p = sub.add_parser(name, help=help_)
-        if name != "build":
+        if name == "amenities":
+            p.add_argument("--refresh", action="store_true", help="ignorer le cache et réinterroger Overpass")
+        elif name != "build":
             p.add_argument("--only", help="ne traiter que les PDF dont le nom contient ce texte")
             p.add_argument("--workers", type=int, help="nombre de processus (défaut : CPU)")
         p.set_defaults(fn=fn)

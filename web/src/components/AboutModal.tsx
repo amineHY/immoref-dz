@@ -38,6 +38,7 @@ export function AboutModal({ meta, t, onClose }: Props) {
         <p className="warn">{t("about.p2")}</p>
         <p>{t("about.p3")}</p>
         <p>{t("about.p4")}</p>
+        <p>{t("about.p5")}</p>
         <p className="muted small">
           {t("about.source")} : {meta.source} · {meta.generated}
         </p>

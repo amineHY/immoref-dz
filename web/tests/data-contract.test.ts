@@ -15,6 +15,21 @@ describe.skipIf(!available)("contrat des données générées", () => {
   const communesGeo = available ? read<{ features: { properties: { id: string; w: string } }[] }>("geo/communes.geojson") : { features: [] };
   const wilayasGeo = available ? read<{ features: { properties: { id: string } }[] }>("geo/wilayas.geojson") : { features: [] };
 
+  it("équipements : stats et points cohérents quand ils sont présents", () => {
+    if (!existsSync(join(DIR, "amenities_stats.json"))) return;
+    const stats = read<{ total: Record<string, number>; wilayas: Record<string, unknown> }>("amenities_stats.json");
+    const pts = read<{ features: { geometry: { coordinates: number[] }; properties: { k: string } }[] }>("amenities.geojson").features;
+    expect(Object.keys(stats.total).sort()).toEqual(["ecole", "mosquee", "sante", "universite"]);
+    expect(pts.length).toBe(Object.values(stats.total).reduce((a, b) => a + b, 0));
+    for (const f of pts.slice(0, 500)) {
+      const [lng, lat] = f.geometry.coordinates;
+      expect(lng).toBeGreaterThan(-9);
+      expect(lng).toBeLessThan(13);
+      expect(lat).toBeGreaterThan(18);
+      expect(lat).toBeLessThan(38);
+    }
+  });
+
   it("couvre les 58 wilayas avec une bbox valide", () => {
     expect(meta.wilayas).toHaveLength(58);
     for (const w of meta.wilayas) {

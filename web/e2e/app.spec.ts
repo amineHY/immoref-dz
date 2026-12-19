@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "./fixtures";
 
 test.describe("Immoref DZ — parcours principal", () => {
   test("charge la carte, colore les wilayas et affiche le classement", async ({ page }) => {
@@ -163,6 +163,46 @@ test.describe("Immoref DZ — parcours principal", () => {
     await page.getByTestId("export-csv").click();
     const file = await download;
     expect(file.suggestedFilename()).toMatch(/^immoref_algerie_individuel_economique_all\.csv$/);
+  });
+
+  test("fond de carte réel : plan, relief, satellite, aucun ; équipements OpenStreetMap", async ({ page }) => {
+    await page.goto("/");
+    const map = page.getByTestId("map");
+    await expect(map).toHaveAttribute("data-ready", "true", { timeout: 30_000 });
+    const vis = (id: string) =>
+      map.evaluate((el, layer) => (el as unknown as { __map: { getLayoutProperty: (l: string, p: string) => string } }).__map.getLayoutProperty(layer, "visibility"), id);
+
+    await expect(map).toHaveAttribute("data-basemap", "plan");
+    expect(await vis("bm-light")).toBe("visible");
+    expect(await vis("bm-sat")).toBe("none");
+    await expect(page.getByTestId("map-attrib")).toContainText("OpenStreetMap");
+
+    await page.getByTestId("basemap-satellite").click();
+    await expect(map).toHaveAttribute("data-basemap", "satellite");
+    expect(await vis("bm-sat")).toBe("visible");
+    expect(await vis("bm-light")).toBe("none");
+    await expect(page.getByTestId("map-attrib")).toContainText("Esri");
+
+    await page.getByTestId("basemap-none").click();
+    expect(await vis("bm-sat")).toBe("none");
+    await expect(page.getByTestId("opacity")).toHaveCount(0);
+
+    // le choix est mémorisé
+    await page.reload();
+    await expect(page.getByTestId("map")).toHaveAttribute("data-basemap", "none");
+    await page.getByTestId("basemap-relief").click();
+
+    // équipements : chargement à la demande, calque visible, comptage dans la fiche
+    expect(await vis("amenity-sante")).toBe("none");
+    const geojson = page.waitForResponse((r) => r.url().endsWith("/data/amenities.geojson"));
+    await page.getByTestId("amenity-sante").check();
+    expect((await geojson).ok()).toBe(true);
+    expect(await vis("amenity-sante")).toBe("visible");
+    await expect(page.getByTestId("map-attrib")).toContainText("ODbL");
+    await page.getByTestId("rank-list").locator("button").first().click();
+    await expect(page.getByTestId("detail-amenities")).toBeVisible();
+    await page.waitForTimeout(1500);
+    await page.screenshot({ path: "test-results/screens/relief-amenities.png" });
   });
 
   test("les données ouvertes sont téléchargeables", async ({ request }) => {

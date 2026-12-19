@@ -2651,31 +2651,31 @@ DZ-05,Batna,69997007B93567444630596,Ayoun El Assafir,Terrains nus,"1 façade, av
 DZ-05,Batna,69997007B93567444630596,Ayoun El Assafir,Terrains nus,"1 façade, sans raccordements",DA/m²,,,,,,,3000.0,3450.0,2025-2026
 DZ-05,Batna,69997007B93567444630596,Ayoun El Assafir,Terrains nus,"2 façades, avec raccordements",DA/m²,12000.0,13800.0,7000.0,8050.0,6000.0,6900.0,6000.0,6900.0,2025-2026
 DZ-05,Batna,69997007B93567444630596,Ayoun El Assafir,Terrains nus,"2 façades, sans raccordements",DA/m²,,,,,,,4000.0,4600.0,2025-2026
-DZ-05,Batna,x-DZ-05-azil-abdelkader,Azil Abdelkader,Terrains agricoles – pente,Potentialité élevée,DA/ha,,,,,,,995000.0,1144250.0,2025-2026
-DZ-05,Batna,x-DZ-05-azil-abdelkader,Azil Abdelkader,Terrains agricoles – pente,Potentialité faible,DA/ha,,,,,,,636800.0,732320.0,2025-2026
-DZ-05,Batna,x-DZ-05-azil-abdelkader,Azil Abdelkader,Terrains agricoles – pente,Potentialité moyenne,DA/ha,,,,,,,796000.0,915400.0,2025-2026
-DZ-05,Batna,x-DZ-05-azil-abdelkader,Azil Abdelkader,Terrains agricoles – plaine,Potentialité élevée,DA/ha,,,,,,,2310000.0,2656500.0,2025-2026
-DZ-05,Batna,x-DZ-05-azil-abdelkader,Azil Abdelkader,Terrains agricoles – plaine,Potentialité faible,DA/ha,,,,,,,1244000.0,1430600.0,2025-2026
-DZ-05,Batna,x-DZ-05-azil-abdelkader,Azil Abdelkader,Terrains agricoles – plaine,Potentialité moyenne,DA/ha,,,,,,,1848000.0,2125200.0,2025-2026
-DZ-05,Batna,x-DZ-05-azil-abdelkader,Azil Abdelkader,Collectifs & semi-collectifs,Amélioré,DA/m²,29000.0,33350.0,25000.0,28750.0,,,,,2025-2026
-DZ-05,Batna,x-DZ-05-azil-abdelkader,Azil Abdelkader,Collectifs & semi-collectifs,Économique,DA/m²,26000.0,29900.0,22000.0,25300.0,,,,,2025-2026
-DZ-05,Batna,x-DZ-05-azil-abdelkader,Azil Abdelkader,Collectifs & semi-collectifs,Précaire,DA/m²,,,,,,,,,2025-2026
-DZ-05,Batna,x-DZ-05-azil-abdelkader,Azil Abdelkader,Collectifs & semi-collectifs,Standing,DA/m²,,,,,,,,,2025-2026
-DZ-05,Batna,x-DZ-05-azil-abdelkader,Azil Abdelkader,Locaux commerciaux & professionnels,Artère peu commerciale,DA/m²,50000.0,57500.0,40000.0,46000.0,19000.0,20900.0,,,2025-2026
-DZ-05,Batna,x-DZ-05-azil-abdelkader,Azil Abdelkader,Locaux commerciaux & professionnels,Artère hautement commerciale,DA/m²,60000.0,69000.0,55000.0,63250.0,26000.0,28600.0,,,2025-2026
-DZ-05,Batna,x-DZ-05-azil-abdelkader,Azil Abdelkader,Locaux commerciaux & professionnels,Artère moyennement commerciale,DA/m²,52000.0,59800.0,46000.0,52900.0,21000.0,23100.0,,,2025-2026
-DZ-05,Batna,x-DZ-05-azil-abdelkader,Azil Abdelkader,Hangars,Zone rurale,DA/m²,,,,,,,10000.0,11500.0,2025-2026
-DZ-05,Batna,x-DZ-05-azil-abdelkader,Azil Abdelkader,Hangars,Zone urbaine,DA/m²,,,,,12000.0,13200.0,11000.0,12650.0,2025-2026
-DZ-05,Batna,x-DZ-05-azil-abdelkader,Azil Abdelkader,Logements individuels,Amélioré,DA/m²,32000.0,36800.0,27000.0,31050.0,26000.0,29900.0,21000.0,24150.0,2025-2026
-DZ-05,Batna,x-DZ-05-azil-abdelkader,Azil Abdelkader,Logements individuels,Économique,DA/m²,28000.0,32200.0,24000.0,27600.0,21000.0,24150.0,19000.0,21850.0,2025-2026
-DZ-05,Batna,x-DZ-05-azil-abdelkader,Azil Abdelkader,Logements individuels,Précaire,DA/m²,23000.0,26450.0,20000.0,23000.0,17000.0,19550.0,15000.0,17250.0,2025-2026
-DZ-05,Batna,x-DZ-05-azil-abdelkader,Azil Abdelkader,Logements individuels,Standing,DA/m²,36000.0,41400.0,30000.0,34500.0,28000.0,32200.0,23000.0,26450.0,2025-2026
-DZ-05,Batna,x-DZ-05-azil-abdelkader,Azil Abdelkader,Terrains nus,Dans l'indivision,DA/m²,8000.0,9200.0,5000.0,5750.0,5000.0,5750.0,2000.0,2300.0,2025-2026
-DZ-05,Batna,x-DZ-05-azil-abdelkader,Azil Abdelkader,Terrains nus,Industriel,DA/m²,,,,,10000.0,11500.0,7000.0,8050.0,2025-2026
-DZ-05,Batna,x-DZ-05-azil-abdelkader,Azil Abdelkader,Terrains nus,"1 façade, avec raccordements",DA/m²,14000.0,16100.0,9000.0,10350.0,8000.0,9200.0,6000.0,6900.0,2025-2026
-DZ-05,Batna,x-DZ-05-azil-abdelkader,Azil Abdelkader,Terrains nus,"1 façade, sans raccordements",DA/m²,,,,,6000.0,6900.0,4000.0,4600.0,2025-2026
-DZ-05,Batna,x-DZ-05-azil-abdelkader,Azil Abdelkader,Terrains nus,"2 façades, avec raccordements",DA/m²,15000.0,17250.0,10000.0,11500.0,9000.0,10350.0,7000.0,8050.0,2025-2026
-DZ-05,Batna,x-DZ-05-azil-abdelkader,Azil Abdelkader,Terrains nus,"2 façades, sans raccordements",DA/m²,,,,,7000.0,8050.0,5000.0,5750.0,2025-2026
+DZ-05,Batna,69997007B99411040437149,Azil Abdelkader,Terrains agricoles – pente,Potentialité élevée,DA/ha,,,,,,,995000.0,1144250.0,2025-2026
+DZ-05,Batna,69997007B99411040437149,Azil Abdelkader,Terrains agricoles – pente,Potentialité faible,DA/ha,,,,,,,636800.0,732320.0,2025-2026
+DZ-05,Batna,69997007B99411040437149,Azil Abdelkader,Terrains agricoles – pente,Potentialité moyenne,DA/ha,,,,,,,796000.0,915400.0,2025-2026
+DZ-05,Batna,69997007B99411040437149,Azil Abdelkader,Terrains agricoles – plaine,Potentialité élevée,DA/ha,,,,,,,2310000.0,2656500.0,2025-2026
+DZ-05,Batna,69997007B99411040437149,Azil Abdelkader,Terrains agricoles – plaine,Potentialité faible,DA/ha,,,,,,,1244000.0,1430600.0,2025-2026
+DZ-05,Batna,69997007B99411040437149,Azil Abdelkader,Terrains agricoles – plaine,Potentialité moyenne,DA/ha,,,,,,,1848000.0,2125200.0,2025-2026
+DZ-05,Batna,69997007B99411040437149,Azil Abdelkader,Collectifs & semi-collectifs,Amélioré,DA/m²,29000.0,33350.0,25000.0,28750.0,,,,,2025-2026
+DZ-05,Batna,69997007B99411040437149,Azil Abdelkader,Collectifs & semi-collectifs,Économique,DA/m²,26000.0,29900.0,22000.0,25300.0,,,,,2025-2026
+DZ-05,Batna,69997007B99411040437149,Azil Abdelkader,Collectifs & semi-collectifs,Précaire,DA/m²,,,,,,,,,2025-2026
+DZ-05,Batna,69997007B99411040437149,Azil Abdelkader,Collectifs & semi-collectifs,Standing,DA/m²,,,,,,,,,2025-2026
+DZ-05,Batna,69997007B99411040437149,Azil Abdelkader,Locaux commerciaux & professionnels,Artère peu commerciale,DA/m²,50000.0,57500.0,40000.0,46000.0,19000.0,20900.0,,,2025-2026
+DZ-05,Batna,69997007B99411040437149,Azil Abdelkader,Locaux commerciaux & professionnels,Artère hautement commerciale,DA/m²,60000.0,69000.0,55000.0,63250.0,26000.0,28600.0,,,2025-2026
+DZ-05,Batna,69997007B99411040437149,Azil Abdelkader,Locaux commerciaux & professionnels,Artère moyennement commerciale,DA/m²,52000.0,59800.0,46000.0,52900.0,21000.0,23100.0,,,2025-2026
+DZ-05,Batna,69997007B99411040437149,Azil Abdelkader,Hangars,Zone rurale,DA/m²,,,,,,,10000.0,11500.0,2025-2026
+DZ-05,Batna,69997007B99411040437149,Azil Abdelkader,Hangars,Zone urbaine,DA/m²,,,,,12000.0,13200.0,11000.0,12650.0,2025-2026
+DZ-05,Batna,69997007B99411040437149,Azil Abdelkader,Logements individuels,Amélioré,DA/m²,32000.0,36800.0,27000.0,31050.0,26000.0,29900.0,21000.0,24150.0,2025-2026
+DZ-05,Batna,69997007B99411040437149,Azil Abdelkader,Logements individuels,Économique,DA/m²,28000.0,32200.0,24000.0,27600.0,21000.0,24150.0,19000.0,21850.0,2025-2026
+DZ-05,Batna,69997007B99411040437149,Azil Abdelkader,Logements individuels,Précaire,DA/m²,23000.0,26450.0,20000.0,23000.0,17000.0,19550.0,15000.0,17250.0,2025-2026
+DZ-05,Batna,69997007B99411040437149,Azil Abdelkader,Logements individuels,Standing,DA/m²,36000.0,41400.0,30000.0,34500.0,28000.0,32200.0,23000.0,26450.0,2025-2026
+DZ-05,Batna,69997007B99411040437149,Azil Abdelkader,Terrains nus,Dans l'indivision,DA/m²,8000.0,9200.0,5000.0,5750.0,5000.0,5750.0,2000.0,2300.0,2025-2026
+DZ-05,Batna,69997007B99411040437149,Azil Abdelkader,Terrains nus,Industriel,DA/m²,,,,,10000.0,11500.0,7000.0,8050.0,2025-2026
+DZ-05,Batna,69997007B99411040437149,Azil Abdelkader,Terrains nus,"1 façade, avec raccordements",DA/m²,14000.0,16100.0,9000.0,10350.0,8000.0,9200.0,6000.0,6900.0,2025-2026
+DZ-05,Batna,69997007B99411040437149,Azil Abdelkader,Terrains nus,"1 façade, sans raccordements",DA/m²,,,,,6000.0,6900.0,4000.0,4600.0,2025-2026
+DZ-05,Batna,69997007B99411040437149,Azil Abdelkader,Terrains nus,"2 façades, avec raccordements",DA/m²,15000.0,17250.0,10000.0,11500.0,9000.0,10350.0,7000.0,8050.0,2025-2026
+DZ-05,Batna,69997007B99411040437149,Azil Abdelkader,Terrains nus,"2 façades, sans raccordements",DA/m²,,,,,7000.0,8050.0,5000.0,5750.0,2025-2026
 DZ-05,Batna,69997007B14259013371996,Barika,Terrains agricoles – pente,Potentialité élevée,DA/ha,,,,,,,2160000.0,2484000.0,2025-2026
 DZ-05,Batna,69997007B14259013371996,Barika,Terrains agricoles – pente,Potentialité faible,DA/ha,,,,,,,1360000.0,1564000.0,2025-2026
 DZ-05,Batna,69997007B14259013371996,Barika,Terrains agricoles – pente,Potentialité moyenne,DA/ha,,,,,,,1920000.0,2208000.0,2025-2026
@@ -3276,31 +3276,31 @@ DZ-05,Batna,69997007B92116089167659,Ksar Belezma,Terrains nus,"1 façade, avec r
 DZ-05,Batna,69997007B92116089167659,Ksar Belezma,Terrains nus,"1 façade, sans raccordements",DA/m²,,,,,,,3000.0,3450.0,2025-2026
 DZ-05,Batna,69997007B92116089167659,Ksar Belezma,Terrains nus,"2 façades, avec raccordements",DA/m²,12000.0,13800.0,7000.0,8050.0,6000.0,6900.0,6000.0,6900.0,2025-2026
 DZ-05,Batna,69997007B92116089167659,Ksar Belezma,Terrains nus,"2 façades, sans raccordements",DA/m²,,,,,,,4000.0,4600.0,2025-2026
-DZ-05,Batna,x-DZ-05-lamcen,Lamcen,Terrains agricoles – pente,Potentialité élevée,DA/ha,,,,,,,739000.0,849850.0,2025-2026
-DZ-05,Batna,x-DZ-05-lamcen,Lamcen,Terrains agricoles – pente,Potentialité faible,DA/ha,,,,,,,472000.0,542800.0,2025-2026
-DZ-05,Batna,x-DZ-05-lamcen,Lamcen,Terrains agricoles – pente,Potentialité moyenne,DA/ha,,,,,,,590000.0,678500.0,2025-2026
-DZ-05,Batna,x-DZ-05-lamcen,Lamcen,Terrains agricoles – plaine,Potentialité élevée,DA/ha,,,,,,,1944000.0,2235600.0,2025-2026
-DZ-05,Batna,x-DZ-05-lamcen,Lamcen,Terrains agricoles – plaine,Potentialité faible,DA/ha,,,,,,,924000.0,1062600.0,2025-2026
-DZ-05,Batna,x-DZ-05-lamcen,Lamcen,Terrains agricoles – plaine,Potentialité moyenne,DA/ha,,,,,,,1555000.0,1788250.0,2025-2026
-DZ-05,Batna,x-DZ-05-lamcen,Lamcen,Collectifs & semi-collectifs,Amélioré,DA/m²,14000.0,16100.0,,,,,,,2025-2026
-DZ-05,Batna,x-DZ-05-lamcen,Lamcen,Collectifs & semi-collectifs,Économique,DA/m²,12000.0,13800.0,,,,,,,2025-2026
-DZ-05,Batna,x-DZ-05-lamcen,Lamcen,Collectifs & semi-collectifs,Précaire,DA/m²,10000.0,11500.0,,,,,,,2025-2026
-DZ-05,Batna,x-DZ-05-lamcen,Lamcen,Collectifs & semi-collectifs,Standing,DA/m²,17000.0,19550.0,,,,,,,2025-2026
-DZ-05,Batna,x-DZ-05-lamcen,Lamcen,Locaux commerciaux & professionnels,Artère peu commerciale,DA/m²,16000.0,18400.0,,,14000.0,16100.0,,,2025-2026
-DZ-05,Batna,x-DZ-05-lamcen,Lamcen,Locaux commerciaux & professionnels,Artère hautement commerciale,DA/m²,22000.0,25300.0,,,19000.0,21850.0,,,2025-2026
-DZ-05,Batna,x-DZ-05-lamcen,Lamcen,Locaux commerciaux & professionnels,Artère moyennement commerciale,DA/m²,18000.0,20700.0,,,16000.0,18400.0,,,2025-2026
-DZ-05,Batna,x-DZ-05-lamcen,Lamcen,Hangars,Zone rurale,DA/m²,,,,,8000.0,9200.0,8000.0,9200.0,2025-2026
-DZ-05,Batna,x-DZ-05-lamcen,Lamcen,Hangars,Zone urbaine,DA/m²,,,,,10000.0,11500.0,9000.0,10350.0,2025-2026
-DZ-05,Batna,x-DZ-05-lamcen,Lamcen,Logements individuels,Amélioré,DA/m²,17000.0,19550.0,,,12000.0,13800.0,11000.0,12650.0,2025-2026
-DZ-05,Batna,x-DZ-05-lamcen,Lamcen,Logements individuels,Économique,DA/m²,15000.0,17250.0,,,11000.0,12650.0,10000.0,11500.0,2025-2026
-DZ-05,Batna,x-DZ-05-lamcen,Lamcen,Logements individuels,Précaire,DA/m²,12000.0,13800.0,,,10000.0,11500.0,8000.0,9200.0,2025-2026
-DZ-05,Batna,x-DZ-05-lamcen,Lamcen,Logements individuels,Standing,DA/m²,18000.0,20700.0,,,14000.0,16100.0,12000.0,13800.0,2025-2026
-DZ-05,Batna,x-DZ-05-lamcen,Lamcen,Terrains nus,Dans l'indivision,DA/m²,4000.0,4600.0,,,3000.0,3450.0,2000.0,2300.0,2025-2026
-DZ-05,Batna,x-DZ-05-lamcen,Lamcen,Terrains nus,Industriel,DA/m²,,,,,,,20000.0,23000.0,2025-2026
-DZ-05,Batna,x-DZ-05-lamcen,Lamcen,Terrains nus,"1 façade, avec raccordements",DA/m²,5000.0,5750.0,,,6000.0,6900.0,4500.0,5175.0,2025-2026
-DZ-05,Batna,x-DZ-05-lamcen,Lamcen,Terrains nus,"1 façade, sans raccordements",DA/m²,,,,,,,3000.0,3450.0,2025-2026
-DZ-05,Batna,x-DZ-05-lamcen,Lamcen,Terrains nus,"2 façades, avec raccordements",DA/m²,6000.0,6900.0,,,7000.0,8050.0,5000.0,5750.0,2025-2026
-DZ-05,Batna,x-DZ-05-lamcen,Lamcen,Terrains nus,"2 façades, sans raccordements",DA/m²,,,,,,,4000.0,4600.0,2025-2026
+DZ-05,Batna,69997007B13087216381719,Lamcen,Terrains agricoles – pente,Potentialité élevée,DA/ha,,,,,,,739000.0,849850.0,2025-2026
+DZ-05,Batna,69997007B13087216381719,Lamcen,Terrains agricoles – pente,Potentialité faible,DA/ha,,,,,,,472000.0,542800.0,2025-2026
+DZ-05,Batna,69997007B13087216381719,Lamcen,Terrains agricoles – pente,Potentialité moyenne,DA/ha,,,,,,,590000.0,678500.0,2025-2026
+DZ-05,Batna,69997007B13087216381719,Lamcen,Terrains agricoles – plaine,Potentialité élevée,DA/ha,,,,,,,1944000.0,2235600.0,2025-2026
+DZ-05,Batna,69997007B13087216381719,Lamcen,Terrains agricoles – plaine,Potentialité faible,DA/ha,,,,,,,924000.0,1062600.0,2025-2026
+DZ-05,Batna,69997007B13087216381719,Lamcen,Terrains agricoles – plaine,Potentialité moyenne,DA/ha,,,,,,,1555000.0,1788250.0,2025-2026
+DZ-05,Batna,69997007B13087216381719,Lamcen,Collectifs & semi-collectifs,Amélioré,DA/m²,14000.0,16100.0,,,,,,,2025-2026
+DZ-05,Batna,69997007B13087216381719,Lamcen,Collectifs & semi-collectifs,Économique,DA/m²,12000.0,13800.0,,,,,,,2025-2026
+DZ-05,Batna,69997007B13087216381719,Lamcen,Collectifs & semi-collectifs,Précaire,DA/m²,10000.0,11500.0,,,,,,,2025-2026
+DZ-05,Batna,69997007B13087216381719,Lamcen,Collectifs & semi-collectifs,Standing,DA/m²,17000.0,19550.0,,,,,,,2025-2026
+DZ-05,Batna,69997007B13087216381719,Lamcen,Locaux commerciaux & professionnels,Artère peu commerciale,DA/m²,16000.0,18400.0,,,14000.0,16100.0,,,2025-2026
+DZ-05,Batna,69997007B13087216381719,Lamcen,Locaux commerciaux & professionnels,Artère hautement commerciale,DA/m²,22000.0,25300.0,,,19000.0,21850.0,,,2025-2026
+DZ-05,Batna,69997007B13087216381719,Lamcen,Locaux commerciaux & professionnels,Artère moyennement commerciale,DA/m²,18000.0,20700.0,,,16000.0,18400.0,,,2025-2026
+DZ-05,Batna,69997007B13087216381719,Lamcen,Hangars,Zone rurale,DA/m²,,,,,8000.0,9200.0,8000.0,9200.0,2025-2026
+DZ-05,Batna,69997007B13087216381719,Lamcen,Hangars,Zone urbaine,DA/m²,,,,,10000.0,11500.0,9000.0,10350.0,2025-2026
+DZ-05,Batna,69997007B13087216381719,Lamcen,Logements individuels,Amélioré,DA/m²,17000.0,19550.0,,,12000.0,13800.0,11000.0,12650.0,2025-2026
+DZ-05,Batna,69997007B13087216381719,Lamcen,Logements individuels,Économique,DA/m²,15000.0,17250.0,,,11000.0,12650.0,10000.0,11500.0,2025-2026
+DZ-05,Batna,69997007B13087216381719,Lamcen,Logements individuels,Précaire,DA/m²,12000.0,13800.0,,,10000.0,11500.0,8000.0,9200.0,2025-2026
+DZ-05,Batna,69997007B13087216381719,Lamcen,Logements individuels,Standing,DA/m²,18000.0,20700.0,,,14000.0,16100.0,12000.0,13800.0,2025-2026
+DZ-05,Batna,69997007B13087216381719,Lamcen,Terrains nus,Dans l'indivision,DA/m²,4000.0,4600.0,,,3000.0,3450.0,2000.0,2300.0,2025-2026
+DZ-05,Batna,69997007B13087216381719,Lamcen,Terrains nus,Industriel,DA/m²,,,,,,,20000.0,23000.0,2025-2026
+DZ-05,Batna,69997007B13087216381719,Lamcen,Terrains nus,"1 façade, avec raccordements",DA/m²,5000.0,5750.0,,,6000.0,6900.0,4500.0,5175.0,2025-2026
+DZ-05,Batna,69997007B13087216381719,Lamcen,Terrains nus,"1 façade, sans raccordements",DA/m²,,,,,,,3000.0,3450.0,2025-2026
+DZ-05,Batna,69997007B13087216381719,Lamcen,Terrains nus,"2 façades, avec raccordements",DA/m²,6000.0,6900.0,,,7000.0,8050.0,5000.0,5750.0,2025-2026
+DZ-05,Batna,69997007B13087216381719,Lamcen,Terrains nus,"2 façades, sans raccordements",DA/m²,,,,,,,4000.0,4600.0,2025-2026
 DZ-05,Batna,69997007B19449974929793,Larbaa,Terrains agricoles – pente,Potentialité élevée,DA/ha,,,,,,,739000.0,849850.0,2025-2026
 DZ-05,Batna,69997007B19449974929793,Larbaa,Terrains agricoles – pente,Potentialité faible,DA/ha,,,,,,,472000.0,542800.0,2025-2026
 DZ-05,Batna,69997007B19449974929793,Larbaa,Terrains agricoles – pente,Potentialité moyenne,DA/ha,,,,,,,590000.0,678500.0,2025-2026
@@ -3801,31 +3801,31 @@ DZ-05,Batna,69997007B9575286849201,Seriana,Terrains nus,"1 façade, avec raccord
 DZ-05,Batna,69997007B9575286849201,Seriana,Terrains nus,"1 façade, sans raccordements",DA/m²,17000.0,19550.0,9000.0,10350.0,8000.0,9200.0,4000.0,4600.0,2025-2026
 DZ-05,Batna,69997007B9575286849201,Seriana,Terrains nus,"2 façades, avec raccordements",DA/m²,25000.0,28750.0,14000.0,16100.0,12000.0,13800.0,7000.0,8050.0,2025-2026
 DZ-05,Batna,69997007B9575286849201,Seriana,Terrains nus,"2 façades, sans raccordements",DA/m²,20000.0,23000.0,10000.0,11500.0,9000.0,10350.0,5000.0,5750.0,2025-2026
-DZ-05,Batna,x-DZ-05-taikhempt,Taikhempt,Terrains agricoles – pente,Potentialité élevée,DA/ha,,,,,,,739000.0,849850.0,2025-2026
-DZ-05,Batna,x-DZ-05-taikhempt,Taikhempt,Terrains agricoles – pente,Potentialité faible,DA/ha,,,,,,,636000.0,731400.0,2025-2026
-DZ-05,Batna,x-DZ-05-taikhempt,Taikhempt,Terrains agricoles – pente,Potentialité moyenne,DA/ha,,,,,,,591000.0,679650.0,2025-2026
-DZ-05,Batna,x-DZ-05-taikhempt,Taikhempt,Terrains agricoles – plaine,Potentialité élevée,DA/ha,,,,,,,1944000.0,2235600.0,2025-2026
-DZ-05,Batna,x-DZ-05-taikhempt,Taikhempt,Terrains agricoles – plaine,Potentialité faible,DA/ha,,,,,,,924000.0,1062600.0,2025-2026
-DZ-05,Batna,x-DZ-05-taikhempt,Taikhempt,Terrains agricoles – plaine,Potentialité moyenne,DA/ha,,,,,,,1555000.0,1788250.0,2025-2026
-DZ-05,Batna,x-DZ-05-taikhempt,Taikhempt,Collectifs & semi-collectifs,Amélioré,DA/m²,,,,,,,,,2025-2026
-DZ-05,Batna,x-DZ-05-taikhempt,Taikhempt,Collectifs & semi-collectifs,Économique,DA/m²,24000.0,27600.0,20000.0,23000.0,,,,,2025-2026
-DZ-05,Batna,x-DZ-05-taikhempt,Taikhempt,Collectifs & semi-collectifs,Précaire,DA/m²,15000.0,17250.0,,,,,,,2025-2026
-DZ-05,Batna,x-DZ-05-taikhempt,Taikhempt,Collectifs & semi-collectifs,Standing,DA/m²,,,,,,,,,2025-2026
-DZ-05,Batna,x-DZ-05-taikhempt,Taikhempt,Locaux commerciaux & professionnels,Artère peu commerciale,DA/m²,25000.0,28750.0,18000.0,20700.0,17000.0,19550.0,,,2025-2026
-DZ-05,Batna,x-DZ-05-taikhempt,Taikhempt,Locaux commerciaux & professionnels,Artère hautement commerciale,DA/m²,32000.0,36800.0,27000.0,31050.0,25000.0,28750.0,,,2025-2026
-DZ-05,Batna,x-DZ-05-taikhempt,Taikhempt,Locaux commerciaux & professionnels,Artère moyennement commerciale,DA/m²,28000.0,32200.0,23000.0,26450.0,20000.0,23000.0,,,2025-2026
-DZ-05,Batna,x-DZ-05-taikhempt,Taikhempt,Hangars,Zone rurale,DA/m²,,,,,10000.0,11500.0,8000.0,9200.0,2025-2026
-DZ-05,Batna,x-DZ-05-taikhempt,Taikhempt,Hangars,Zone urbaine,DA/m²,,,,,12000.0,13800.0,10000.0,11500.0,2025-2026
-DZ-05,Batna,x-DZ-05-taikhempt,Taikhempt,Logements individuels,Amélioré,DA/m²,28000.0,32200.0,26000.0,29900.0,19000.0,21850.0,15000.0,17250.0,2025-2026
-DZ-05,Batna,x-DZ-05-taikhempt,Taikhempt,Logements individuels,Économique,DA/m²,26000.0,29900.0,24000.0,27600.0,14000.0,16100.0,12000.0,13800.0,2025-2026
-DZ-05,Batna,x-DZ-05-taikhempt,Taikhempt,Logements individuels,Précaire,DA/m²,20000.0,23000.0,15000.0,17250.0,12000.0,13800.0,10000.0,11500.0,2025-2026
-DZ-05,Batna,x-DZ-05-taikhempt,Taikhempt,Logements individuels,Standing,DA/m²,30000.0,34500.0,28000.0,32200.0,25000.0,28750.0,17000.0,19550.0,2025-2026
-DZ-05,Batna,x-DZ-05-taikhempt,Taikhempt,Terrains nus,Dans l'indivision,DA/m²,7000.0,8050.0,5000.0,5750.0,4000.0,4600.0,2000.0,2300.0,2025-2026
-DZ-05,Batna,x-DZ-05-taikhempt,Taikhempt,Terrains nus,Industriel,DA/m²,,,,,7000.0,8050.0,6000.0,6900.0,2025-2026
-DZ-05,Batna,x-DZ-05-taikhempt,Taikhempt,Terrains nus,"1 façade, avec raccordements",DA/m²,10000.0,11500.0,6000.0,6900.0,5000.0,5750.0,5000.0,5750.0,2025-2026
-DZ-05,Batna,x-DZ-05-taikhempt,Taikhempt,Terrains nus,"1 façade, sans raccordements",DA/m²,,,,,,,3000.0,3450.0,2025-2026
-DZ-05,Batna,x-DZ-05-taikhempt,Taikhempt,Terrains nus,"2 façades, avec raccordements",DA/m²,12000.0,13800.0,7000.0,8050.0,6000.0,6900.0,6000.0,6900.0,2025-2026
-DZ-05,Batna,x-DZ-05-taikhempt,Taikhempt,Terrains nus,"2 façades, sans raccordements",DA/m²,,,,,,,4000.0,4600.0,2025-2026
+DZ-05,Batna,69997007B10537134861680,Taikhempt,Terrains agricoles – pente,Potentialité élevée,DA/ha,,,,,,,739000.0,849850.0,2025-2026
+DZ-05,Batna,69997007B10537134861680,Taikhempt,Terrains agricoles – pente,Potentialité faible,DA/ha,,,,,,,636000.0,731400.0,2025-2026
+DZ-05,Batna,69997007B10537134861680,Taikhempt,Terrains agricoles – pente,Potentialité moyenne,DA/ha,,,,,,,591000.0,679650.0,2025-2026
+DZ-05,Batna,69997007B10537134861680,Taikhempt,Terrains agricoles – plaine,Potentialité élevée,DA/ha,,,,,,,1944000.0,2235600.0,2025-2026
+DZ-05,Batna,69997007B10537134861680,Taikhempt,Terrains agricoles – plaine,Potentialité faible,DA/ha,,,,,,,924000.0,1062600.0,2025-2026
+DZ-05,Batna,69997007B10537134861680,Taikhempt,Terrains agricoles – plaine,Potentialité moyenne,DA/ha,,,,,,,1555000.0,1788250.0,2025-2026
+DZ-05,Batna,69997007B10537134861680,Taikhempt,Collectifs & semi-collectifs,Amélioré,DA/m²,,,,,,,,,2025-2026
+DZ-05,Batna,69997007B10537134861680,Taikhempt,Collectifs & semi-collectifs,Économique,DA/m²,24000.0,27600.0,20000.0,23000.0,,,,,2025-2026
+DZ-05,Batna,69997007B10537134861680,Taikhempt,Collectifs & semi-collectifs,Précaire,DA/m²,15000.0,17250.0,,,,,,,2025-2026
+DZ-05,Batna,69997007B10537134861680,Taikhempt,Collectifs & semi-collectifs,Standing,DA/m²,,,,,,,,,2025-2026
+DZ-05,Batna,69997007B10537134861680,Taikhempt,Locaux commerciaux & professionnels,Artère peu commerciale,DA/m²,25000.0,28750.0,18000.0,20700.0,17000.0,19550.0,,,2025-2026
+DZ-05,Batna,69997007B10537134861680,Taikhempt,Locaux commerciaux & professionnels,Artère hautement commerciale,DA/m²,32000.0,36800.0,27000.0,31050.0,25000.0,28750.0,,,2025-2026
+DZ-05,Batna,69997007B10537134861680,Taikhempt,Locaux commerciaux & professionnels,Artère moyennement commerciale,DA/m²,28000.0,32200.0,23000.0,26450.0,20000.0,23000.0,,,2025-2026
+DZ-05,Batna,69997007B10537134861680,Taikhempt,Hangars,Zone rurale,DA/m²,,,,,10000.0,11500.0,8000.0,9200.0,2025-2026
+DZ-05,Batna,69997007B10537134861680,Taikhempt,Hangars,Zone urbaine,DA/m²,,,,,12000.0,13800.0,10000.0,11500.0,2025-2026
+DZ-05,Batna,69997007B10537134861680,Taikhempt,Logements individuels,Amélioré,DA/m²,28000.0,32200.0,26000.0,29900.0,19000.0,21850.0,15000.0,17250.0,2025-2026
+DZ-05,Batna,69997007B10537134861680,Taikhempt,Logements individuels,Économique,DA/m²,26000.0,29900.0,24000.0,27600.0,14000.0,16100.0,12000.0,13800.0,2025-2026
+DZ-05,Batna,69997007B10537134861680,Taikhempt,Logements individuels,Précaire,DA/m²,20000.0,23000.0,15000.0,17250.0,12000.0,13800.0,10000.0,11500.0,2025-2026
+DZ-05,Batna,69997007B10537134861680,Taikhempt,Logements individuels,Standing,DA/m²,30000.0,34500.0,28000.0,32200.0,25000.0,28750.0,17000.0,19550.0,2025-2026
+DZ-05,Batna,69997007B10537134861680,Taikhempt,Terrains nus,Dans l'indivision,DA/m²,7000.0,8050.0,5000.0,5750.0,4000.0,4600.0,2000.0,2300.0,2025-2026
+DZ-05,Batna,69997007B10537134861680,Taikhempt,Terrains nus,Industriel,DA/m²,,,,,7000.0,8050.0,6000.0,6900.0,2025-2026
+DZ-05,Batna,69997007B10537134861680,Taikhempt,Terrains nus,"1 façade, avec raccordements",DA/m²,10000.0,11500.0,6000.0,6900.0,5000.0,5750.0,5000.0,5750.0,2025-2026
+DZ-05,Batna,69997007B10537134861680,Taikhempt,Terrains nus,"1 façade, sans raccordements",DA/m²,,,,,,,3000.0,3450.0,2025-2026
+DZ-05,Batna,69997007B10537134861680,Taikhempt,Terrains nus,"2 façades, avec raccordements",DA/m²,12000.0,13800.0,7000.0,8050.0,6000.0,6900.0,6000.0,6900.0,2025-2026
+DZ-05,Batna,69997007B10537134861680,Taikhempt,Terrains nus,"2 façades, sans raccordements",DA/m²,,,,,,,4000.0,4600.0,2025-2026
 DZ-05,Batna,69997007B26440849866819,Taxlent,Terrains agricoles – pente,Potentialité élevée,DA/ha,,,,,,,739000.0,849850.0,2025-2026
 DZ-05,Batna,69997007B26440849866819,Taxlent,Terrains agricoles – pente,Potentialité faible,DA/ha,,,,,,,636000.0,731400.0,2025-2026
 DZ-05,Batna,69997007B26440849866819,Taxlent,Terrains agricoles – pente,Potentialité moyenne,DA/ha,,,,,,,591000.0,679650.0,2025-2026
@@ -12975,31 +12975,31 @@ DZ-16,Alger,69997007B76909998326297,Ain Taya,Terrains nus,"1 façade, avec racco
 DZ-16,Alger,69997007B76909998326297,Ain Taya,Terrains nus,"1 façade, sans raccordements",DA/m²,105000.0,126000.0,115000.0,138000.0,95000.0,114000.0,,,2025-2026
 DZ-16,Alger,69997007B76909998326297,Ain Taya,Terrains nus,"2 façades, avec raccordements",DA/m²,120000.0,144000.0,130000.0,156000.0,110000.0,132000.0,,,2025-2026
 DZ-16,Alger,69997007B76909998326297,Ain Taya,Terrains nus,"2 façades, sans raccordements",DA/m²,110000.0,132000.0,120000.0,144000.0,100000.0,120000.0,,,2025-2026
-DZ-16,Alger,x-DZ-16-alger-centre,Alger Centre,Terrains agricoles – pente,Potentialité élevée,DA/ha,,,,,,,,,2025-2026
-DZ-16,Alger,x-DZ-16-alger-centre,Alger Centre,Terrains agricoles – pente,Potentialité faible,DA/ha,,,,,,,,,2025-2026
-DZ-16,Alger,x-DZ-16-alger-centre,Alger Centre,Terrains agricoles – pente,Potentialité moyenne,DA/ha,,,,,,,,,2025-2026
-DZ-16,Alger,x-DZ-16-alger-centre,Alger Centre,Terrains agricoles – plaine,Potentialité élevée,DA/ha,,,,,,,,,2025-2026
-DZ-16,Alger,x-DZ-16-alger-centre,Alger Centre,Terrains agricoles – plaine,Potentialité faible,DA/ha,,,,,,,,,2025-2026
-DZ-16,Alger,x-DZ-16-alger-centre,Alger Centre,Terrains agricoles – plaine,Potentialité moyenne,DA/ha,,,,,,,,,2025-2026
-DZ-16,Alger,x-DZ-16-alger-centre,Alger Centre,Collectifs & semi-collectifs,Amélioré,DA/m²,150000.0,172500.0,165000.0,189750.0,135000.0,155250.0,,,2025-2026
-DZ-16,Alger,x-DZ-16-alger-centre,Alger Centre,Collectifs & semi-collectifs,Économique,DA/m²,135000.0,155250.0,150000.0,172500.0,120000.0,138000.0,,,2025-2026
-DZ-16,Alger,x-DZ-16-alger-centre,Alger Centre,Collectifs & semi-collectifs,Précaire,DA/m²,120000.0,138000.0,135000.0,155250.0,105000.0,120750.0,,,2025-2026
-DZ-16,Alger,x-DZ-16-alger-centre,Alger Centre,Collectifs & semi-collectifs,Standing,DA/m²,165000.0,189750.0,180000.0,207000.0,150000.0,172500.0,,,2025-2026
-DZ-16,Alger,x-DZ-16-alger-centre,Alger Centre,Locaux commerciaux & professionnels,Artère peu commerciale,DA/m²,350000.0,402500.0,250000.0,287500.0,300000.0,345000.0,,,2025-2026
-DZ-16,Alger,x-DZ-16-alger-centre,Alger Centre,Locaux commerciaux & professionnels,Artère hautement commerciale,DA/m²,450000.0,517500.0,350000.0,402500.0,400000.0,460000.0,,,2025-2026
-DZ-16,Alger,x-DZ-16-alger-centre,Alger Centre,Locaux commerciaux & professionnels,Artère moyennement commerciale,DA/m²,400000.0,460000.0,300000.0,345000.0,350000.0,402500.0,,,2025-2026
-DZ-16,Alger,x-DZ-16-alger-centre,Alger Centre,Hangars,Zone rurale,DA/m²,,,,,,,,,2025-2026
-DZ-16,Alger,x-DZ-16-alger-centre,Alger Centre,Hangars,Zone urbaine,DA/m²,,,,,,,,,2025-2026
-DZ-16,Alger,x-DZ-16-alger-centre,Alger Centre,Logements individuels,Amélioré,DA/m²,190000.0,218500.0,205000.0,235750.0,175000.0,201250.0,,,2025-2026
-DZ-16,Alger,x-DZ-16-alger-centre,Alger Centre,Logements individuels,Économique,DA/m²,175000.0,201250.0,190000.0,218500.0,160000.0,184000.0,,,2025-2026
-DZ-16,Alger,x-DZ-16-alger-centre,Alger Centre,Logements individuels,Précaire,DA/m²,160000.0,184000.0,175000.0,201250.0,145000.0,166750.0,,,2025-2026
-DZ-16,Alger,x-DZ-16-alger-centre,Alger Centre,Logements individuels,Standing,DA/m²,205000.0,235750.0,220000.0,253000.0,190000.0,218500.0,,,2025-2026
-DZ-16,Alger,x-DZ-16-alger-centre,Alger Centre,Terrains nus,Dans l'indivision,DA/m²,120000.0,138000.0,140000.0,161000.0,100000.0,115000.0,,,2025-2026
-DZ-16,Alger,x-DZ-16-alger-centre,Alger Centre,Terrains nus,Industriel,DA/m²,,,,,,,,,2025-2026
-DZ-16,Alger,x-DZ-16-alger-centre,Alger Centre,Terrains nus,"1 façade, avec raccordements",DA/m²,180000.0,207000.0,200000.0,230000.0,160000.0,184000.0,,,2025-2026
-DZ-16,Alger,x-DZ-16-alger-centre,Alger Centre,Terrains nus,"1 façade, sans raccordements",DA/m²,140000.0,161000.0,160000.0,184000.0,120000.0,138000.0,,,2025-2026
-DZ-16,Alger,x-DZ-16-alger-centre,Alger Centre,Terrains nus,"2 façades, avec raccordements",DA/m²,200000.0,230000.0,220000.0,253000.0,180000.0,207000.0,,,2025-2026
-DZ-16,Alger,x-DZ-16-alger-centre,Alger Centre,Terrains nus,"2 façades, sans raccordements",DA/m²,160000.0,184000.0,180000.0,207000.0,140000.0,161000.0,,,2025-2026
+DZ-16,Alger,69997007B96766570187701,Alger Centre,Terrains agricoles – pente,Potentialité élevée,DA/ha,,,,,,,,,2025-2026
+DZ-16,Alger,69997007B96766570187701,Alger Centre,Terrains agricoles – pente,Potentialité faible,DA/ha,,,,,,,,,2025-2026
+DZ-16,Alger,69997007B96766570187701,Alger Centre,Terrains agricoles – pente,Potentialité moyenne,DA/ha,,,,,,,,,2025-2026
+DZ-16,Alger,69997007B96766570187701,Alger Centre,Terrains agricoles – plaine,Potentialité élevée,DA/ha,,,,,,,,,2025-2026
+DZ-16,Alger,69997007B96766570187701,Alger Centre,Terrains agricoles – plaine,Potentialité faible,DA/ha,,,,,,,,,2025-2026
+DZ-16,Alger,69997007B96766570187701,Alger Centre,Terrains agricoles – plaine,Potentialité moyenne,DA/ha,,,,,,,,,2025-2026
+DZ-16,Alger,69997007B96766570187701,Alger Centre,Collectifs & semi-collectifs,Amélioré,DA/m²,150000.0,172500.0,165000.0,189750.0,135000.0,155250.0,,,2025-2026
+DZ-16,Alger,69997007B96766570187701,Alger Centre,Collectifs & semi-collectifs,Économique,DA/m²,135000.0,155250.0,150000.0,172500.0,120000.0,138000.0,,,2025-2026
+DZ-16,Alger,69997007B96766570187701,Alger Centre,Collectifs & semi-collectifs,Précaire,DA/m²,120000.0,138000.0,135000.0,155250.0,105000.0,120750.0,,,2025-2026
+DZ-16,Alger,69997007B96766570187701,Alger Centre,Collectifs & semi-collectifs,Standing,DA/m²,165000.0,189750.0,180000.0,207000.0,150000.0,172500.0,,,2025-2026
+DZ-16,Alger,69997007B96766570187701,Alger Centre,Locaux commerciaux & professionnels,Artère peu commerciale,DA/m²,350000.0,402500.0,250000.0,287500.0,300000.0,345000.0,,,2025-2026
+DZ-16,Alger,69997007B96766570187701,Alger Centre,Locaux commerciaux & professionnels,Artère hautement commerciale,DA/m²,450000.0,517500.0,350000.0,402500.0,400000.0,460000.0,,,2025-2026
+DZ-16,Alger,69997007B96766570187701,Alger Centre,Locaux commerciaux & professionnels,Artère moyennement commerciale,DA/m²,400000.0,460000.0,300000.0,345000.0,350000.0,402500.0,,,2025-2026
+DZ-16,Alger,69997007B96766570187701,Alger Centre,Hangars,Zone rurale,DA/m²,,,,,,,,,2025-2026
+DZ-16,Alger,69997007B96766570187701,Alger Centre,Hangars,Zone urbaine,DA/m²,,,,,,,,,2025-2026
+DZ-16,Alger,69997007B96766570187701,Alger Centre,Logements individuels,Amélioré,DA/m²,190000.0,218500.0,205000.0,235750.0,175000.0,201250.0,,,2025-2026
+DZ-16,Alger,69997007B96766570187701,Alger Centre,Logements individuels,Économique,DA/m²,175000.0,201250.0,190000.0,218500.0,160000.0,184000.0,,,2025-2026
+DZ-16,Alger,69997007B96766570187701,Alger Centre,Logements individuels,Précaire,DA/m²,160000.0,184000.0,175000.0,201250.0,145000.0,166750.0,,,2025-2026
+DZ-16,Alger,69997007B96766570187701,Alger Centre,Logements individuels,Standing,DA/m²,205000.0,235750.0,220000.0,253000.0,190000.0,218500.0,,,2025-2026
+DZ-16,Alger,69997007B96766570187701,Alger Centre,Terrains nus,Dans l'indivision,DA/m²,120000.0,138000.0,140000.0,161000.0,100000.0,115000.0,,,2025-2026
+DZ-16,Alger,69997007B96766570187701,Alger Centre,Terrains nus,Industriel,DA/m²,,,,,,,,,2025-2026
+DZ-16,Alger,69997007B96766570187701,Alger Centre,Terrains nus,"1 façade, avec raccordements",DA/m²,180000.0,207000.0,200000.0,230000.0,160000.0,184000.0,,,2025-2026
+DZ-16,Alger,69997007B96766570187701,Alger Centre,Terrains nus,"1 façade, sans raccordements",DA/m²,140000.0,161000.0,160000.0,184000.0,120000.0,138000.0,,,2025-2026
+DZ-16,Alger,69997007B96766570187701,Alger Centre,Terrains nus,"2 façades, avec raccordements",DA/m²,200000.0,230000.0,220000.0,253000.0,180000.0,207000.0,,,2025-2026
+DZ-16,Alger,69997007B96766570187701,Alger Centre,Terrains nus,"2 façades, sans raccordements",DA/m²,160000.0,184000.0,180000.0,207000.0,140000.0,161000.0,,,2025-2026
 DZ-16,Alger,69997007B95855597175605,Bab El Oued,Terrains agricoles – pente,Potentialité élevée,DA/ha,,,,,40800000.0,48000000.0,30600000.0,36000000.0,2025-2026
 DZ-16,Alger,69997007B95855597175605,Bab El Oued,Terrains agricoles – pente,Potentialité faible,DA/ha,,,,,20400000.0,24000000.0,10200000.0,12000000.0,2025-2026
 DZ-16,Alger,69997007B95855597175605,Bab El Oued,Terrains agricoles – pente,Potentialité moyenne,DA/ha,,,,,30600000.0,36000000.0,20400000.0,24000000.0,2025-2026
@@ -13775,31 +13775,31 @@ DZ-16,Alger,69997007B65298121480554,Eucalyptus,Terrains nus,"1 façade, avec rac
 DZ-16,Alger,69997007B65298121480554,Eucalyptus,Terrains nus,"1 façade, sans raccordements",DA/m²,60000.0,72000.0,70000.0,84000.0,50000.0,60000.0,40000.0,48000.0,2025-2026
 DZ-16,Alger,69997007B65298121480554,Eucalyptus,Terrains nus,"2 façades, avec raccordements",DA/m²,75000.0,90000.0,85000.0,102000.0,65000.0,78000.0,55000.0,66000.0,2025-2026
 DZ-16,Alger,69997007B65298121480554,Eucalyptus,Terrains nus,"2 façades, sans raccordements",DA/m²,65000.0,78000.0,75000.0,90000.0,55000.0,66000.0,45000.0,54000.0,2025-2026
-DZ-16,Alger,x-DZ-16-gue-de-constantine,Gué De Constantine,Terrains agricoles – pente,Potentialité élevée,DA/ha,,,,,,,,,2025-2026
-DZ-16,Alger,x-DZ-16-gue-de-constantine,Gué De Constantine,Terrains agricoles – pente,Potentialité faible,DA/ha,,,,,,,,,2025-2026
-DZ-16,Alger,x-DZ-16-gue-de-constantine,Gué De Constantine,Terrains agricoles – pente,Potentialité moyenne,DA/ha,,,,,,,,,2025-2026
-DZ-16,Alger,x-DZ-16-gue-de-constantine,Gué De Constantine,Terrains agricoles – plaine,Potentialité élevée,DA/ha,,,,,,,,,2025-2026
-DZ-16,Alger,x-DZ-16-gue-de-constantine,Gué De Constantine,Terrains agricoles – plaine,Potentialité faible,DA/ha,,,,,,,,,2025-2026
-DZ-16,Alger,x-DZ-16-gue-de-constantine,Gué De Constantine,Terrains agricoles – plaine,Potentialité moyenne,DA/ha,,,,,,,,,2025-2026
-DZ-16,Alger,x-DZ-16-gue-de-constantine,Gué De Constantine,Collectifs & semi-collectifs,Amélioré,DA/m²,105000.0,120750.0,120000.0,138000.0,90000.0,103500.0,85000.0,97750.0,2025-2026
-DZ-16,Alger,x-DZ-16-gue-de-constantine,Gué De Constantine,Collectifs & semi-collectifs,Économique,DA/m²,90000.0,103500.0,105000.0,120750.0,75000.0,86250.0,70000.0,80500.0,2025-2026
-DZ-16,Alger,x-DZ-16-gue-de-constantine,Gué De Constantine,Collectifs & semi-collectifs,Précaire,DA/m²,75000.0,86250.0,90000.0,103500.0,60000.0,69000.0,55000.0,63250.0,2025-2026
-DZ-16,Alger,x-DZ-16-gue-de-constantine,Gué De Constantine,Collectifs & semi-collectifs,Standing,DA/m²,120000.0,138000.0,135000.0,155250.0,105000.0,120750.0,100000.0,115000.0,2025-2026
-DZ-16,Alger,x-DZ-16-gue-de-constantine,Gué De Constantine,Locaux commerciaux & professionnels,Artère peu commerciale,DA/m²,200000.0,230000.0,100000.0,115000.0,150000.0,172500.0,200000.0,230000.0,2025-2026
-DZ-16,Alger,x-DZ-16-gue-de-constantine,Gué De Constantine,Locaux commerciaux & professionnels,Artère hautement commerciale,DA/m²,300000.0,345000.0,200000.0,230000.0,250000.0,287500.0,230000.0,264500.0,2025-2026
-DZ-16,Alger,x-DZ-16-gue-de-constantine,Gué De Constantine,Locaux commerciaux & professionnels,Artère moyennement commerciale,DA/m²,250000.0,287500.0,150000.0,172500.0,200000.0,230000.0,215000.0,247250.0,2025-2026
-DZ-16,Alger,x-DZ-16-gue-de-constantine,Gué De Constantine,Hangars,Zone rurale,DA/m²,,,,,,,,,2025-2026
-DZ-16,Alger,x-DZ-16-gue-de-constantine,Gué De Constantine,Hangars,Zone urbaine,DA/m²,100000.0,115000.0,80000.0,92000.0,90000.0,103500.0,80000.0,92000.0,2025-2026
-DZ-16,Alger,x-DZ-16-gue-de-constantine,Gué De Constantine,Logements individuels,Amélioré,DA/m²,140000.0,161000.0,155000.0,178250.0,125000.0,143750.0,105000.0,120750.0,2025-2026
-DZ-16,Alger,x-DZ-16-gue-de-constantine,Gué De Constantine,Logements individuels,Économique,DA/m²,125000.0,143750.0,140000.0,161000.0,110000.0,126500.0,90000.0,103500.0,2025-2026
-DZ-16,Alger,x-DZ-16-gue-de-constantine,Gué De Constantine,Logements individuels,Précaire,DA/m²,110000.0,126500.0,125000.0,143750.0,95000.0,109250.0,75000.0,86250.0,2025-2026
-DZ-16,Alger,x-DZ-16-gue-de-constantine,Gué De Constantine,Logements individuels,Standing,DA/m²,155000.0,178250.0,170000.0,195500.0,140000.0,161000.0,120000.0,138000.0,2025-2026
-DZ-16,Alger,x-DZ-16-gue-de-constantine,Gué De Constantine,Terrains nus,Dans l'indivision,DA/m²,30000.0,34500.0,50000.0,57500.0,10000.0,11500.0,,,2025-2026
-DZ-16,Alger,x-DZ-16-gue-de-constantine,Gué De Constantine,Terrains nus,Industriel,DA/m²,,,,,,,,,2025-2026
-DZ-16,Alger,x-DZ-16-gue-de-constantine,Gué De Constantine,Terrains nus,"1 façade, avec raccordements",DA/m²,90000.0,103500.0,110000.0,126500.0,70000.0,80500.0,65000.0,74750.0,2025-2026
-DZ-16,Alger,x-DZ-16-gue-de-constantine,Gué De Constantine,Terrains nus,"1 façade, sans raccordements",DA/m²,50000.0,57500.0,70000.0,80500.0,30000.0,34500.0,25000.0,28750.0,2025-2026
-DZ-16,Alger,x-DZ-16-gue-de-constantine,Gué De Constantine,Terrains nus,"2 façades, avec raccordements",DA/m²,110000.0,126500.0,130000.0,149500.0,90000.0,103500.0,85000.0,97750.0,2025-2026
-DZ-16,Alger,x-DZ-16-gue-de-constantine,Gué De Constantine,Terrains nus,"2 façades, sans raccordements",DA/m²,70000.0,80500.0,90000.0,103500.0,50000.0,57500.0,45000.0,51750.0,2025-2026
+DZ-16,Alger,69997007B33772907282861,Gué De Constantine,Terrains agricoles – pente,Potentialité élevée,DA/ha,,,,,,,,,2025-2026
+DZ-16,Alger,69997007B33772907282861,Gué De Constantine,Terrains agricoles – pente,Potentialité faible,DA/ha,,,,,,,,,2025-2026
+DZ-16,Alger,69997007B33772907282861,Gué De Constantine,Terrains agricoles – pente,Potentialité moyenne,DA/ha,,,,,,,,,2025-2026
+DZ-16,Alger,69997007B33772907282861,Gué De Constantine,Terrains agricoles – plaine,Potentialité élevée,DA/ha,,,,,,,,,2025-2026
+DZ-16,Alger,69997007B33772907282861,Gué De Constantine,Terrains agricoles – plaine,Potentialité faible,DA/ha,,,,,,,,,2025-2026
+DZ-16,Alger,69997007B33772907282861,Gué De Constantine,Terrains agricoles – plaine,Potentialité moyenne,DA/ha,,,,,,,,,2025-2026
+DZ-16,Alger,69997007B33772907282861,Gué De Constantine,Collectifs & semi-collectifs,Amélioré,DA/m²,105000.0,120750.0,120000.0,138000.0,90000.0,103500.0,85000.0,97750.0,2025-2026
+DZ-16,Alger,69997007B33772907282861,Gué De Constantine,Collectifs & semi-collectifs,Économique,DA/m²,90000.0,103500.0,105000.0,120750.0,75000.0,86250.0,70000.0,80500.0,2025-2026
+DZ-16,Alger,69997007B33772907282861,Gué De Constantine,Collectifs & semi-collectifs,Précaire,DA/m²,75000.0,86250.0,90000.0,103500.0,60000.0,69000.0,55000.0,63250.0,2025-2026
+DZ-16,Alger,69997007B33772907282861,Gué De Constantine,Collectifs & semi-collectifs,Standing,DA/m²,120000.0,138000.0,135000.0,155250.0,105000.0,120750.0,100000.0,115000.0,2025-2026
+DZ-16,Alger,69997007B33772907282861,Gué De Constantine,Locaux commerciaux & professionnels,Artère peu commerciale,DA/m²,200000.0,230000.0,100000.0,115000.0,150000.0,172500.0,200000.0,230000.0,2025-2026
+DZ-16,Alger,69997007B33772907282861,Gué De Constantine,Locaux commerciaux & professionnels,Artère hautement commerciale,DA/m²,300000.0,345000.0,200000.0,230000.0,250000.0,287500.0,230000.0,264500.0,2025-2026
+DZ-16,Alger,69997007B33772907282861,Gué De Constantine,Locaux commerciaux & professionnels,Artère moyennement commerciale,DA/m²,250000.0,287500.0,150000.0,172500.0,200000.0,230000.0,215000.0,247250.0,2025-2026
+DZ-16,Alger,69997007B33772907282861,Gué De Constantine,Hangars,Zone rurale,DA/m²,,,,,,,,,2025-2026
+DZ-16,Alger,69997007B33772907282861,Gué De Constantine,Hangars,Zone urbaine,DA/m²,100000.0,115000.0,80000.0,92000.0,90000.0,103500.0,80000.0,92000.0,2025-2026
+DZ-16,Alger,69997007B33772907282861,Gué De Constantine,Logements individuels,Amélioré,DA/m²,140000.0,161000.0,155000.0,178250.0,125000.0,143750.0,105000.0,120750.0,2025-2026
+DZ-16,Alger,69997007B33772907282861,Gué De Constantine,Logements individuels,Économique,DA/m²,125000.0,143750.0,140000.0,161000.0,110000.0,126500.0,90000.0,103500.0,2025-2026
+DZ-16,Alger,69997007B33772907282861,Gué De Constantine,Logements individuels,Précaire,DA/m²,110000.0,126500.0,125000.0,143750.0,95000.0,109250.0,75000.0,86250.0,2025-2026
+DZ-16,Alger,69997007B33772907282861,Gué De Constantine,Logements individuels,Standing,DA/m²,155000.0,178250.0,170000.0,195500.0,140000.0,161000.0,120000.0,138000.0,2025-2026
+DZ-16,Alger,69997007B33772907282861,Gué De Constantine,Terrains nus,Dans l'indivision,DA/m²,30000.0,34500.0,50000.0,57500.0,10000.0,11500.0,,,2025-2026
+DZ-16,Alger,69997007B33772907282861,Gué De Constantine,Terrains nus,Industriel,DA/m²,,,,,,,,,2025-2026
+DZ-16,Alger,69997007B33772907282861,Gué De Constantine,Terrains nus,"1 façade, avec raccordements",DA/m²,90000.0,103500.0,110000.0,126500.0,70000.0,80500.0,65000.0,74750.0,2025-2026
+DZ-16,Alger,69997007B33772907282861,Gué De Constantine,Terrains nus,"1 façade, sans raccordements",DA/m²,50000.0,57500.0,70000.0,80500.0,30000.0,34500.0,25000.0,28750.0,2025-2026
+DZ-16,Alger,69997007B33772907282861,Gué De Constantine,Terrains nus,"2 façades, avec raccordements",DA/m²,110000.0,126500.0,130000.0,149500.0,90000.0,103500.0,85000.0,97750.0,2025-2026
+DZ-16,Alger,69997007B33772907282861,Gué De Constantine,Terrains nus,"2 façades, sans raccordements",DA/m²,70000.0,80500.0,90000.0,103500.0,50000.0,57500.0,45000.0,51750.0,2025-2026
 DZ-16,Alger,69997007B48889798970285,Hammamat,Terrains agricoles – pente,Potentialité élevée,DA/ha,,,,,40800000.0,48000000.0,30600000.0,36000000.0,2025-2026
 DZ-16,Alger,69997007B48889798970285,Hammamat,Terrains agricoles – pente,Potentialité faible,DA/ha,,,,,20400000.0,24000000.0,10200000.0,12000000.0,2025-2026
 DZ-16,Alger,69997007B48889798970285,Hammamat,Terrains agricoles – pente,Potentialité moyenne,DA/ha,,,,,30600000.0,36000000.0,20400000.0,24000000.0,2025-2026
@@ -19021,31 +19021,31 @@ DZ-22,Sidi Bel Abbès,69997007B89339792879742,Amarnas,Terrains nus,"1 façade, a
 DZ-22,Sidi Bel Abbès,69997007B89339792879742,Amarnas,Terrains nus,"1 façade, sans raccordements",DA/m²,38250.0,45000.0,,,29750.0,35000.0,21250.0,25000.0,2025-2026
 DZ-22,Sidi Bel Abbès,69997007B89339792879742,Amarnas,Terrains nus,"2 façades, avec raccordements",DA/m²,51000.0,60000.0,,,38250.0,45000.0,29750.0,35000.0,2025-2026
 DZ-22,Sidi Bel Abbès,69997007B89339792879742,Amarnas,Terrains nus,"2 façades, sans raccordements",DA/m²,46750.0,55000.0,,,38250.0,45000.0,25500.0,30000.0,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-bedrabine,Bedrabine,Terrains agricoles – pente,Potentialité élevée,DA/ha,,,,,170000.0,200000.0,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-bedrabine,Bedrabine,Terrains agricoles – pente,Potentialité faible,DA/ha,,,,,127500.0,150000.0,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-bedrabine,Bedrabine,Terrains agricoles – pente,Potentialité moyenne,DA/ha,,,,,161500.0,190000.0,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-bedrabine,Bedrabine,Terrains agricoles – plaine,Potentialité élevée,DA/ha,,,,,212500.0,250000.0,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-bedrabine,Bedrabine,Terrains agricoles – plaine,Potentialité faible,DA/ha,,,,,144500.0,170000.0,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-bedrabine,Bedrabine,Terrains agricoles – plaine,Potentialité moyenne,DA/ha,,,,,170000.0,200000.0,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-bedrabine,Bedrabine,Collectifs & semi-collectifs,Amélioré,DA/m²,,,,,,,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-bedrabine,Bedrabine,Collectifs & semi-collectifs,Économique,DA/m²,34000.0,40000.0,,,20000.0,30000.0,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-bedrabine,Bedrabine,Collectifs & semi-collectifs,Précaire,DA/m²,25500.0,30000.0,,,21250.0,25000.0,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-bedrabine,Bedrabine,Collectifs & semi-collectifs,Standing,DA/m²,,,,,,,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-bedrabine,Bedrabine,Locaux commerciaux & professionnels,Artère peu commerciale,DA/m²,,,,,,,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-bedrabine,Bedrabine,Locaux commerciaux & professionnels,Artère hautement commerciale,DA/m²,,,,,,,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-bedrabine,Bedrabine,Locaux commerciaux & professionnels,Artère moyennement commerciale,DA/m²,34000.0,40000.0,,,25500.0,30000.0,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-bedrabine,Bedrabine,Hangars,Zone rurale,DA/m²,12750.0,15000.0,,,8500.0,10000.0,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-bedrabine,Bedrabine,Hangars,Zone urbaine,DA/m²,25500.0,30000.0,,,17000.0,20000.0,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-bedrabine,Bedrabine,Logements individuels,Amélioré,DA/m²,,,,,,,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-bedrabine,Bedrabine,Logements individuels,Économique,DA/m²,38250.0,45000.0,,,25500.0,30000.0,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-bedrabine,Bedrabine,Logements individuels,Précaire,DA/m²,29750.0,35000.0,,,17000.0,20000.0,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-bedrabine,Bedrabine,Logements individuels,Standing,DA/m²,,,,,,,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-bedrabine,Bedrabine,Terrains nus,Dans l'indivision,DA/m²,17000.0,20000.0,,,12750.0,15000.0,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-bedrabine,Bedrabine,Terrains nus,Industriel,DA/m²,,,,,,,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-bedrabine,Bedrabine,Terrains nus,"1 façade, avec raccordements",DA/m²,34000.0,40000.0,,,21250.0,25000.0,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-bedrabine,Bedrabine,Terrains nus,"1 façade, sans raccordements",DA/m²,23800.0,28000.0,,,17000.0,20000.0,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-bedrabine,Bedrabine,Terrains nus,"2 façades, avec raccordements",DA/m²,38250.0,45000.0,,,25500.0,30000.0,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-bedrabine,Bedrabine,Terrains nus,"2 façades, sans raccordements",DA/m²,29750.0,35000.0,,,25500.0,30000.0,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B13476577083538,Bedrabine,Terrains agricoles – pente,Potentialité élevée,DA/ha,,,,,170000.0,200000.0,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B13476577083538,Bedrabine,Terrains agricoles – pente,Potentialité faible,DA/ha,,,,,127500.0,150000.0,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B13476577083538,Bedrabine,Terrains agricoles – pente,Potentialité moyenne,DA/ha,,,,,161500.0,190000.0,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B13476577083538,Bedrabine,Terrains agricoles – plaine,Potentialité élevée,DA/ha,,,,,212500.0,250000.0,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B13476577083538,Bedrabine,Terrains agricoles – plaine,Potentialité faible,DA/ha,,,,,144500.0,170000.0,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B13476577083538,Bedrabine,Terrains agricoles – plaine,Potentialité moyenne,DA/ha,,,,,170000.0,200000.0,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B13476577083538,Bedrabine,Collectifs & semi-collectifs,Amélioré,DA/m²,,,,,,,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B13476577083538,Bedrabine,Collectifs & semi-collectifs,Économique,DA/m²,34000.0,40000.0,,,20000.0,30000.0,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B13476577083538,Bedrabine,Collectifs & semi-collectifs,Précaire,DA/m²,25500.0,30000.0,,,21250.0,25000.0,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B13476577083538,Bedrabine,Collectifs & semi-collectifs,Standing,DA/m²,,,,,,,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B13476577083538,Bedrabine,Locaux commerciaux & professionnels,Artère peu commerciale,DA/m²,,,,,,,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B13476577083538,Bedrabine,Locaux commerciaux & professionnels,Artère hautement commerciale,DA/m²,,,,,,,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B13476577083538,Bedrabine,Locaux commerciaux & professionnels,Artère moyennement commerciale,DA/m²,34000.0,40000.0,,,25500.0,30000.0,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B13476577083538,Bedrabine,Hangars,Zone rurale,DA/m²,12750.0,15000.0,,,8500.0,10000.0,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B13476577083538,Bedrabine,Hangars,Zone urbaine,DA/m²,25500.0,30000.0,,,17000.0,20000.0,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B13476577083538,Bedrabine,Logements individuels,Amélioré,DA/m²,,,,,,,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B13476577083538,Bedrabine,Logements individuels,Économique,DA/m²,38250.0,45000.0,,,25500.0,30000.0,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B13476577083538,Bedrabine,Logements individuels,Précaire,DA/m²,29750.0,35000.0,,,17000.0,20000.0,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B13476577083538,Bedrabine,Logements individuels,Standing,DA/m²,,,,,,,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B13476577083538,Bedrabine,Terrains nus,Dans l'indivision,DA/m²,17000.0,20000.0,,,12750.0,15000.0,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B13476577083538,Bedrabine,Terrains nus,Industriel,DA/m²,,,,,,,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B13476577083538,Bedrabine,Terrains nus,"1 façade, avec raccordements",DA/m²,34000.0,40000.0,,,21250.0,25000.0,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B13476577083538,Bedrabine,Terrains nus,"1 façade, sans raccordements",DA/m²,23800.0,28000.0,,,17000.0,20000.0,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B13476577083538,Bedrabine,Terrains nus,"2 façades, avec raccordements",DA/m²,38250.0,45000.0,,,25500.0,30000.0,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B13476577083538,Bedrabine,Terrains nus,"2 façades, sans raccordements",DA/m²,29750.0,35000.0,,,25500.0,30000.0,,,2025-2026
 DZ-22,Sidi Bel Abbès,69997007B49434208568638,Belarbi,Terrains agricoles – pente,Potentialité élevée,DA/ha,,,,,255000.0,300000.0,,,2025-2026
 DZ-22,Sidi Bel Abbès,69997007B49434208568638,Belarbi,Terrains agricoles – pente,Potentialité faible,DA/ha,,,,,127500.0,150000.0,,,2025-2026
 DZ-22,Sidi Bel Abbès,69997007B49434208568638,Belarbi,Terrains agricoles – pente,Potentialité moyenne,DA/ha,,,,,170000.0,200000.0,,,2025-2026
@@ -19246,31 +19246,31 @@ DZ-22,Sidi Bel Abbès,69997007B74251954195581,Dhaya,Terrains nus,"1 façade, ave
 DZ-22,Sidi Bel Abbès,69997007B74251954195581,Dhaya,Terrains nus,"1 façade, sans raccordements",DA/m²,6800.0,8000.0,,,,,,,2025-2026
 DZ-22,Sidi Bel Abbès,69997007B74251954195581,Dhaya,Terrains nus,"2 façades, avec raccordements",DA/m²,10200.0,12000.0,,,,,,,2025-2026
 DZ-22,Sidi Bel Abbès,69997007B74251954195581,Dhaya,Terrains nus,"2 façades, sans raccordements",DA/m²,7650.0,9000.0,,,,,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-el-hecaiba,El Hecaiba,Terrains agricoles – pente,Potentialité élevée,DA/ha,,,,,,,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-el-hecaiba,El Hecaiba,Terrains agricoles – pente,Potentialité faible,DA/ha,,,,,,,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-el-hecaiba,El Hecaiba,Terrains agricoles – pente,Potentialité moyenne,DA/ha,,,,,,,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-el-hecaiba,El Hecaiba,Terrains agricoles – plaine,Potentialité élevée,DA/ha,,,,,442000.0,520000.0,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-el-hecaiba,El Hecaiba,Terrains agricoles – plaine,Potentialité faible,DA/ha,,,,,127500.0,150000.0,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-el-hecaiba,El Hecaiba,Terrains agricoles – plaine,Potentialité moyenne,DA/ha,,,,,255000.0,300000.0,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-el-hecaiba,El Hecaiba,Collectifs & semi-collectifs,Amélioré,DA/m²,5950.0,7000.0,,,,,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-el-hecaiba,El Hecaiba,Collectifs & semi-collectifs,Économique,DA/m²,4675.0,5500.0,,,,,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-el-hecaiba,El Hecaiba,Collectifs & semi-collectifs,Précaire,DA/m²,3400.0,4000.0,,,,,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-el-hecaiba,El Hecaiba,Collectifs & semi-collectifs,Standing,DA/m²,,,,,,,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-el-hecaiba,El Hecaiba,Locaux commerciaux & professionnels,Artère peu commerciale,DA/m²,,,,,,,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-el-hecaiba,El Hecaiba,Locaux commerciaux & professionnels,Artère hautement commerciale,DA/m²,,,,,,,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-el-hecaiba,El Hecaiba,Locaux commerciaux & professionnels,Artère moyennement commerciale,DA/m²,5100.0,6000.0,,,,,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-el-hecaiba,El Hecaiba,Hangars,Zone rurale,DA/m²,,,,,,,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-el-hecaiba,El Hecaiba,Hangars,Zone urbaine,DA/m²,,,,,,,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-el-hecaiba,El Hecaiba,Logements individuels,Amélioré,DA/m²,8500.0,10000.0,,,,,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-el-hecaiba,El Hecaiba,Logements individuels,Économique,DA/m²,6800.0,8000.0,,,,,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-el-hecaiba,El Hecaiba,Logements individuels,Précaire,DA/m²,5100.0,6000.0,,,,,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-el-hecaiba,El Hecaiba,Logements individuels,Standing,DA/m²,,,,,,,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-el-hecaiba,El Hecaiba,Terrains nus,Dans l'indivision,DA/m²,2125.0,2500.0,,,,,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-el-hecaiba,El Hecaiba,Terrains nus,Industriel,DA/m²,,,,,,,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-el-hecaiba,El Hecaiba,Terrains nus,"1 façade, avec raccordements",DA/m²,3400.0,4000.0,,,,,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-el-hecaiba,El Hecaiba,Terrains nus,"1 façade, sans raccordements",DA/m²,2550.0,3000.0,,,,,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-el-hecaiba,El Hecaiba,Terrains nus,"2 façades, avec raccordements",DA/m²,4250.0,5000.0,,,,,,,2025-2026
-DZ-22,Sidi Bel Abbès,x-DZ-22-el-hecaiba,El Hecaiba,Terrains nus,"2 façades, sans raccordements",DA/m²,2975.0,3500.0,,,,,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B25214172174081,El Hecaiba,Terrains agricoles – pente,Potentialité élevée,DA/ha,,,,,,,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B25214172174081,El Hecaiba,Terrains agricoles – pente,Potentialité faible,DA/ha,,,,,,,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B25214172174081,El Hecaiba,Terrains agricoles – pente,Potentialité moyenne,DA/ha,,,,,,,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B25214172174081,El Hecaiba,Terrains agricoles – plaine,Potentialité élevée,DA/ha,,,,,442000.0,520000.0,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B25214172174081,El Hecaiba,Terrains agricoles – plaine,Potentialité faible,DA/ha,,,,,127500.0,150000.0,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B25214172174081,El Hecaiba,Terrains agricoles – plaine,Potentialité moyenne,DA/ha,,,,,255000.0,300000.0,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B25214172174081,El Hecaiba,Collectifs & semi-collectifs,Amélioré,DA/m²,5950.0,7000.0,,,,,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B25214172174081,El Hecaiba,Collectifs & semi-collectifs,Économique,DA/m²,4675.0,5500.0,,,,,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B25214172174081,El Hecaiba,Collectifs & semi-collectifs,Précaire,DA/m²,3400.0,4000.0,,,,,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B25214172174081,El Hecaiba,Collectifs & semi-collectifs,Standing,DA/m²,,,,,,,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B25214172174081,El Hecaiba,Locaux commerciaux & professionnels,Artère peu commerciale,DA/m²,,,,,,,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B25214172174081,El Hecaiba,Locaux commerciaux & professionnels,Artère hautement commerciale,DA/m²,,,,,,,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B25214172174081,El Hecaiba,Locaux commerciaux & professionnels,Artère moyennement commerciale,DA/m²,5100.0,6000.0,,,,,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B25214172174081,El Hecaiba,Hangars,Zone rurale,DA/m²,,,,,,,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B25214172174081,El Hecaiba,Hangars,Zone urbaine,DA/m²,,,,,,,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B25214172174081,El Hecaiba,Logements individuels,Amélioré,DA/m²,8500.0,10000.0,,,,,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B25214172174081,El Hecaiba,Logements individuels,Économique,DA/m²,6800.0,8000.0,,,,,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B25214172174081,El Hecaiba,Logements individuels,Précaire,DA/m²,5100.0,6000.0,,,,,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B25214172174081,El Hecaiba,Logements individuels,Standing,DA/m²,,,,,,,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B25214172174081,El Hecaiba,Terrains nus,Dans l'indivision,DA/m²,2125.0,2500.0,,,,,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B25214172174081,El Hecaiba,Terrains nus,Industriel,DA/m²,,,,,,,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B25214172174081,El Hecaiba,Terrains nus,"1 façade, avec raccordements",DA/m²,3400.0,4000.0,,,,,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B25214172174081,El Hecaiba,Terrains nus,"1 façade, sans raccordements",DA/m²,2550.0,3000.0,,,,,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B25214172174081,El Hecaiba,Terrains nus,"2 façades, avec raccordements",DA/m²,4250.0,5000.0,,,,,,,2025-2026
+DZ-22,Sidi Bel Abbès,69997007B25214172174081,El Hecaiba,Terrains nus,"2 façades, sans raccordements",DA/m²,2975.0,3500.0,,,,,,,2025-2026
 DZ-22,Sidi Bel Abbès,69997007B42356881249746,Hassi Dahou,Terrains agricoles – pente,Potentialité élevée,DA/ha,,,,,1275000.0,1500000.0,,,2025-2026
 DZ-22,Sidi Bel Abbès,69997007B42356881249746,Hassi Dahou,Terrains agricoles – pente,Potentialité faible,DA/ha,,,,,425000.0,500000.0,,,2025-2026
 DZ-22,Sidi Bel Abbès,69997007B42356881249746,Hassi Dahou,Terrains agricoles – pente,Potentialité moyenne,DA/ha,,,,,850000.0,1000000.0,,,2025-2026
@@ -28993,31 +28993,31 @@ DZ-35,Boumerdès,69997007B50974781171875,Bouzegza Keddara,Terrains nus,"1 façad
 DZ-35,Boumerdès,69997007B50974781171875,Bouzegza Keddara,Terrains nus,"1 façade, sans raccordements",DA/m²,20000.0,23000.0,,,15000.0,17250.0,8000.0,9200.0,2025-2026
 DZ-35,Boumerdès,69997007B50974781171875,Bouzegza Keddara,Terrains nus,"2 façades, avec raccordements",DA/m²,35000.0,40250.0,,,25000.0,28750.0,15000.0,17250.0,2025-2026
 DZ-35,Boumerdès,69997007B50974781171875,Bouzegza Keddara,Terrains nus,"2 façades, sans raccordements",DA/m²,25000.0,28750.0,,,18000.0,20700.0,10000.0,11500.0,2025-2026
-DZ-35,Boumerdès,x-DZ-35-cap-djinet,Cap-Djinet,Terrains agricoles – pente,Potentialité élevée,DA/ha,,,,,16000000.0,18400000.0,14000000.0,16100000.0,2025-2026
-DZ-35,Boumerdès,x-DZ-35-cap-djinet,Cap-Djinet,Terrains agricoles – pente,Potentialité faible,DA/ha,,,,,10000000.0,11500000.0,6000000.0,6900000.0,2025-2026
-DZ-35,Boumerdès,x-DZ-35-cap-djinet,Cap-Djinet,Terrains agricoles – pente,Potentialité moyenne,DA/ha,,,,,13000000.0,14950000.0,10000000.0,11500000.0,2025-2026
-DZ-35,Boumerdès,x-DZ-35-cap-djinet,Cap-Djinet,Terrains agricoles – plaine,Potentialité élevée,DA/ha,,,,,25000000.0,28750000.0,20000000.0,23000000.0,2025-2026
-DZ-35,Boumerdès,x-DZ-35-cap-djinet,Cap-Djinet,Terrains agricoles – plaine,Potentialité faible,DA/ha,,,,,15000000.0,17250000.0,10000000.0,11500000.0,2025-2026
-DZ-35,Boumerdès,x-DZ-35-cap-djinet,Cap-Djinet,Terrains agricoles – plaine,Potentialité moyenne,DA/ha,,,,,20000000.0,23000000.0,15000000.0,17250000.0,2025-2026
-DZ-35,Boumerdès,x-DZ-35-cap-djinet,Cap-Djinet,Collectifs & semi-collectifs,Amélioré,DA/m²,75000.0,86250.0,,,70000.0,80500.0,60000.0,69000.0,2025-2026
-DZ-35,Boumerdès,x-DZ-35-cap-djinet,Cap-Djinet,Collectifs & semi-collectifs,Économique,DA/m²,70000.0,80500.0,,,65000.0,74750.0,50000.0,57500.0,2025-2026
-DZ-35,Boumerdès,x-DZ-35-cap-djinet,Cap-Djinet,Collectifs & semi-collectifs,Précaire,DA/m²,50000.0,57500.0,,,45000.0,51750.0,30000.0,34500.0,2025-2026
-DZ-35,Boumerdès,x-DZ-35-cap-djinet,Cap-Djinet,Collectifs & semi-collectifs,Standing,DA/m²,80000.0,92000.0,,,75000.0,86250.0,65000.0,74750.0,2025-2026
-DZ-35,Boumerdès,x-DZ-35-cap-djinet,Cap-Djinet,Locaux commerciaux & professionnels,Artère peu commerciale,DA/m²,84000.0,96600.0,,,70000.0,80500.0,60000.0,69000.0,2025-2026
-DZ-35,Boumerdès,x-DZ-35-cap-djinet,Cap-Djinet,Locaux commerciaux & professionnels,Artère hautement commerciale,DA/m²,106000.0,121900.0,,,92000.0,105800.0,79000.0,90850.0,2025-2026
-DZ-35,Boumerdès,x-DZ-35-cap-djinet,Cap-Djinet,Locaux commerciaux & professionnels,Artère moyennement commerciale,DA/m²,95000.0,109250.0,,,82000.0,94300.0,68000.0,78200.0,2025-2026
-DZ-35,Boumerdès,x-DZ-35-cap-djinet,Cap-Djinet,Hangars,Zone rurale,DA/m²,,,,,43000.0,49450.0,37000.0,42550.0,2025-2026
-DZ-35,Boumerdès,x-DZ-35-cap-djinet,Cap-Djinet,Hangars,Zone urbaine,DA/m²,61000.0,70150.0,,,51000.0,58650.0,45000.0,51750.0,2025-2026
-DZ-35,Boumerdès,x-DZ-35-cap-djinet,Cap-Djinet,Logements individuels,Amélioré,DA/m²,90000.0,103500.0,,,80000.0,92000.0,60000.0,69000.0,2025-2026
-DZ-35,Boumerdès,x-DZ-35-cap-djinet,Cap-Djinet,Logements individuels,Économique,DA/m²,73000.0,83950.0,,,70000.0,80500.0,50000.0,57500.0,2025-2026
-DZ-35,Boumerdès,x-DZ-35-cap-djinet,Cap-Djinet,Logements individuels,Précaire,DA/m²,52000.0,59800.0,,,45000.0,51750.0,40000.0,46000.0,2025-2026
-DZ-35,Boumerdès,x-DZ-35-cap-djinet,Cap-Djinet,Logements individuels,Standing,DA/m²,100000.0,115000.0,,,90000.0,103500.0,70000.0,80500.0,2025-2026
-DZ-35,Boumerdès,x-DZ-35-cap-djinet,Cap-Djinet,Terrains nus,Dans l'indivision,DA/m²,30000.0,34500.0,,,20000.0,23000.0,6000.0,6900.0,2025-2026
-DZ-35,Boumerdès,x-DZ-35-cap-djinet,Cap-Djinet,Terrains nus,Industriel,DA/m²,,,,,25000.0,28750.0,18000.0,20700.0,2025-2026
-DZ-35,Boumerdès,x-DZ-35-cap-djinet,Cap-Djinet,Terrains nus,"1 façade, avec raccordements",DA/m²,45000.0,51750.0,,,35000.0,40250.0,15000.0,17250.0,2025-2026
-DZ-35,Boumerdès,x-DZ-35-cap-djinet,Cap-Djinet,Terrains nus,"1 façade, sans raccordements",DA/m²,35000.0,40250.0,,,25000.0,28750.0,8000.0,9200.0,2025-2026
-DZ-35,Boumerdès,x-DZ-35-cap-djinet,Cap-Djinet,Terrains nus,"2 façades, avec raccordements",DA/m²,50000.0,57500.0,,,40000.0,46000.0,20000.0,23000.0,2025-2026
-DZ-35,Boumerdès,x-DZ-35-cap-djinet,Cap-Djinet,Terrains nus,"2 façades, sans raccordements",DA/m²,40000.0,46000.0,,,30000.0,34500.0,12000.0,13800.0,2025-2026
+DZ-35,Boumerdès,69997007B72176601264758,Cap-Djinet,Terrains agricoles – pente,Potentialité élevée,DA/ha,,,,,16000000.0,18400000.0,14000000.0,16100000.0,2025-2026
+DZ-35,Boumerdès,69997007B72176601264758,Cap-Djinet,Terrains agricoles – pente,Potentialité faible,DA/ha,,,,,10000000.0,11500000.0,6000000.0,6900000.0,2025-2026
+DZ-35,Boumerdès,69997007B72176601264758,Cap-Djinet,Terrains agricoles – pente,Potentialité moyenne,DA/ha,,,,,13000000.0,14950000.0,10000000.0,11500000.0,2025-2026
+DZ-35,Boumerdès,69997007B72176601264758,Cap-Djinet,Terrains agricoles – plaine,Potentialité élevée,DA/ha,,,,,25000000.0,28750000.0,20000000.0,23000000.0,2025-2026
+DZ-35,Boumerdès,69997007B72176601264758,Cap-Djinet,Terrains agricoles – plaine,Potentialité faible,DA/ha,,,,,15000000.0,17250000.0,10000000.0,11500000.0,2025-2026
+DZ-35,Boumerdès,69997007B72176601264758,Cap-Djinet,Terrains agricoles – plaine,Potentialité moyenne,DA/ha,,,,,20000000.0,23000000.0,15000000.0,17250000.0,2025-2026
+DZ-35,Boumerdès,69997007B72176601264758,Cap-Djinet,Collectifs & semi-collectifs,Amélioré,DA/m²,75000.0,86250.0,,,70000.0,80500.0,60000.0,69000.0,2025-2026
+DZ-35,Boumerdès,69997007B72176601264758,Cap-Djinet,Collectifs & semi-collectifs,Économique,DA/m²,70000.0,80500.0,,,65000.0,74750.0,50000.0,57500.0,2025-2026
+DZ-35,Boumerdès,69997007B72176601264758,Cap-Djinet,Collectifs & semi-collectifs,Précaire,DA/m²,50000.0,57500.0,,,45000.0,51750.0,30000.0,34500.0,2025-2026
+DZ-35,Boumerdès,69997007B72176601264758,Cap-Djinet,Collectifs & semi-collectifs,Standing,DA/m²,80000.0,92000.0,,,75000.0,86250.0,65000.0,74750.0,2025-2026
+DZ-35,Boumerdès,69997007B72176601264758,Cap-Djinet,Locaux commerciaux & professionnels,Artère peu commerciale,DA/m²,84000.0,96600.0,,,70000.0,80500.0,60000.0,69000.0,2025-2026
+DZ-35,Boumerdès,69997007B72176601264758,Cap-Djinet,Locaux commerciaux & professionnels,Artère hautement commerciale,DA/m²,106000.0,121900.0,,,92000.0,105800.0,79000.0,90850.0,2025-2026
+DZ-35,Boumerdès,69997007B72176601264758,Cap-Djinet,Locaux commerciaux & professionnels,Artère moyennement commerciale,DA/m²,95000.0,109250.0,,,82000.0,94300.0,68000.0,78200.0,2025-2026
+DZ-35,Boumerdès,69997007B72176601264758,Cap-Djinet,Hangars,Zone rurale,DA/m²,,,,,43000.0,49450.0,37000.0,42550.0,2025-2026
+DZ-35,Boumerdès,69997007B72176601264758,Cap-Djinet,Hangars,Zone urbaine,DA/m²,61000.0,70150.0,,,51000.0,58650.0,45000.0,51750.0,2025-2026
+DZ-35,Boumerdès,69997007B72176601264758,Cap-Djinet,Logements individuels,Amélioré,DA/m²,90000.0,103500.0,,,80000.0,92000.0,60000.0,69000.0,2025-2026
+DZ-35,Boumerdès,69997007B72176601264758,Cap-Djinet,Logements individuels,Économique,DA/m²,73000.0,83950.0,,,70000.0,80500.0,50000.0,57500.0,2025-2026
+DZ-35,Boumerdès,69997007B72176601264758,Cap-Djinet,Logements individuels,Précaire,DA/m²,52000.0,59800.0,,,45000.0,51750.0,40000.0,46000.0,2025-2026
+DZ-35,Boumerdès,69997007B72176601264758,Cap-Djinet,Logements individuels,Standing,DA/m²,100000.0,115000.0,,,90000.0,103500.0,70000.0,80500.0,2025-2026
+DZ-35,Boumerdès,69997007B72176601264758,Cap-Djinet,Terrains nus,Dans l'indivision,DA/m²,30000.0,34500.0,,,20000.0,23000.0,6000.0,6900.0,2025-2026
+DZ-35,Boumerdès,69997007B72176601264758,Cap-Djinet,Terrains nus,Industriel,DA/m²,,,,,25000.0,28750.0,18000.0,20700.0,2025-2026
+DZ-35,Boumerdès,69997007B72176601264758,Cap-Djinet,Terrains nus,"1 façade, avec raccordements",DA/m²,45000.0,51750.0,,,35000.0,40250.0,15000.0,17250.0,2025-2026
+DZ-35,Boumerdès,69997007B72176601264758,Cap-Djinet,Terrains nus,"1 façade, sans raccordements",DA/m²,35000.0,40250.0,,,25000.0,28750.0,8000.0,9200.0,2025-2026
+DZ-35,Boumerdès,69997007B72176601264758,Cap-Djinet,Terrains nus,"2 façades, avec raccordements",DA/m²,50000.0,57500.0,,,40000.0,46000.0,20000.0,23000.0,2025-2026
+DZ-35,Boumerdès,69997007B72176601264758,Cap-Djinet,Terrains nus,"2 façades, sans raccordements",DA/m²,40000.0,46000.0,,,30000.0,34500.0,12000.0,13800.0,2025-2026
 DZ-35,Boumerdès,69997007B7974566463954,Chabet El Ameur,Terrains agricoles – pente,Potentialité élevée,DA/ha,,,,,16000000.0,18400000.0,14000000.0,16100000.0,2025-2026
 DZ-35,Boumerdès,69997007B7974566463954,Chabet El Ameur,Terrains agricoles – pente,Potentialité faible,DA/ha,,,,,10000000.0,11500000.0,6000000.0,6900000.0,2025-2026
 DZ-35,Boumerdès,69997007B7974566463954,Chabet El Ameur,Terrains agricoles – pente,Potentialité moyenne,DA/ha,,,,,13000000.0,14950000.0,10000000.0,11500000.0,2025-2026
@@ -30167,31 +30167,31 @@ DZ-37,Tindouf,69997007B96584080999857,Tindouf,Terrains nus,"1 façade, avec racc
 DZ-37,Tindouf,69997007B96584080999857,Tindouf,Terrains nus,"1 façade, sans raccordements",DA/m²,5500.0,6325.0,,,4675.0,5376.0,3973.0,4569.0,2025-2026
 DZ-37,Tindouf,69997007B96584080999857,Tindouf,Terrains nus,"2 façades, avec raccordements",DA/m²,10000.0,11500.0,,,8500.0,9775.0,7225.0,8309.0,2025-2026
 DZ-37,Tindouf,69997007B96584080999857,Tindouf,Terrains nus,"2 façades, sans raccordements",DA/m²,7000.0,8050.0,,,5950.0,6843.0,5057.0,5816.0,2025-2026
-DZ-38,Tissemsilt,x-DZ-38-ammari,Ammari,Terrains agricoles – pente,Potentialité élevée,DA/ha,,,,,,,347826.0,400000.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-ammari,Ammari,Terrains agricoles – pente,Potentialité faible,DA/ha,,,,,,,130435.0,150000.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-ammari,Ammari,Terrains agricoles – pente,Potentialité moyenne,DA/ha,,,,,,,304348.0,350000.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-ammari,Ammari,Terrains agricoles – plaine,Potentialité élevée,DA/ha,,,,,,,1391304.0,1600000.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-ammari,Ammari,Terrains agricoles – plaine,Potentialité faible,DA/ha,,,,,,,521739.0,600000.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-ammari,Ammari,Terrains agricoles – plaine,Potentialité moyenne,DA/ha,,,,,,,869565.0,1000000.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-ammari,Ammari,Collectifs & semi-collectifs,Amélioré,DA/m²,29831.0,34306.0,33146.0,38118.0,23865.0,27445.0,17899.0,20584.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-ammari,Ammari,Collectifs & semi-collectifs,Économique,DA/m²,26104.0,30020.0,29005.0,33356.0,20883.0,24016.0,15663.0,18012.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-ammari,Ammari,Collectifs & semi-collectifs,Précaire,DA/m²,22375.0,25731.0,24861.0,28590.0,17900.0,20585.0,13425.0,15439.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-ammari,Ammari,Collectifs & semi-collectifs,Standing,DA/m²,33561.0,38595.0,37290.0,42883.0,26849.0,30876.0,20137.0,23157.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-ammari,Ammari,Locaux commerciaux & professionnels,Artère peu commerciale,DA/m²,47337.0,54437.0,52597.0,60486.0,37870.0,43550.0,28402.0,32662.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-ammari,Ammari,Locaux commerciaux & professionnels,Artère hautement commerciale,DA/m²,73962.0,85056.0,82180.0,94507.0,59170.0,68045.0,44377.0,51034.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-ammari,Ammari,Locaux commerciaux & professionnels,Artère moyennement commerciale,DA/m²,59170.0,68045.0,65744.0,75606.0,47336.0,54436.0,35502.0,40827.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-ammari,Ammari,Hangars,Zone rurale,DA/m²,16522.0,19000.0,,,13217.0,15200.0,9913.0,11400.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-ammari,Ammari,Hangars,Zone urbaine,DA/m²,22609.0,26000.0,,,18087.0,20800.0,13565.0,15600.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-ammari,Ammari,Logements individuels,Amélioré,DA/m²,30072.0,34583.0,33414.0,38426.0,24057.0,27666.0,18043.0,20750.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-ammari,Ammari,Logements individuels,Économique,DA/m²,26311.0,30258.0,29235.0,33620.0,21049.0,24206.0,15787.0,18155.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-ammari,Ammari,Logements individuels,Précaire,DA/m²,22554.0,25937.0,25060.0,28819.0,18043.0,20750.0,13532.0,15562.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-ammari,Ammari,Logements individuels,Standing,DA/m²,33830.0,38905.0,37590.0,43228.0,27064.0,31124.0,20298.0,23343.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-ammari,Ammari,Terrains nus,Dans l'indivision,DA/m²,7096.0,8160.0,7884.0,9067.0,5677.0,6528.0,4257.0,4896.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-ammari,Ammari,Terrains nus,Industriel,DA/m²,20755.0,23868.0,23061.0,26520.0,16603.0,19094.0,12453.0,14321.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-ammari,Ammari,Terrains nus,"1 façade, avec raccordements",DA/m²,13304.0,15300.0,14783.0,17000.0,10643.0,12240.0,7983.0,9180.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-ammari,Ammari,Terrains nus,"1 façade, sans raccordements",DA/m²,11530.0,13260.0,12811.0,14733.0,9224.0,10608.0,6918.0,7956.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-ammari,Ammari,Terrains nus,"2 façades, avec raccordements",DA/m²,15965.0,18360.0,17739.0,20400.0,12772.0,14688.0,9579.0,11016.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-ammari,Ammari,Terrains nus,"2 façades, sans raccordements",DA/m²,12417.0,14280.0,13797.0,15867.0,9934.0,11424.0,7450.0,8568.0,2023-2024
+DZ-38,Tissemsilt,69997007B84628261695079,Ammari,Terrains agricoles – pente,Potentialité élevée,DA/ha,,,,,,,347826.0,400000.0,2023-2024
+DZ-38,Tissemsilt,69997007B84628261695079,Ammari,Terrains agricoles – pente,Potentialité faible,DA/ha,,,,,,,130435.0,150000.0,2023-2024
+DZ-38,Tissemsilt,69997007B84628261695079,Ammari,Terrains agricoles – pente,Potentialité moyenne,DA/ha,,,,,,,304348.0,350000.0,2023-2024
+DZ-38,Tissemsilt,69997007B84628261695079,Ammari,Terrains agricoles – plaine,Potentialité élevée,DA/ha,,,,,,,1391304.0,1600000.0,2023-2024
+DZ-38,Tissemsilt,69997007B84628261695079,Ammari,Terrains agricoles – plaine,Potentialité faible,DA/ha,,,,,,,521739.0,600000.0,2023-2024
+DZ-38,Tissemsilt,69997007B84628261695079,Ammari,Terrains agricoles – plaine,Potentialité moyenne,DA/ha,,,,,,,869565.0,1000000.0,2023-2024
+DZ-38,Tissemsilt,69997007B84628261695079,Ammari,Collectifs & semi-collectifs,Amélioré,DA/m²,29831.0,34306.0,33146.0,38118.0,23865.0,27445.0,17899.0,20584.0,2023-2024
+DZ-38,Tissemsilt,69997007B84628261695079,Ammari,Collectifs & semi-collectifs,Économique,DA/m²,26104.0,30020.0,29005.0,33356.0,20883.0,24016.0,15663.0,18012.0,2023-2024
+DZ-38,Tissemsilt,69997007B84628261695079,Ammari,Collectifs & semi-collectifs,Précaire,DA/m²,22375.0,25731.0,24861.0,28590.0,17900.0,20585.0,13425.0,15439.0,2023-2024
+DZ-38,Tissemsilt,69997007B84628261695079,Ammari,Collectifs & semi-collectifs,Standing,DA/m²,33561.0,38595.0,37290.0,42883.0,26849.0,30876.0,20137.0,23157.0,2023-2024
+DZ-38,Tissemsilt,69997007B84628261695079,Ammari,Locaux commerciaux & professionnels,Artère peu commerciale,DA/m²,47337.0,54437.0,52597.0,60486.0,37870.0,43550.0,28402.0,32662.0,2023-2024
+DZ-38,Tissemsilt,69997007B84628261695079,Ammari,Locaux commerciaux & professionnels,Artère hautement commerciale,DA/m²,73962.0,85056.0,82180.0,94507.0,59170.0,68045.0,44377.0,51034.0,2023-2024
+DZ-38,Tissemsilt,69997007B84628261695079,Ammari,Locaux commerciaux & professionnels,Artère moyennement commerciale,DA/m²,59170.0,68045.0,65744.0,75606.0,47336.0,54436.0,35502.0,40827.0,2023-2024
+DZ-38,Tissemsilt,69997007B84628261695079,Ammari,Hangars,Zone rurale,DA/m²,16522.0,19000.0,,,13217.0,15200.0,9913.0,11400.0,2023-2024
+DZ-38,Tissemsilt,69997007B84628261695079,Ammari,Hangars,Zone urbaine,DA/m²,22609.0,26000.0,,,18087.0,20800.0,13565.0,15600.0,2023-2024
+DZ-38,Tissemsilt,69997007B84628261695079,Ammari,Logements individuels,Amélioré,DA/m²,30072.0,34583.0,33414.0,38426.0,24057.0,27666.0,18043.0,20750.0,2023-2024
+DZ-38,Tissemsilt,69997007B84628261695079,Ammari,Logements individuels,Économique,DA/m²,26311.0,30258.0,29235.0,33620.0,21049.0,24206.0,15787.0,18155.0,2023-2024
+DZ-38,Tissemsilt,69997007B84628261695079,Ammari,Logements individuels,Précaire,DA/m²,22554.0,25937.0,25060.0,28819.0,18043.0,20750.0,13532.0,15562.0,2023-2024
+DZ-38,Tissemsilt,69997007B84628261695079,Ammari,Logements individuels,Standing,DA/m²,33830.0,38905.0,37590.0,43228.0,27064.0,31124.0,20298.0,23343.0,2023-2024
+DZ-38,Tissemsilt,69997007B84628261695079,Ammari,Terrains nus,Dans l'indivision,DA/m²,7096.0,8160.0,7884.0,9067.0,5677.0,6528.0,4257.0,4896.0,2023-2024
+DZ-38,Tissemsilt,69997007B84628261695079,Ammari,Terrains nus,Industriel,DA/m²,20755.0,23868.0,23061.0,26520.0,16603.0,19094.0,12453.0,14321.0,2023-2024
+DZ-38,Tissemsilt,69997007B84628261695079,Ammari,Terrains nus,"1 façade, avec raccordements",DA/m²,13304.0,15300.0,14783.0,17000.0,10643.0,12240.0,7983.0,9180.0,2023-2024
+DZ-38,Tissemsilt,69997007B84628261695079,Ammari,Terrains nus,"1 façade, sans raccordements",DA/m²,11530.0,13260.0,12811.0,14733.0,9224.0,10608.0,6918.0,7956.0,2023-2024
+DZ-38,Tissemsilt,69997007B84628261695079,Ammari,Terrains nus,"2 façades, avec raccordements",DA/m²,15965.0,18360.0,17739.0,20400.0,12772.0,14688.0,9579.0,11016.0,2023-2024
+DZ-38,Tissemsilt,69997007B84628261695079,Ammari,Terrains nus,"2 façades, sans raccordements",DA/m²,12417.0,14280.0,13797.0,15867.0,9934.0,11424.0,7450.0,8568.0,2023-2024
 DZ-38,Tissemsilt,69997007B17983334189072,Beni Chaib,Terrains agricoles – pente,Potentialité élevée,DA/ha,,,,,,,347826.0,400000.0,2023-2024
 DZ-38,Tissemsilt,69997007B17983334189072,Beni Chaib,Terrains agricoles – pente,Potentialité faible,DA/ha,,,,,,,130435.0,150000.0,2023-2024
 DZ-38,Tissemsilt,69997007B17983334189072,Beni Chaib,Terrains agricoles – pente,Potentialité moyenne,DA/ha,,,,,,,304348.0,350000.0,2023-2024
@@ -30267,31 +30267,31 @@ DZ-38,Tissemsilt,69997007B17509199858165,Bordj Bounaâma,Terrains nus,"1 façade
 DZ-38,Tissemsilt,69997007B17509199858165,Bordj Bounaâma,Terrains nus,"1 façade, sans raccordements",DA/m²,13304.0,15300.0,14783.0,17000.0,10643.0,12240.0,7983.0,9180.0,2023-2024
 DZ-38,Tissemsilt,69997007B17509199858165,Bordj Bounaâma,Terrains nus,"2 façades, avec raccordements",DA/m²,17739.0,20400.0,19710.0,22667.0,14191.0,16320.0,10643.0,12240.0,2023-2024
 DZ-38,Tissemsilt,69997007B17509199858165,Bordj Bounaâma,Terrains nus,"2 façades, sans raccordements",DA/m²,14191.0,16320.0,15768.0,18133.0,11353.0,13056.0,8515.0,9792.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-bordj-emir-aek,Bordj Emir Aek,Terrains agricoles – pente,Potentialité élevée,DA/ha,,,,,,,347826.0,400000.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-bordj-emir-aek,Bordj Emir Aek,Terrains agricoles – pente,Potentialité faible,DA/ha,,,,,,,130435.0,150000.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-bordj-emir-aek,Bordj Emir Aek,Terrains agricoles – pente,Potentialité moyenne,DA/ha,,,,,,,304348.0,350000.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-bordj-emir-aek,Bordj Emir Aek,Terrains agricoles – plaine,Potentialité élevée,DA/ha,,,,,,,1391304.0,1600000.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-bordj-emir-aek,Bordj Emir Aek,Terrains agricoles – plaine,Potentialité faible,DA/ha,,,,,,,521739.0,600000.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-bordj-emir-aek,Bordj Emir Aek,Terrains agricoles – plaine,Potentialité moyenne,DA/ha,,,,,,,869565.0,1000000.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-bordj-emir-aek,Bordj Emir Aek,Collectifs & semi-collectifs,Amélioré,DA/m²,29831.0,34306.0,33146.0,38118.0,23865.0,27445.0,17899.0,20584.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-bordj-emir-aek,Bordj Emir Aek,Collectifs & semi-collectifs,Économique,DA/m²,26104.0,30020.0,29005.0,33356.0,20883.0,24016.0,15663.0,18012.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-bordj-emir-aek,Bordj Emir Aek,Collectifs & semi-collectifs,Précaire,DA/m²,22375.0,25731.0,24861.0,28590.0,17900.0,20585.0,13425.0,15439.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-bordj-emir-aek,Bordj Emir Aek,Collectifs & semi-collectifs,Standing,DA/m²,33561.0,38595.0,37290.0,42883.0,26849.0,30876.0,20137.0,23157.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-bordj-emir-aek,Bordj Emir Aek,Locaux commerciaux & professionnels,Artère peu commerciale,DA/m²,47337.0,54437.0,52597.0,60486.0,37870.0,43550.0,28402.0,32662.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-bordj-emir-aek,Bordj Emir Aek,Locaux commerciaux & professionnels,Artère hautement commerciale,DA/m²,73962.0,85056.0,82180.0,94507.0,59170.0,68045.0,44377.0,51034.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-bordj-emir-aek,Bordj Emir Aek,Locaux commerciaux & professionnels,Artère moyennement commerciale,DA/m²,59170.0,68045.0,65744.0,75606.0,47336.0,54436.0,35502.0,40827.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-bordj-emir-aek,Bordj Emir Aek,Hangars,Zone rurale,DA/m²,16522.0,19000.0,,,13217.0,15200.0,9913.0,11400.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-bordj-emir-aek,Bordj Emir Aek,Hangars,Zone urbaine,DA/m²,22609.0,26000.0,,,18087.0,20800.0,13565.0,15600.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-bordj-emir-aek,Bordj Emir Aek,Logements individuels,Amélioré,DA/m²,30072.0,34583.0,33414.0,38426.0,24057.0,27666.0,18043.0,20750.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-bordj-emir-aek,Bordj Emir Aek,Logements individuels,Économique,DA/m²,26311.0,30258.0,29235.0,33620.0,21049.0,24206.0,15787.0,18155.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-bordj-emir-aek,Bordj Emir Aek,Logements individuels,Précaire,DA/m²,22554.0,25937.0,25060.0,28819.0,18043.0,20750.0,13532.0,15562.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-bordj-emir-aek,Bordj Emir Aek,Logements individuels,Standing,DA/m²,33830.0,38905.0,37590.0,43228.0,27064.0,31124.0,20298.0,23343.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-bordj-emir-aek,Bordj Emir Aek,Terrains nus,Dans l'indivision,DA/m²,7096.0,8160.0,7884.0,9067.0,5677.0,6528.0,4257.0,4896.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-bordj-emir-aek,Bordj Emir Aek,Terrains nus,Industriel,DA/m²,20755.0,23868.0,23061.0,26520.0,16603.0,19094.0,12453.0,14321.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-bordj-emir-aek,Bordj Emir Aek,Terrains nus,"1 façade, avec raccordements",DA/m²,13304.0,15300.0,14783.0,17000.0,10643.0,12240.0,7983.0,9180.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-bordj-emir-aek,Bordj Emir Aek,Terrains nus,"1 façade, sans raccordements",DA/m²,11530.0,13260.0,12811.0,14733.0,9224.0,10608.0,6918.0,7956.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-bordj-emir-aek,Bordj Emir Aek,Terrains nus,"2 façades, avec raccordements",DA/m²,15965.0,18360.0,17739.0,20400.0,12772.0,14688.0,9579.0,11016.0,2023-2024
-DZ-38,Tissemsilt,x-DZ-38-bordj-emir-aek,Bordj Emir Aek,Terrains nus,"2 façades, sans raccordements",DA/m²,12417.0,14280.0,13797.0,15867.0,9934.0,11424.0,7450.0,8568.0,2023-2024
+DZ-38,Tissemsilt,69997007B19929873935797,Bordj Emir Aek,Terrains agricoles – pente,Potentialité élevée,DA/ha,,,,,,,347826.0,400000.0,2023-2024
+DZ-38,Tissemsilt,69997007B19929873935797,Bordj Emir Aek,Terrains agricoles – pente,Potentialité faible,DA/ha,,,,,,,130435.0,150000.0,2023-2024
+DZ-38,Tissemsilt,69997007B19929873935797,Bordj Emir Aek,Terrains agricoles – pente,Potentialité moyenne,DA/ha,,,,,,,304348.0,350000.0,2023-2024
+DZ-38,Tissemsilt,69997007B19929873935797,Bordj Emir Aek,Terrains agricoles – plaine,Potentialité élevée,DA/ha,,,,,,,1391304.0,1600000.0,2023-2024
+DZ-38,Tissemsilt,69997007B19929873935797,Bordj Emir Aek,Terrains agricoles – plaine,Potentialité faible,DA/ha,,,,,,,521739.0,600000.0,2023-2024
+DZ-38,Tissemsilt,69997007B19929873935797,Bordj Emir Aek,Terrains agricoles – plaine,Potentialité moyenne,DA/ha,,,,,,,869565.0,1000000.0,2023-2024
+DZ-38,Tissemsilt,69997007B19929873935797,Bordj Emir Aek,Collectifs & semi-collectifs,Amélioré,DA/m²,29831.0,34306.0,33146.0,38118.0,23865.0,27445.0,17899.0,20584.0,2023-2024
+DZ-38,Tissemsilt,69997007B19929873935797,Bordj Emir Aek,Collectifs & semi-collectifs,Économique,DA/m²,26104.0,30020.0,29005.0,33356.0,20883.0,24016.0,15663.0,18012.0,2023-2024
+DZ-38,Tissemsilt,69997007B19929873935797,Bordj Emir Aek,Collectifs & semi-collectifs,Précaire,DA/m²,22375.0,25731.0,24861.0,28590.0,17900.0,20585.0,13425.0,15439.0,2023-2024
+DZ-38,Tissemsilt,69997007B19929873935797,Bordj Emir Aek,Collectifs & semi-collectifs,Standing,DA/m²,33561.0,38595.0,37290.0,42883.0,26849.0,30876.0,20137.0,23157.0,2023-2024
+DZ-38,Tissemsilt,69997007B19929873935797,Bordj Emir Aek,Locaux commerciaux & professionnels,Artère peu commerciale,DA/m²,47337.0,54437.0,52597.0,60486.0,37870.0,43550.0,28402.0,32662.0,2023-2024
+DZ-38,Tissemsilt,69997007B19929873935797,Bordj Emir Aek,Locaux commerciaux & professionnels,Artère hautement commerciale,DA/m²,73962.0,85056.0,82180.0,94507.0,59170.0,68045.0,44377.0,51034.0,2023-2024
+DZ-38,Tissemsilt,69997007B19929873935797,Bordj Emir Aek,Locaux commerciaux & professionnels,Artère moyennement commerciale,DA/m²,59170.0,68045.0,65744.0,75606.0,47336.0,54436.0,35502.0,40827.0,2023-2024
+DZ-38,Tissemsilt,69997007B19929873935797,Bordj Emir Aek,Hangars,Zone rurale,DA/m²,16522.0,19000.0,,,13217.0,15200.0,9913.0,11400.0,2023-2024
+DZ-38,Tissemsilt,69997007B19929873935797,Bordj Emir Aek,Hangars,Zone urbaine,DA/m²,22609.0,26000.0,,,18087.0,20800.0,13565.0,15600.0,2023-2024
+DZ-38,Tissemsilt,69997007B19929873935797,Bordj Emir Aek,Logements individuels,Amélioré,DA/m²,30072.0,34583.0,33414.0,38426.0,24057.0,27666.0,18043.0,20750.0,2023-2024
+DZ-38,Tissemsilt,69997007B19929873935797,Bordj Emir Aek,Logements individuels,Économique,DA/m²,26311.0,30258.0,29235.0,33620.0,21049.0,24206.0,15787.0,18155.0,2023-2024
+DZ-38,Tissemsilt,69997007B19929873935797,Bordj Emir Aek,Logements individuels,Précaire,DA/m²,22554.0,25937.0,25060.0,28819.0,18043.0,20750.0,13532.0,15562.0,2023-2024
+DZ-38,Tissemsilt,69997007B19929873935797,Bordj Emir Aek,Logements individuels,Standing,DA/m²,33830.0,38905.0,37590.0,43228.0,27064.0,31124.0,20298.0,23343.0,2023-2024
+DZ-38,Tissemsilt,69997007B19929873935797,Bordj Emir Aek,Terrains nus,Dans l'indivision,DA/m²,7096.0,8160.0,7884.0,9067.0,5677.0,6528.0,4257.0,4896.0,2023-2024
+DZ-38,Tissemsilt,69997007B19929873935797,Bordj Emir Aek,Terrains nus,Industriel,DA/m²,20755.0,23868.0,23061.0,26520.0,16603.0,19094.0,12453.0,14321.0,2023-2024
+DZ-38,Tissemsilt,69997007B19929873935797,Bordj Emir Aek,Terrains nus,"1 façade, avec raccordements",DA/m²,13304.0,15300.0,14783.0,17000.0,10643.0,12240.0,7983.0,9180.0,2023-2024
+DZ-38,Tissemsilt,69997007B19929873935797,Bordj Emir Aek,Terrains nus,"1 façade, sans raccordements",DA/m²,11530.0,13260.0,12811.0,14733.0,9224.0,10608.0,6918.0,7956.0,2023-2024
+DZ-38,Tissemsilt,69997007B19929873935797,Bordj Emir Aek,Terrains nus,"2 façades, avec raccordements",DA/m²,15965.0,18360.0,17739.0,20400.0,12772.0,14688.0,9579.0,11016.0,2023-2024
+DZ-38,Tissemsilt,69997007B19929873935797,Bordj Emir Aek,Terrains nus,"2 façades, sans raccordements",DA/m²,12417.0,14280.0,13797.0,15867.0,9934.0,11424.0,7450.0,8568.0,2023-2024
 DZ-38,Tissemsilt,69997007B3882109670213,Boucaid,Terrains agricoles – pente,Potentialité élevée,DA/ha,,,,,,,347826.0,400000.0,2023-2024
 DZ-38,Tissemsilt,69997007B3882109670213,Boucaid,Terrains agricoles – pente,Potentialité faible,DA/ha,,,,,,,130435.0,150000.0,2023-2024
 DZ-38,Tissemsilt,69997007B3882109670213,Boucaid,Terrains agricoles – pente,Potentialité moyenne,DA/ha,,,,,,,304348.0,350000.0,2023-2024

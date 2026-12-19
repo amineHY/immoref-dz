@@ -72,3 +72,13 @@ export interface Range {
   lo: number | null;
   hi: number | null;
 }
+
+export type BasemapId = "plan" | "relief" | "satellite" | "none";
+export type AmenityKind = "sante" | "ecole" | "universite" | "mosquee";
+export type AmenityCounts = Partial<Record<AmenityKind, number>>;
+export interface AmenityStats {
+  generated: string;
+  total: AmenityCounts;
+  wilayas: Record<string, AmenityCounts>;
+  communes: Record<string, AmenityCounts>;
+}

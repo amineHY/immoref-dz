@@ -8,13 +8,15 @@ import { MapView, type HoverInfo } from "./components/MapView";
 import { RankingList } from "./components/RankingList";
 import { SearchBox } from "./components/SearchBox";
 import { downloadText, rowsToCsv } from "./lib/csv";
-import { loadDataset, seriesIndex, unitOf } from "./lib/data";
+import { fillScale as computeFillScale } from "./lib/basemap";
+import { loadAmenityStats, loadDataset, seriesIndex, unitOf } from "./lib/data";
+import { MapLayers } from "./components/MapLayers";
 import { fmtRange } from "./lib/format";
 import { Breadcrumb } from "./components/Breadcrumb";
 import { LANGS, natureLabel, translate } from "./lib/i18n";
 import { rangeFor } from "./lib/query";
 import { buildSearchIndex, type SearchHit } from "./lib/search";
-import type { Dataset, Filters as FiltersState, Lang, Selection, Theme } from "./lib/types";
+import type { AmenityKind, AmenityStats, BasemapId, Dataset, Filters as FiltersState, Lang, Selection, Theme } from "./lib/types";
 import { decodeState, encodeState, type AppState } from "./lib/urlState";
 import { communeRows, computeView, valuesOf, wilayaRows, type Place } from "./lib/view";
 
@@ -30,6 +32,11 @@ function initialLang(): Lang {
   const saved = typeof localStorage !== "undefined" ? localStorage.getItem("immoref.lang") : null;
   if (saved === "fr" || saved === "en" || saved === "ar") return saved;
   return "fr";
+}
+
+function stored<T extends string>(key: string, allowed: readonly T[], fallback: T): T {
+  const v = typeof localStorage !== "undefined" ? localStorage.getItem(key) : null;
+  return (allowed as readonly string[]).includes(v ?? "") ? (v as T) : fallback;
 }
 
 function useIsMobile(): boolean {
@@ -127,6 +134,24 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
   const [compare, setCompare] = useState<Place[]>([]);
   const [hover, setHover] = useState<HoverInfo | null>(null);
   const [aboutOpen, setAboutOpen] = useState(false);
+  const [basemap, setBasemap] = useState<BasemapId>(() => stored("immoref.basemap", ["plan", "relief", "satellite", "none"] as const, "plan"));
+  const [opacity, setOpacity] = useState(() => {
+    const n = Number(typeof localStorage !== "undefined" ? localStorage.getItem("immoref.opacity") : null);
+    return n >= 0.2 && n <= 1 ? n : 0.7;
+  });
+  const [amenityKinds, setAmenityKinds] = useState<AmenityKind[]>([]);
+  const [amenityStats, setAmenityStats] = useState<AmenityStats | null>(null);
+  useEffect(() => {
+    let alive = true;
+    loadAmenityStats().then((s) => alive && setAmenityStats(s));
+    return () => {
+      alive = false;
+    };
+  }, []);
+  useEffect(() => {
+    localStorage.setItem("immoref.basemap", basemap);
+    localStorage.setItem("immoref.opacity", String(opacity));
+  }, [basemap, opacity]);
   const [copied, setCopied] = useState(false);
   const [tab, setTab] = useState<"map" | "list">("map");
   const isMobile = useIsMobile();
@@ -233,9 +258,11 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
   const hoverInfo = hover
     ? (() => {
         const p: Place = { kind: hover.kind, id: hover.id };
-        const name = hover.kind === "wilaya" ? wilayaName(hover.id) : (ds.communes[hover.id]?.n ?? hover.id);
-        const r = rangeFor(valuesOf(ds, p, view.series), filters.zone);
-        return { name, r, wilaya: hover.kind === "commune" ? wilayaName(ds.communes[hover.id]?.w ?? "") : null };
+        const known = hover.kind === "wilaya" || !!ds.communes[hover.id];
+        const mapName = /[\p{L}]/u.test(hover.name) && hover.name !== "Commune sans nom" ? hover.name : t("tooltip.unnamed");
+        const name = hover.kind === "wilaya" ? wilayaName(hover.id) : (ds.communes[hover.id]?.n ?? mapName);
+        const r = known ? rangeFor(valuesOf(ds, p, view.series), filters.zone) : null;
+        return { name, r, known, wilaya: hover.kind === "commune" ? (ds.communes[hover.id] ? wilayaName(ds.communes[hover.id].w) : null) : null };
       })()
     : null;
 
@@ -249,6 +276,10 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
         view={view}
         selection={selection}
         theme={theme}
+        basemap={basemap}
+        fillScale={computeFillScale(basemap, opacity)}
+        amenityKinds={amenityKinds}
+        amenityNames={{ sante: t("amenity.sante"), ecole: t("amenity.ecole"), universite: t("amenity.universite"), mosquee: t("amenity.mosquee") }}
         label={t("map.label")}
         onSelect={select}
         onClear={() => (selection.commune ? clearCommune() : undefined)}
@@ -305,6 +336,7 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
           theme={theme}
           t={t}
         />
+        <MapLayers basemap={basemap} opacity={opacity} kinds={amenityKinds} stats={amenityStats} t={t} onBasemap={setBasemap} onOpacity={setOpacity} onKinds={setAmenityKinds} />
         <a className="btn ghost" href={`${import.meta.env.BASE_URL}data/prix_communes.csv`} download data-testid="open-data">
           ⬇ {t("export.data")}
         </a>
@@ -332,6 +364,7 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
             unit={unit}
             pinned={pinned}
             canPin={compare.length < MAX_COMPARE}
+            amenities={amenityStats}
             t={t}
             onTogglePin={togglePin}
             onClose={() => (place.kind === "commune" ? clearCommune() : clearAll())}
@@ -364,12 +397,18 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
         <div className="tooltip" style={{ left: hover.x + 14, top: hover.y + 14 }} role="tooltip" data-testid="tooltip">
           <strong>{hoverInfo.name}</strong>
           {hoverInfo.wilaya && <span className="muted small"> · {hoverInfo.wilaya}</span>}
-          <div>
-            {fmtRange(hoverInfo.r, lang)} <span className="muted">{unit}</span>
-          </div>
-          <div className="muted small">
-            {natureName} · {t(`zone.${filters.zone}`)}
-          </div>
+          {hoverInfo.known ? (
+            <>
+              <div>
+                {fmtRange(hoverInfo.r!, lang)} <span className="muted">{unit}</span>
+              </div>
+              <div className="muted small">
+                {natureName} · {t(`zone.${filters.zone}`)}
+              </div>
+            </>
+          ) : (
+            <div className="muted small">{t("tooltip.noData")}</div>
+          )}
         </div>
       )}
 

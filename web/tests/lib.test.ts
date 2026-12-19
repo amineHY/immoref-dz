@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { attribution, fillScale, visibleLayers } from "../src/lib/basemap";
 import { buildScale, rampColor, RAMP } from "../src/lib/color";
 import { rowsToCsv } from "../src/lib/csv";
 import { fmtCompact, fmtPct, fmtRange, normalize } from "../src/lib/format";
@@ -189,5 +190,27 @@ describe("csv & i18n", () => {
     expect(translate("en", "panel.ranking.communes", { name: "Alger" })).toBe("Communes of Alger");
     expect(translate("ar", "legend.note")).toBe(translate("en", "legend.note"));
     expect(translate("fr", "cle.inconnue")).toBe("cle.inconnue");
+  });
+});
+
+describe("basemap", () => {
+  it("choisit les calques selon le fond et le thème", () => {
+    expect(visibleLayers("plan", "light")).toEqual({ base: ["bm-light"], labels: ["bm-light-labels"], hillshade: 0.3 });
+    expect(visibleLayers("relief", "dark").hillshade).toBe(0.9);
+    expect(visibleLayers("satellite", "light").base).toEqual(["bm-sat"]);
+    expect(visibleLayers("none", "dark")).toEqual({ base: [], labels: [], hillshade: 0 });
+  });
+
+  it("opacité pleine sans fond, bornée sinon", () => {
+    expect(fillScale("none", 0.3)).toBe(1);
+    expect(fillScale("plan", 0)).toBe(0.15);
+    expect(fillScale("plan", 5)).toBe(1);
+  });
+
+  it("cite les sources utilisées", () => {
+    expect(attribution("none", false)).toBe("");
+    expect(attribution("satellite", false)).toContain("Esri");
+    expect(attribution("plan", false)).toContain("OpenStreetMap");
+    expect(attribution("plan", true)).toContain("ODbL");
   });
 });

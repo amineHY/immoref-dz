@@ -1,7 +1,8 @@
 import { fmtPct, fmtRange } from "../lib/format";
 import { natureLabel } from "../lib/i18n";
 import { measureOf, pctDiff, rangeFor, ZONE_ORDER } from "../lib/query";
-import type { Dataset, Filters, Lang } from "../lib/types";
+import { AMENITY_COLOR, AMENITY_KINDS } from "../lib/basemap";
+import type { AmenityStats, Dataset, Filters, Lang } from "../lib/types";
 import { nationalValue, placeName, valuesOf, wilayaOf, type Place, type View } from "../lib/view";
 import type { T } from "./Filters";
 import { Estimator } from "./Estimator";
@@ -16,13 +17,14 @@ interface Props {
   unit: string;
   pinned: boolean;
   canPin: boolean;
+  amenities?: AmenityStats | null;
   t: T;
   onTogglePin: () => void;
   onClose: () => void;
   onOpenWilaya: (code: string) => void;
 }
 
-export function DetailPanel({ ds, place, filters, view, lang, unit, pinned, canPin, t, onTogglePin, onClose, onOpenWilaya }: Props) {
+export function DetailPanel({ ds, place, filters, view, lang, unit, pinned, canPin, amenities, t, onTogglePin, onClose, onOpenWilaya }: Props) {
   const name = placeName(ds, place);
   const wilayaCode = wilayaOf(ds, place);
   const wilaya = wilayaCode ? ds.wilayaByCode.get(wilayaCode) : undefined;
@@ -48,6 +50,10 @@ export function DetailPanel({ ds, place, filters, view, lang, unit, pinned, canP
   const catMax = Math.max(0, ...categories.map(({ r }) => r.hi ?? r.lo ?? 0));
   const typeLabel = nature?.types.find((x) => x.id === filters.type)?.label ?? "";
   const communeCount = place.kind === "wilaya" ? wilaya?.communesPriced : undefined;
+
+  const hasGeometry = place.kind === "wilaya" || ds.communes[place.id]?.g === 1;
+  const counts = amenities && hasGeometry ? ((place.kind === "wilaya" ? amenities.wilayas[place.id] : amenities.communes[place.id]) ?? {}) : null;
+  const countTotal = counts ? AMENITY_KINDS.reduce((n, k) => n + (counts[k] ?? 0), 0) : 0;
 
   return (
     <section className="card detail" aria-label={name} data-testid="detail">
@@ -94,6 +100,23 @@ export function DetailPanel({ ds, place, filters, view, lang, unit, pinned, canP
       )}
 
       {place.kind === "commune" && ds.communes[place.id]?.g === 0 && <p className="muted small">{t("detail.noMap")}</p>}
+
+      {counts && (
+        <div className="amenity-summary" data-testid="detail-amenities">
+          <h4>{t("detail.amenities")}</h4>
+          {countTotal === 0 ? (
+            <p className="muted small">{t("detail.amenities.none")}</p>
+          ) : (
+            <ul>
+              {AMENITY_KINDS.filter((k) => counts[k]).map((k) => (
+                <li key={k}>
+                  <span className="dot" style={{ background: AMENITY_COLOR[k] }} aria-hidden="true" /> {t(`amenity.${k}`)} <strong>{counts[k]}</strong>
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+      )}
 
       <h4>{t("detail.zones")}</h4>
       <div className="bars">

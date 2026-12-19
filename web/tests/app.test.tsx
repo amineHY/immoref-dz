@@ -5,7 +5,9 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 import App from "../src/App";
 import { AboutModal } from "../src/components/AboutModal";
 import { Estimator } from "../src/components/Estimator";
+import { DetailPanel } from "../src/components/DetailPanel";
 import { Filters } from "../src/components/Filters";
+import { MapLayers } from "../src/components/MapLayers";
 import { RangeBar } from "../src/components/RangeBar";
 import { SearchBox } from "../src/components/SearchBox";
 import { buildSearchIndex } from "../src/lib/search";
@@ -29,12 +31,14 @@ function stubFetch(failures = 0) {
 }
 // MapLibre exige WebGL : on le remplace par un stub qui expose les callbacks.
 vi.mock("../src/components/MapView", () => ({
-  MapView: (p: { selection: { wilaya: string | null }; onSelect: (k: "wilaya" | "commune", id: string) => void; onReset: () => void }) => (
+  MapView: (p: { selection: { wilaya: string | null }; onSelect: (k: "wilaya" | "commune", id: string) => void; onReset: () => void; onHover: (h: unknown) => void }) => (
     <div data-testid="map-stub" data-wilaya={p.selection.wilaya ?? ""}>
       <button onClick={() => p.onSelect("wilaya", "DZ-16")}>stub-alger</button>
       <button onClick={() => p.onSelect("commune", "c")}>stub-commune</button>
       <button onClick={() => p.onSelect("wilaya", "DZ-06")}>stub-bejaia</button>
       <button onClick={p.onReset}>stub-reset</button>
+      <button onClick={() => p.onHover({ kind: "commune", id: "69997007B1", name: "?????", x: 10, y: 10 })}>stub-hover-orphan</button>
+      <button onClick={() => p.onHover({ kind: "commune", id: "c", name: "Sidi M'Hamed", x: 10, y: 10 })}>stub-hover-known</button>
     </div>
   ),
 }));
@@ -48,6 +52,41 @@ beforeEach(() => {
 });
 
 describe("composants", () => {
+  it("MapLayers : fond, transparence et équipements pilotent les callbacks", async () => {
+    const onBasemap = vi.fn();
+    const onOpacity = vi.fn();
+    const onKinds = vi.fn();
+    const stats = { generated: "", total: { sante: 2846 }, wilayas: {}, communes: {} };
+    const { rerender } = render(<MapLayers basemap="plan" opacity={0.7} kinds={["ecole"]} stats={stats} t={t} onBasemap={onBasemap} onOpacity={onOpacity} onKinds={onKinds} />);
+    await userEvent.click(screen.getByTestId("basemap-satellite"));
+    expect(onBasemap).toHaveBeenCalledWith("satellite");
+    fireEvent.change(screen.getByTestId("opacity"), { target: { value: "40" } });
+    expect(onOpacity).toHaveBeenCalledWith(0.4);
+    await userEvent.click(screen.getByTestId("amenity-sante"));
+    expect(onKinds).toHaveBeenCalledWith(["ecole", "sante"]);
+    await userEvent.click(screen.getByTestId("amenity-ecole"));
+    expect(onKinds).toHaveBeenCalledWith([]);
+    expect(screen.getByText("2 846")).toBeInTheDocument();
+    rerender(<MapLayers basemap="none" opacity={0.7} kinds={[]} stats={null} t={t} onBasemap={onBasemap} onOpacity={onOpacity} onKinds={onKinds} />);
+    expect(screen.queryByTestId("opacity")).not.toBeInTheDocument();
+  });
+
+  it("DetailPanel : équipements recensés, ou signal de zone peu habitée", () => {
+    const ds = sampleDataset();
+    const id = Object.keys(ds.communes).find((k) => ds.communes[k].g === 1)!;
+    const view = { series: 0 } as never;
+    const render1 = (amenities: unknown) =>
+      render(
+        <DetailPanel ds={ds} place={{ kind: "commune", id }} filters={{ nature: "individuel", type: "economique", zone: "all", measure: "mid" }} view={view} lang="fr" unit="DA/m²" pinned={false} canPin amenities={amenities as never} t={t} onTogglePin={() => {}} onClose={() => {}} onOpenWilaya={() => {}} />,
+      );
+    const full = render1({ generated: "", total: {}, wilayas: {}, communes: { [id]: { sante: 3, mosquee: 5 } } });
+    expect(screen.getByTestId("detail-amenities")).toHaveTextContent("Hôpitaux et cliniques 3");
+    expect(screen.getByTestId("detail-amenities")).toHaveTextContent("Mosquées 5");
+    full.unmount();
+    render1({ generated: "", total: {}, wilayas: {}, communes: {} });
+    expect(screen.getByTestId("detail-amenities")).toHaveTextContent("peu ou pas habitée");
+  });
+
   it("Filters : changer de nature choisit une catégorie valide", async () => {
     const ds = sampleDataset();
     const onChange = vi.fn();
@@ -170,6 +209,24 @@ describe("App", () => {
     expect(screen.getByTestId("detail-title")).toHaveTextContent("Béjaïa");
     act(() => window.history.back());
     await vi.waitFor(() => expect(screen.getByTestId("detail-title")).toHaveTextContent("Alger"));
+  });
+
+  it("infobulle : un territoire sans prix n'affiche ni identifiant ni fourchette", async () => {
+    render(<App />);
+    await screen.findByTestId("rank-list");
+    await userEvent.click(screen.getByText("stub-hover-orphan"));
+    const tip = screen.getByTestId("tooltip");
+    expect(tip).toHaveTextContent("Commune non identifiée");
+    expect(tip).toHaveTextContent("Pas de prix rattaché");
+    expect(tip).not.toHaveTextContent("69997007B1");
+    await userEvent.click(screen.getByText("stub-hover-known"));
+    expect(screen.getByTestId("tooltip")).toHaveTextContent("DA/m²");
+  });
+
+  it("le classement affiche « Tout (N) » et non un nombre seul", async () => {
+    render(<App />);
+    await screen.findByTestId("rank-list");
+    expect(screen.getByTestId("rank-all")).toHaveTextContent(/^Tout \(\d+\)$/);
   });
 
   it("français par défaut, même si le navigateur est en anglais", async () => {

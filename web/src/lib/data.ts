@@ -1,4 +1,4 @@
-import type { Aggregates, CommuneRecord, Dataset, Meta } from "./types";
+import type { Aggregates, AmenityStats, CommuneRecord, Dataset, Meta } from "./types";
 
 export function buildDataset(
   meta: Meta,
@@ -39,4 +39,14 @@ export function seriesIndex(ds: Dataset, nature: string, type: string): number |
 
 export function unitOf(ds: Dataset, nature: string): string {
   return ds.meta.natures.find((x) => x.id === nature)?.unit ?? "DA/m²";
+}
+
+/** Statistiques d'équipements (OpenStreetMap) : facultatives, le site fonctionne sans. */
+export async function loadAmenityStats(base = import.meta.env.BASE_URL): Promise<AmenityStats | null> {
+  try {
+    const stats = await getJson<AmenityStats>(`${base}data/amenities_stats.json`);
+    return stats?.total && stats.wilayas && stats.communes ? stats : null;
+  } catch {
+    return null;
+  }
 }

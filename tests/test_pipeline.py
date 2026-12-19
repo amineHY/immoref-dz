@@ -101,3 +101,55 @@ def test_match_communes_is_scoped_to_wilaya_and_one_to_one():
     )
     m = match_communes(priced, geo)
     assert m == {("DZ-19", "ain azel"): "g1", ("DZ-05", "ain azel"): "g2", ("DZ-02", "chlef"): "g3"}
+
+
+# --- équipements OpenStreetMap -------------------------------------------------
+
+
+def test_amenities_points_dedup_et_noms():
+    from immoref.amenities import elements_to_points
+
+    els = [
+        {"type": "node", "lon": 3.0, "lat": 36.7, "tags": {"name": "CHU Mustapha", "name:fr": "Hôpital Mustapha"}},
+        {"type": "way", "center": {"lon": 3.00001, "lat": 36.70001}, "tags": {"name": "doublon"}},
+        {"type": "node", "lon": 4.0, "lat": 35.0},
+        {"type": "relation", "tags": {}},  # sans coordonnées
+    ]
+    pts = elements_to_points("sante", els)
+    assert pts == [(3.0, 36.7, "Hôpital Mustapha"), (4.0, 35.0, "")]
+    assert all(p[2] == "" for p in elements_to_points("mosquee", els))
+
+
+def test_amenities_comptage_par_polygone_et_hors_pays():
+    from shapely.geometry import box
+
+    from immoref.amenities import compute
+    from immoref.geo import GeoCommune
+
+    communes = [GeoCommune("c1", "A", "DZ-01", box(0, 0, 1, 1)), GeoCommune("c2", "B", "DZ-01", box(1, 0, 2, 1))]
+    provinces = {"DZ-01": box(0, 0, 2, 1)}
+    pts = {"ecole": [(0.5, 0.5, ""), (1.5, 0.5, ""), (1.6, 0.6, ""), (9.0, 9.0, "")], "sante": [(0.2, 0.2, "H")]}
+    geojson, stats = compute(pts, communes, provinces)
+    assert stats["communes"] == {"c1": {"ecole": 1, "sante": 1}, "c2": {"ecole": 2}}
+    assert stats["wilayas"]["DZ-01"] == {"ecole": 3, "sante": 1}
+    assert stats["total"] == {"ecole": 3, "sante": 1}
+    assert len(geojson["features"]) == 4  # le point hors d'Algérie est écarté
+
+
+def test_amenities_overpass_bascule_de_miroir_apres_echec(monkeypatch):
+    import urllib.error
+
+    from immoref import amenities
+
+    monkeypatch.setattr(amenities.time, "sleep", lambda s: None)
+    calls = []
+
+    def post(url, query):
+        calls.append(url)
+        if len(calls) < 3:
+            raise urllib.error.URLError("saturé")
+        return {"elements": [{"type": "node", "lon": 1, "lat": 1}]}
+
+    out = amenities.fetch_elements("ecole", post=post, endpoints=("a", "b"))
+    assert len(out) == 1
+    assert calls == ["a", "b", "a"]
