@@ -205,6 +205,53 @@ test.describe("Immoref DZ — parcours principal", () => {
     await page.screenshot({ path: "test-results/screens/relief-amenities.png" });
   });
 
+  test.describe("ma position", () => {
+    test.use({ permissions: ["geolocation"], geolocation: { latitude: 36.7538, longitude: 3.0588 } });
+
+    test("projette ma position sur la carte et sélectionne ma wilaya", async ({ page }) => {
+      await page.goto("/");
+      const map = page.getByTestId("map");
+      await expect(map).toHaveAttribute("data-ready", "true", { timeout: 30_000 });
+      await page.getByTestId("locate").click();
+      await expect(map).toHaveAttribute("data-located", "true");
+      await expect(page.getByTestId("locate-toast")).toContainText("Vous êtes ici");
+      await expect(map).toHaveAttribute("data-wilaya", "DZ-16");
+      await expect(page.getByTestId("detail")).toBeVisible();
+      // le point bleu est bien sur la carte, au centre de la vue
+      await page.waitForTimeout(1200);
+      const px = await map.evaluate((el) => {
+        const m = (el as unknown as { __map: { project: (p: number[]) => { x: number; y: number }; querySourceFeatures: (s: string) => unknown[] } }).__map;
+        return { n: m.querySourceFeatures("me").length, ...m.project([3.0588, 36.7538]) };
+      });
+      expect(px.n).toBeGreaterThan(0);
+      expect(px.x).toBeGreaterThan(0);
+      expect(px.y).toBeGreaterThan(0);
+      await page.screenshot({ path: "test-results/screens/located.png" });
+    });
+  });
+
+  test.describe("ma position hors d'Algérie", () => {
+    test.use({ permissions: ["geolocation"], geolocation: { latitude: 48.8566, longitude: 2.3522 } });
+    test("prévient sans sélectionner de wilaya", async ({ page }) => {
+      await page.goto("/");
+      await expect(page.getByTestId("map")).toHaveAttribute("data-ready", "true", { timeout: 30_000 });
+      await page.getByTestId("locate").click();
+      await expect(page.getByTestId("locate-toast")).toContainText("hors d'Algérie");
+      await expect(page.getByTestId("map")).toHaveAttribute("data-wilaya", "");
+    });
+  });
+
+  test("localisation refusée : message explicite", async ({ page, context }) => {
+    await context.clearPermissions();
+    await page.addInitScript(() => {
+      navigator.geolocation.getCurrentPosition = (_ok, ko) => ko?.({ code: 1, PERMISSION_DENIED: 1, message: "denied" } as GeolocationPositionError);
+    });
+    await page.goto("/");
+    await expect(page.getByTestId("map")).toHaveAttribute("data-ready", "true", { timeout: 30_000 });
+    await page.getByTestId("locate").click();
+    await expect(page.getByTestId("locate-toast")).toContainText("Localisation refusée");
+  });
+
   test("les données ouvertes sont téléchargeables", async ({ request }) => {
     const res = await request.get("/data/prix_communes.csv");
     expect(res.ok()).toBe(true);

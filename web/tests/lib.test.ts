@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { bboxIndex, circlePolygon, featureAt, inBBox, pointInGeometry, ALGERIA_BBOX } from "../src/lib/geo";
 import { attribution, fillScale, visibleLayers } from "../src/lib/basemap";
 import { buildScale, rampColor, RAMP } from "../src/lib/color";
 import { rowsToCsv } from "../src/lib/csv";
@@ -212,5 +213,39 @@ describe("basemap", () => {
     expect(attribution("satellite", false)).toContain("Esri");
     expect(attribution("plan", false)).toContain("OpenStreetMap");
     expect(attribution("plan", true)).toContain("ODbL");
+  });
+});
+
+describe("géolocalisation", () => {
+  const square = (x: number, y: number, s = 2) => [[[x, y], [x + s, y], [x + s, y + s], [x, y + s], [x, y]]];
+  const holey = { type: "Polygon", coordinates: [...square(0, 0, 10), ...square(4, 4, 2)] };
+
+  it("point dans polygone : trous et multipolygones", () => {
+    expect(pointInGeometry(holey, 1, 1)).toBe(true);
+    expect(pointInGeometry(holey, 5, 5)).toBe(false);
+    expect(pointInGeometry(holey, 11, 1)).toBe(false);
+    const multi = { type: "MultiPolygon", coordinates: [square(0, 0), square(10, 10)] };
+    expect(pointInGeometry(multi, 11, 11)).toBe(true);
+    expect(pointInGeometry(multi, 5, 5)).toBe(false);
+    expect(pointInGeometry(null, 0, 0)).toBe(false);
+  });
+
+  it("trouve le territoire qui contient la position", () => {
+    const feats = [
+      { properties: { id: "a", w: "DZ-01" }, geometry: { type: "Polygon", coordinates: square(0, 0) } },
+      { properties: { id: "b", w: "DZ-02" }, geometry: { type: "Polygon", coordinates: square(5, 5) } },
+    ];
+    const boxes = bboxIndex(feats as never);
+    expect(featureAt(feats, boxes, 6, 6)?.properties?.id).toBe("b");
+    expect(featureAt(feats, boxes, 3.5, 3.5)).toBeNull();
+  });
+
+  it("reconnaît une position en Algérie et trace le cercle de précision", () => {
+    expect(inBBox(ALGERIA_BBOX, 3.06, 36.75)).toBe(true);
+    expect(inBBox(ALGERIA_BBOX, 2.35, 48.85)).toBe(false);
+    const ring = circlePolygon(3, 36, 1000)[0];
+    expect(ring[0]).toEqual(ring[ring.length - 1]);
+    const dLat = Math.max(...ring.map((p) => p[1])) - 36;
+    expect(dLat * 111_320).toBeCloseTo(1000, -1);
   });
 });

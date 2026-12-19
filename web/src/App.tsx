@@ -284,7 +284,15 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
         onSelect={select}
         onClear={() => (selection.commune ? clearCommune() : undefined)}
         onReset={clearAll}
-        labels={{ zoomIn: t("map.zoomIn"), zoomOut: t("map.zoomOut"), reset: t("map.reset"), controls: t("map.controls"), noWebgl: t("map.noWebgl") }}
+        labels={{ zoomIn: t("map.zoomIn"), zoomOut: t("map.zoomOut"), reset: t("map.reset"), controls: t("map.controls"),
+          noWebgl: t("map.noWebgl"),
+          locate: t("map.locate"),
+          locating: t("map.locating"),
+          locateFound: t("map.locateFound"),
+          locateOutside: t("map.locateOutside"),
+          locateDenied: t("map.locateDenied"),
+          locateUnavailable: t("map.locateUnavailable"),
+        }}
         onHover={setHover}
         padding={padding}
       />

@@ -3,7 +3,7 @@ import "maplibre-gl/dist/maplibre-gl.css";
 import { useEffect, useRef, useState } from "react";
 import { NO_DATA_COLOR } from "../lib/color";
 import { AMENITY_COLOR, AMENITY_KINDS, attribution, DEM_TILES, RASTER_SOURCES, visibleLayers } from "../lib/basemap";
-import { bboxIndex, type BBox } from "../lib/geo";
+import { ALGERIA_BBOX, bboxIndex, circlePolygon, featureAt, inBBox, type AreaFeature, type BBox } from "../lib/geo";
 import type { AmenityKind, BasemapId, Dataset, Selection, Theme } from "../lib/types";
 import type { View } from "../lib/view";
 
@@ -31,7 +31,19 @@ interface Props {
   onClear: () => void;
   onHover: (h: HoverInfo | null) => void;
   onReset: () => void;
-  labels: { zoomIn: string; zoomOut: string; reset: string; controls: string; noWebgl: string };
+  labels: {
+    zoomIn: string;
+    zoomOut: string;
+    reset: string;
+    controls: string;
+    noWebgl: string;
+    locate: string;
+    locating: string;
+    locateFound: string; // contient {name}
+    locateOutside: string;
+    locateDenied: string;
+    locateUnavailable: string;
+  };
   /** marges (px) laissées libres par les panneaux flottants */
   padding: { top: number; bottom: number; left: number; right: number };
 }
@@ -84,6 +96,10 @@ export function MapView({ ds, view, selection, theme, basemap, fillScale, amenit
   const latest = useRef({ onSelect, onClear, onHover, padding, selection, ds, fillScale, amenityKinds, amenityNames });
   latest.current = { onSelect, onClear, onHover, padding, selection, ds, fillScale, amenityKinds, amenityNames };
   const amenitiesLoaded = useRef(false);
+  const areas = useRef<{ communes: AreaFeature[]; wilayas: AreaFeature[]; wilayaBoxes: Map<string, BBox> }>({ communes: [], wilayas: [], wilayaBoxes: new Map() });
+  const toastTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
+  const [locating, setLocating] = useState(false);
+  const [toast, setToast] = useState<{ text: string; error: boolean } | null>(null);
   const [amenityTip, setAmenityTip] = useState<{ x: number; y: number; text: string } | null>(null);
   const [ready, setReady] = useState(false);
   const [failed, setFailed] = useState(false);
@@ -147,6 +163,7 @@ export function MapView({ ds, view, selection, theme, basemap, fillScale, amenit
         ]);
         if (disposed) return;
         bboxes.current = bboxIndex(com.features);
+        areas.current = { communes: com.features, wilayas: wil.features, wilayaBoxes: bboxIndex(wil.features) };
         map.addSource("wilayas", { type: "geojson", data: wil, promoteId: "id" });
         map.addSource("communes", { type: "geojson", data: com, promoteId: "id" });
         const color = ["coalesce", ["feature-state", "c"], NO_DATA_COLOR.dark];
@@ -217,6 +234,15 @@ export function MapView({ ds, view, selection, theme, basemap, fillScale, amenit
             },
           });
         }
+        map.addSource("me", { type: "geojson", data: EMPTY_FC as never });
+        map.addLayer({ id: "me-accuracy", type: "fill", source: "me", filter: ["==", ["geometry-type"], "Polygon"], paint: { "fill-color": "#2563eb", "fill-opacity": 0.15, "fill-outline-color": "#2563eb" } });
+        map.addLayer({
+          id: "me-dot",
+          type: "circle",
+          source: "me",
+          filter: ["==", ["geometry-type"], "Point"],
+          paint: { "circle-radius": 8, "circle-color": "#2563eb", "circle-stroke-color": "#ffffff", "circle-stroke-width": 3 },
+        });
         setReady(true);
       } catch {
         if (!disposed) setFailed(true);
@@ -390,6 +416,57 @@ export function MapView({ ds, view, selection, theme, basemap, fillScale, amenit
     }
   }, [selection.wilaya, selection.commune, ready]);
 
+  const say = (text: string, error = false) => {
+    clearTimeout(toastTimer.current);
+    setToast({ text, error });
+    toastTimer.current = setTimeout(() => setToast(null), 7000);
+  };
+  useEffect(() => () => clearTimeout(toastTimer.current), []);
+
+  /** Position GPS -> point bleu sur la carte, puis sélection de la commune (ou wilaya) où l'on se trouve. */
+  const locate = () => {
+    const map = mapRef.current;
+    if (!map || !map.getSource("me")) return;
+    if (!navigator.geolocation) return say(labels.locateUnavailable, true);
+    setLocating(true);
+    clearTimeout(toastTimer.current);
+    setToast({ text: labels.locating, error: false });
+    navigator.geolocation.getCurrentPosition(
+      ({ coords }) => {
+        setLocating(false);
+        const { longitude: lng, latitude: lat, accuracy } = coords;
+        (map.getSource("me") as maplibregl.GeoJSONSource).setData({
+          type: "FeatureCollection",
+          features: [
+            { type: "Feature", properties: {}, geometry: { type: "Polygon", coordinates: circlePolygon(lng, lat, Math.min(accuracy || 0, 5000)) } },
+            { type: "Feature", properties: {}, geometry: { type: "Point", coordinates: [lng, lat] } },
+          ],
+        } as never);
+        if (box.current) box.current.dataset.located = "true";
+        if (!inBBox(ALGERIA_BBOX, lng, lat)) {
+          map.flyTo({ center: [lng, lat], zoom: 8, duration: 900 });
+          return say(labels.locateOutside, true);
+        }
+        const { ds, selection: sel } = latest.current;
+        const commune = featureAt(areas.current.communes, bboxes.current, lng, lat);
+        const wilayaId = commune?.properties?.w ?? featureAt(areas.current.wilayas, areas.current.wilayaBoxes, lng, lat)?.properties?.id;
+        const communeId = commune?.properties?.id;
+        const priced = communeId != null && ds.communes[communeId] != null;
+        const target = priced ? { kind: "commune" as const, id: communeId } : wilayaId ? { kind: "wilaya" as const, id: wilayaId } : null;
+        const unchanged = target && (target.kind === "commune" ? sel.commune === target.id : sel.wilaya === target.id && !sel.commune);
+        if (target && !unchanged) latest.current.onSelect(target.kind, target.id);
+        else map.flyTo({ center: [lng, lat], zoom: Math.max(map.getZoom(), 10), duration: 900 });
+        const place = (priced ? ds.communes[communeId as string]?.n : undefined) || commune?.properties?.n || ds.wilayaByCode.get(wilayaId ?? "")?.name || "";
+        say(labels.locateFound.replace("{name}", place));
+      },
+      (err) => {
+        setLocating(false);
+        say(err.code === err.PERMISSION_DENIED ? labels.locateDenied : labels.locateUnavailable, true);
+      },
+      { enableHighAccuracy: true, timeout: 12_000, maximumAge: 60_000 },
+    );
+  };
+
   return (
     <div className="map-wrap">
       <div
@@ -415,6 +492,11 @@ export function MapView({ ds, view, selection, theme, basemap, fillScale, amenit
       <div className="map-attrib" data-testid="map-attrib">
         {attribution(basemap, amenityKinds.length > 0)}
       </div>
+      {toast && (
+        <div className={`map-toast${toast.error ? " error" : ""}`} role="status" data-testid="locate-toast">
+          {toast.text}
+        </div>
+      )}
       <div className="map-controls" role="group" aria-label={labels.controls}>
         <button type="button" onClick={() => mapRef.current?.zoomIn({ duration: 250 })} aria-label={labels.zoomIn} title={labels.zoomIn} data-testid="zoom-in">
           +
@@ -433,6 +515,13 @@ export function MapView({ ds, view, selection, theme, basemap, fillScale, amenit
           data-testid="zoom-reset"
         >
           ⌂
+        </button>
+        <button type="button" onClick={locate} disabled={!ready || locating} aria-label={labels.locate} title={labels.locate} className={locating ? "busy" : ""} data-testid="locate">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="7" />
+            <circle cx="12" cy="12" r="2.5" fill="currentColor" />
+            <path d="M12 1v4M12 19v4M1 12h4M19 12h4" />
+          </svg>
         </button>
       </div>
     </div>
