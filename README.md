@@ -1,0 +1,117 @@
+# Immoref DZ — la carte des prix de référence immobiliers en Algérie
+
+> Explorez, wilaya par wilaya et commune par commune, les **tranches basse et haute** des valeurs de référence
+> immobilières publiées par la Direction Générale des Impôts (DGI) — par type de bien, standing et zone.
+
+**Immoref DZ** transforme 58 PDF de barèmes (un par wilaya) en une application web fluide et ouverte :
+carte vectorielle (MapLibre GL), filtres instantanés, classements, comparaison, estimateur, export CSV,
+interface FR / EN / العربية, thème clair / sombre, partage par lien.
+
+*English summary: an open-source, fully automated pipeline (PDF → clean open data → interactive map) that lets
+anyone explore Algerian real-estate reference price ranges per wilaya and commune. Code in this repo, data in
+`data/processed/`. See "Démarrage rapide" below.*
+
+> ⚠️ **Ces montants sont des valeurs fiscales de référence (termes de référence « FTR »), pas des prix de transaction du
+> marché.** Ils donnent un ordre de grandeur et ne remplacent ni une expertise, ni un acte notarié.
+
+## Démarrage rapide
+
+Prérequis : [uv](https://docs.astral.sh/uv/) (Python ≥ 3.11) et Node.js ≥ 20.
+
+```bash
+make install     # dépendances Python + web
+make web-dev     # génère les données si besoin, puis lance http://localhost:5173
+```
+
+Autres commandes (`make help` pour la liste) :
+
+| Commande | Rôle |
+| --- | --- |
+| `make data` | PDF → `data/interim` → `web/public/data` + `data/processed` (≈ 40 s) |
+| `make test` | tests du pipeline (pytest) + typage et tests web (Vitest) |
+| `make e2e` | tests de bout en bout dans Chromium (Playwright) |
+| `make web-build` | build de production dans `web/dist` |
+| `make all` | données + tests + build |
+
+## Fonctionnalités
+
+- **Carte fluide** : wilayas → communes avec zoom progressif, couleurs par rang (robustes aux valeurs extrêmes).
+- **Navigation à la SeLoger** : un clic sur une wilaya zoome dessus en gardant le reste du pays visible (atténué) ; on peut cliquer une autre wilaya directement, zoomer/dézoomer (molette, boutons +/−, double-clic), revenir via le fil d'Ariane, le bouton « Algérie », Échap ou le bouton Précédent du navigateur.
+- **Fond de carte réel** : plan, relief (ombrage du terrain), satellite ou aucun, avec transparence réglable des couleurs — on voit montagnes et déserts sous les prix.
+- **Équipements OpenStreetMap** (hôpitaux/cliniques, écoles, universités, mosquées) activables sur la carte ; la fiche d'un lieu indique le nombre d'équipements recensés et signale les zones sans aucun équipement (probablement peu ou pas habitées).
+- **Ma position** : le bouton ⌖ de la carte (géolocalisation du navigateur) affiche un point bleu avec le cercle de précision, zoome sur votre commune et ouvre sa fiche. La position reste dans le navigateur, elle n'est jamais envoyée ni stockée.
+- **Interface en français** par défaut (EN et عربي disponibles).
+- **Filtres** : type de bien (individuel, collectif, commercial, hangar, terrain nu, agricole), standing / catégorie
+  (standing, amélioré, économique, précaire, artères…), zone (centre-ville, résidentielle, périphérique, éloignement),
+  valeur affichée (tranche basse / milieu / tranche haute).
+- **Fiche lieu** : fourchette par zone et par catégorie, écart à la médiane de la wilaya / nationale.
+- **Estimateur** : surface × fourchette = valeur fiscale estimée.
+- **Comparaison** de 3 lieux, **classements** (plus chères / plus abordables), **recherche** (`/`), **export CSV**.
+- **Lien partageable** : tout l'état est dans l'URL (`#n=collectif&t=standing&z=centre_ville&w=DZ-16`).
+- **Données ouvertes** : `data/processed/prix_communes.csv` (téléchargeable depuis l'app).
+- Accessible (clavier, ARIA, `prefers-reduced-motion`), responsive (mobile : onglets Carte / Classement), RTL pour l'arabe.
+
+## Architecture
+
+```mermaid
+flowchart LR
+  A[dgi_pdfs/*.pdf] -->|pdfplumber| B[extract<br/>data/interim/extracted_raw.csv]
+  B --> C[clean<br/>natures, catégories, nombres, qualité]
+  C --> D[geo<br/>rattachement commune ↔ polygone]
+  G[reference_data/geo] --> D
+  O[OpenStreetMap / Overpass] -->|immoref amenities| P[(data/processed<br/>amenities.geojson, stats)]
+  P --> E
+  D --> E[build]
+  E --> F[(web/public/data<br/>meta, prices, aggregates, geo)]
+  E --> H[(data/processed<br/>prix_communes.csv, quality.json)]
+  F --> W[web/ · React + MapLibre]
+```
+
+```
+src/immoref/      pipeline Python (extract, clean, catalog, geo, build, cli)
+reference_data/   wilayas, fonds de carte, corrections manuelles (commune_overrides.csv)
+dgi_pdfs/         barèmes DGI d'origine (58 wilayas)
+data/processed/   données ouvertes générées (CSV + rapport qualité)
+web/              application (Vite, React 19, TypeScript, MapLibre GL)
+legacy/           anciens scripts Docling (conservés pour mémoire)
+```
+
+### Équipements (OpenStreetMap)
+
+`make amenities` interroge l'API Overpass (miroir `overpass.openstreetmap.fr`, repli `overpass-api.de`), déduplique les points,
+les rattache aux polygones de communes et écrit `data/processed/amenities.geojson` + `amenities_stats.json`.
+Ces fichiers sont versionnés : `make build` et la CI fonctionnent sans réseau. Relancer `make amenities` pour les actualiser.
+L'exhaustivité d'OpenStreetMap varie selon les régions : un décompte nul est un indice, pas une preuve.
+
+### Qualité des données
+
+Le pipeline écrit `data/processed/quality.json`. État actuel : **58/58 wilayas, 1 546 communes chiffrées,
+96,8 % rattachées à un polygone**. Les communes restantes (~50) correspondent à des polygones sans nom dans le fond de carte :
+elles restent disponibles dans les classements. Les valeurs nulles ou incohérentes (min > max) sont écartées et comptées.
+Trois wilayas (Mostaganem, Ouargla, Tissemsilt) publient encore le barème 2023-2024.
+
+## Contribuer
+
+- **Rattacher une commune à son polygone** : ajoutez une ligne `wilaya_code,commune,geo_id` dans
+  `reference_data/commune_overrides.csv`, puis `make build`.
+- **Nouvelle période / nouveau PDF** : déposez-le dans `dgi_pdfs/` (nom contenant « wilaya de … »), `make data`.
+- **Tests** : `make test` doit rester vert ; ajoutez un test avec chaque correction.
+
+## Tests
+
+| Niveau | Outil | Où |
+| --- | --- | --- |
+| Pipeline (extraction, nettoyage, rattachement) | pytest | `tests/` |
+| Logique front (requêtes, couleurs, URL, recherche, i18n) | Vitest | `web/tests/lib.test.ts` |
+| Composants et application (jsdom) | Testing Library | `web/tests/app.test.tsx` |
+| Contrat pipeline → web (données réellement générées) | Vitest | `web/tests/data-contract.test.ts` |
+| Parcours utilisateur (WebGL réel, mobile, erreurs) | Playwright | `web/e2e/` |
+
+## Sources et licence
+
+Données : Direction Générale des Impôts (Algérie), termes de référence FTR — transactions d'immeubles.
+Limites administratives : [geoBoundaries](https://www.geoboundaries.org/) (ADM1 / ADM3).
+Fond de carte : plan, relief et imagerie © Esri (HERE, Garmin, Maxar, Earthstar Geographics) ; ombrage du relief : Mapzen / AWS Terrain Tiles.
+Équipements : © contributeurs [OpenStreetMap](https://www.openstreetmap.org/copyright), licence ODbL.
+Les tuiles Esri sont soumises à leurs conditions d'utilisation : pour un déploiement à fort trafic, prévoir un fournisseur dédié (clé API).
+Le code est publié sous licence MIT (voir `LICENSE`). Les données dérivées sont fournies à titre informatif, sans garantie.

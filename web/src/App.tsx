@@ -1,0 +1,426 @@
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { AboutModal } from "./components/AboutModal";
+import { Compare } from "./components/Compare";
+import { DetailPanel } from "./components/DetailPanel";
+import { Filters } from "./components/Filters";
+import { Legend } from "./components/Legend";
+import { MapView, type HoverInfo } from "./components/MapView";
+import { RankingList } from "./components/RankingList";
+import { SearchBox } from "./components/SearchBox";
+import { downloadText, rowsToCsv } from "./lib/csv";
+import { fillScale as computeFillScale } from "./lib/basemap";
+import { loadAmenityStats, loadDataset, seriesIndex, unitOf } from "./lib/data";
+import { MapLayers } from "./components/MapLayers";
+import { fmtRange } from "./lib/format";
+import { Breadcrumb } from "./components/Breadcrumb";
+import { LANGS, natureLabel, translate } from "./lib/i18n";
+import { rangeFor } from "./lib/query";
+import { buildSearchIndex, type SearchHit } from "./lib/search";
+import type { AmenityKind, AmenityStats, BasemapId, Dataset, Filters as FiltersState, Lang, Selection, Theme } from "./lib/types";
+import { decodeState, encodeState, type AppState } from "./lib/urlState";
+import { communeRows, computeView, valuesOf, wilayaRows, type Place } from "./lib/view";
+
+const MAX_COMPARE = 3;
+
+function initialTheme(): Theme {
+  const saved = typeof localStorage !== "undefined" ? localStorage.getItem("immoref.theme") : null;
+  if (saved === "light" || saved === "dark") return saved;
+  return typeof matchMedia !== "undefined" && matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+}
+
+function initialLang(): Lang {
+  const saved = typeof localStorage !== "undefined" ? localStorage.getItem("immoref.lang") : null;
+  if (saved === "fr" || saved === "en" || saved === "ar") return saved;
+  return "fr";
+}
+
+function stored<T extends string>(key: string, allowed: readonly T[], fallback: T): T {
+  const v = typeof localStorage !== "undefined" ? localStorage.getItem(key) : null;
+  return (allowed as readonly string[]).includes(v ?? "") ? (v as T) : fallback;
+}
+
+function useIsMobile(): boolean {
+  const [m, setM] = useState(() => typeof matchMedia !== "undefined" && matchMedia("(max-width: 820px)").matches);
+  useEffect(() => {
+    const mq = matchMedia("(max-width: 820px)");
+    const on = () => setM(mq.matches);
+    mq.addEventListener("change", on);
+    return () => mq.removeEventListener("change", on);
+  }, []);
+  return m;
+}
+
+export default function App() {
+  const [ds, setDs] = useState<Dataset | null>(null);
+  const [error, setError] = useState(false);
+  const [attempt, setAttempt] = useState(0);
+
+  useEffect(() => {
+    let alive = true;
+    setError(false);
+    loadDataset()
+      .then((d) => alive && setDs(d))
+      .catch(() => alive && setError(true));
+    return () => {
+      alive = false;
+    };
+  }, [attempt]);
+
+  const [lang, setLang] = useState<Lang>(initialLang);
+  const [theme, setTheme] = useState<Theme>(initialTheme);
+  const t = useCallback((k: string, v?: Record<string, string | number>) => translate(lang, k, v), [lang]);
+
+  useEffect(() => {
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+    localStorage.setItem("immoref.lang", lang);
+  }, [lang]);
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+    localStorage.setItem("immoref.theme", theme);
+  }, [theme]);
+
+  if (error) {
+    return (
+      <div className="splash" role="alert" data-testid="error">
+        <p>{t("error")}</p>
+        <button type="button" className="btn" onClick={() => setAttempt((a) => a + 1)}>
+          {t("retry")}
+        </button>
+      </div>
+    );
+  }
+  if (!ds) {
+    return (
+      <div className="splash" role="status" data-testid="loading">
+        <div className="spinner" />
+        <p>{t("loading")}</p>
+      </div>
+    );
+  }
+  return <Main ds={ds} lang={lang} setLang={setLang} theme={theme} setTheme={setTheme} t={t} />;
+}
+
+interface MainProps {
+  ds: Dataset;
+  lang: Lang;
+  setLang: (l: Lang) => void;
+  theme: Theme;
+  setTheme: (t: Theme) => void;
+  t: (k: string, v?: Record<string, string | number>) => string;
+}
+
+function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
+  const validType = useCallback(
+    (n: string, ty: string) => !!ds.meta.natures.find((x) => x.id === n)?.types.some((x) => x.id === ty),
+    [ds],
+  );
+  const sanitize = useCallback(
+    (s: AppState): AppState => {
+    const nat = ds.meta.natures.find((n) => n.id === s.filters.nature) ?? ds.meta.natures[0];
+    if (nat.id !== s.filters.nature) s.filters.nature = nat.id;
+    if (!validType(nat.id, s.filters.type)) s.filters.type = (nat.types.find((x) => x.id === "economique") ?? nat.types[0]).id;
+    if (s.selection.wilaya && !ds.wilayaByCode.has(s.selection.wilaya)) s.selection = { wilaya: null, commune: null };
+    if (s.selection.commune) {
+      const c = ds.communes[s.selection.commune];
+      s.selection = c ? { wilaya: c.w, commune: s.selection.commune } : { wilaya: s.selection.wilaya, commune: null };
+    }
+    return s;
+    },
+    [ds, validType],
+  );
+  const [state, setState] = useState<AppState>(() => sanitize(decodeState(window.location.hash, validType)));
+  const { filters, selection } = state;
+  const [compare, setCompare] = useState<Place[]>([]);
+  const [hover, setHover] = useState<HoverInfo | null>(null);
+  const [aboutOpen, setAboutOpen] = useState(false);
+  const [basemap, setBasemap] = useState<BasemapId>(() => stored("immoref.basemap", ["plan", "relief", "satellite", "none"] as const, "plan"));
+  const [opacity, setOpacity] = useState(() => {
+    const n = Number(typeof localStorage !== "undefined" ? localStorage.getItem("immoref.opacity") : null);
+    return n >= 0.2 && n <= 1 ? n : 0.7;
+  });
+  const [amenityKinds, setAmenityKinds] = useState<AmenityKind[]>([]);
+  const [amenityStats, setAmenityStats] = useState<AmenityStats | null>(null);
+  useEffect(() => {
+    let alive = true;
+    loadAmenityStats().then((s) => alive && setAmenityStats(s));
+    return () => {
+      alive = false;
+    };
+  }, []);
+  useEffect(() => {
+    localStorage.setItem("immoref.basemap", basemap);
+    localStorage.setItem("immoref.opacity", String(opacity));
+  }, [basemap, opacity]);
+  const [copied, setCopied] = useState(false);
+  const [tab, setTab] = useState<"map" | "list">("map");
+  const isMobile = useIsMobile();
+
+  // État <-> URL : un changement de lieu crée une entrée d'historique (bouton Précédent), un simple filtre non.
+  const lastPlace = useRef(`${state.selection.wilaya ?? ""}/${state.selection.commune ?? ""}`);
+  useEffect(() => {
+    const h = encodeState(state);
+    const next = h ? `#${h}` : window.location.pathname + window.location.search;
+    const key = `${state.selection.wilaya ?? ""}/${state.selection.commune ?? ""}`;
+    if (key !== lastPlace.current) {
+      lastPlace.current = key;
+      window.history.pushState(null, "", next);
+    } else {
+      window.history.replaceState(null, "", next);
+    }
+  }, [state]);
+  useEffect(() => {
+    const onPop = () => setState(sanitize(decodeState(window.location.hash, validType)));
+    window.addEventListener("popstate", onPop);
+    return () => window.removeEventListener("popstate", onPop);
+  }, [sanitize, validType]);
+
+  const index = useMemo(() => buildSearchIndex(ds), [ds]);
+  const view = useMemo(() => computeView(ds, filters, selection.wilaya), [ds, filters, selection.wilaya]);
+  const unit = unitOf(ds, filters.nature);
+  const wilayaName = useCallback((code: string) => ds.wilayaByCode.get(code)?.name ?? code, [ds]);
+
+  const setFilters = useCallback((next: Partial<FiltersState>) => setState((s) => ({ ...s, filters: { ...s.filters, ...next } })), []);
+  const setSelection = useCallback((sel: Selection) => setState((s) => ({ ...s, selection: sel })), []);
+
+  const select = useCallback(
+    (kind: "wilaya" | "commune", id: string) => {
+      if (kind === "wilaya") setSelection({ wilaya: id, commune: null });
+      else {
+        const c = ds.communes[id];
+        if (c) setSelection({ wilaya: c.w, commune: id });
+      }
+      setHover(null);
+    },
+    [ds, setSelection],
+  );
+  const clearAll = useCallback(() => setSelection({ wilaya: null, commune: null }), [setSelection]);
+  const clearCommune = useCallback(() => setSelection({ wilaya: selection.wilaya, commune: null }), [setSelection, selection.wilaya]);
+
+  const onPickSearch = (hit: SearchHit) => {
+    select(hit.kind, hit.id);
+    setTab("map");
+  };
+
+  // Échap : remonte d'un niveau (commune -> wilaya -> pays)
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "Escape" || aboutOpen) return;
+      if (selection.commune) clearCommune();
+      else if (selection.wilaya) clearAll();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [aboutOpen, selection, clearCommune, clearAll]);
+
+  const place: Place | null = selection.commune
+    ? { kind: "commune", id: selection.commune }
+    : selection.wilaya
+      ? { kind: "wilaya", id: selection.wilaya }
+      : null;
+
+  const rows = useMemo(
+    () => (selection.wilaya ? communeRows(ds, filters, view, selection.wilaya) : wilayaRows(ds, filters, view)),
+    [ds, filters, view, selection.wilaya],
+  );
+
+  const togglePin = () => {
+    if (!place) return;
+    setCompare((c) => {
+      const has = c.some((p) => p.kind === place.kind && p.id === place.id);
+      if (has) return c.filter((p) => !(p.kind === place.kind && p.id === place.id));
+      return c.length >= MAX_COMPARE ? c : [...c, place];
+    });
+  };
+  const pinned = !!place && compare.some((p) => p.kind === place.kind && p.id === place.id);
+
+  const exportCsv = () => {
+    const nature = ds.meta.natures.find((n) => n.id === filters.nature);
+    const typeLabel = nature?.types.find((x) => x.id === filters.type)?.id ?? "";
+    const scope = selection.wilaya ?? "algerie";
+    downloadText(`immoref_${scope}_${filters.nature}_${typeLabel}_${filters.zone}.csv`, rowsToCsv(rows, wilayaName, unit));
+  };
+
+  const share = async () => {
+    try {
+      await navigator.clipboard.writeText(window.location.href);
+    } catch {
+      /* presse-papiers indisponible : l'URL est déjà dans la barre d'adresse */
+    }
+    setCopied(true);
+    setTimeout(() => setCopied(false), 1800);
+  };
+
+  const padding = isMobile
+    ? { top: 130, bottom: 260, left: 20, right: 20 }
+    : { top: 40, bottom: 40, left: lang === "ar" ? 400 : 360, right: lang === "ar" ? 360 : 400 };
+
+  const hoverInfo = hover
+    ? (() => {
+        const p: Place = { kind: hover.kind, id: hover.id };
+        const known = hover.kind === "wilaya" || !!ds.communes[hover.id];
+        const mapName = /[\p{L}]/u.test(hover.name) && hover.name !== "Commune sans nom" ? hover.name : t("tooltip.unnamed");
+        const name = hover.kind === "wilaya" ? wilayaName(hover.id) : (ds.communes[hover.id]?.n ?? mapName);
+        const r = known ? rangeFor(valuesOf(ds, p, view.series), filters.zone) : null;
+        return { name, r, known, wilaya: hover.kind === "commune" ? (ds.communes[hover.id] ? wilayaName(ds.communes[hover.id].w) : null) : null };
+      })()
+    : null;
+
+  const natureName = natureLabel(lang, filters.nature, ds.meta.natures.find((n) => n.id === filters.nature)?.label ?? "");
+  const selectedSeries = seriesIndex(ds, filters.nature, filters.type);
+
+  return (
+    <div className={`app tab-${tab}`} data-testid="app" data-series={selectedSeries ?? ""}>
+      <MapView
+        ds={ds}
+        view={view}
+        selection={selection}
+        theme={theme}
+        basemap={basemap}
+        fillScale={computeFillScale(basemap, opacity)}
+        amenityKinds={amenityKinds}
+        amenityNames={{ sante: t("amenity.sante"), ecole: t("amenity.ecole"), universite: t("amenity.universite"), mosquee: t("amenity.mosquee") }}
+        label={t("map.label")}
+        onSelect={select}
+        onClear={() => (selection.commune ? clearCommune() : undefined)}
+        onReset={clearAll}
+        labels={{ zoomIn: t("map.zoomIn"), zoomOut: t("map.zoomOut"), reset: t("map.reset"), controls: t("map.controls"),
+          noWebgl: t("map.noWebgl"),
+          locate: t("map.locate"),
+          locating: t("map.locating"),
+          locateFound: t("map.locateFound"),
+          locateOutside: t("map.locateOutside"),
+          locateDenied: t("map.locateDenied"),
+          locateUnavailable: t("map.locateUnavailable"),
+        }}
+        onHover={setHover}
+        padding={padding}
+      />
+
+      <header className="topbar">
+        <div className="brand">
+          <span className="logo" aria-hidden="true">◈</span>
+          <div>
+            <h1>{t("app.title")}</h1>
+            <p className="muted small">{t("app.tagline")}</p>
+          </div>
+        </div>
+        <SearchBox index={index} wilayaName={wilayaName} t={t} onPick={onPickSearch} />
+        <div className="tools">
+          <div className="segmented small" role="group" aria-label={t("lang.label")}>
+            {LANGS.map((l) => (
+              <button key={l.id} type="button" className={lang === l.id ? "on" : ""} aria-pressed={lang === l.id} data-testid={`lang-${l.id}`} onClick={() => setLang(l.id)}>
+                {l.label}
+              </button>
+            ))}
+          </div>
+          <button type="button" className="icon-btn" onClick={() => setTheme(theme === "dark" ? "light" : "dark")} aria-label={t("theme.toggle")} data-testid="theme-toggle">
+            {theme === "dark" ? "☀" : "☾"}
+          </button>
+          <button type="button" className="icon-btn" onClick={share} aria-label={t("share.copy")} data-testid="share">
+            {copied ? "✓" : "🔗"}
+          </button>
+          <button type="button" className="icon-btn" onClick={() => setAboutOpen(true)} aria-label={t("about.open")} data-testid="about-open">
+            ?
+          </button>
+        </div>
+      </header>
+
+      <Breadcrumb
+        wilayaName={selection.wilaya ? wilayaName(selection.wilaya) : null}
+        communeName={selection.commune ? (ds.communes[selection.commune]?.n ?? selection.commune) : null}
+        t={t}
+        onRoot={clearAll}
+        onWilaya={clearCommune}
+      />
+
+      <aside className="col left">
+        <Filters ds={ds} filters={filters} lang={lang} t={t} onChange={setFilters} />
+        <Legend
+          scale={selection.wilaya ? view.communeScale : view.wilayaScale}
+          unit={unit}
+          scoped={!!selection.wilaya}
+          lang={lang}
+          theme={theme}
+          t={t}
+        />
+        <MapLayers basemap={basemap} opacity={opacity} kinds={amenityKinds} stats={amenityStats} t={t} onBasemap={setBasemap} onOpacity={setOpacity} onKinds={setAmenityKinds} />
+        <a className="btn ghost" href={`${import.meta.env.BASE_URL}data/prix_communes.csv`} download data-testid="open-data">
+          ⬇ {t("export.data")}
+        </a>
+      </aside>
+
+      <aside className="col right">
+        <Compare
+          ds={ds}
+          places={compare}
+          filters={filters}
+          view={view}
+          lang={lang}
+          unit={unit}
+          t={t}
+          onRemove={(p) => setCompare((c) => c.filter((x) => !(x.kind === p.kind && x.id === p.id)))}
+          onOpen={(p) => select(p.kind, p.id)}
+        />
+        {place && (
+          <DetailPanel
+            ds={ds}
+            place={place}
+            filters={filters}
+            view={view}
+            lang={lang}
+            unit={unit}
+            pinned={pinned}
+            canPin={compare.length < MAX_COMPARE}
+            amenities={amenityStats}
+            t={t}
+            onTogglePin={togglePin}
+            onClose={() => (place.kind === "commune" ? clearCommune() : clearAll())}
+            onOpenWilaya={(code) => select("wilaya", code)}
+          />
+        )}
+        <RankingList
+          title={selection.wilaya ? t("panel.ranking.communes", { name: wilayaName(selection.wilaya) }) : t("panel.ranking.wilayas")}
+          rows={rows}
+          unit={unit}
+          lang={lang}
+          selectedId={selection.commune ?? selection.wilaya}
+          t={t}
+          onPick={(r) => select(selection.wilaya ? "commune" : "wilaya", r.id)}
+          onExport={exportCsv}
+          onBack={selection.wilaya ? clearAll : undefined}
+        />
+      </aside>
+
+      <nav className="mobile-tabs" aria-label="vue">
+        <button type="button" className={tab === "map" ? "on" : ""} onClick={() => setTab("map")} data-testid="tab-map">
+          {t("mobile.map")}
+        </button>
+        <button type="button" className={tab === "list" ? "on" : ""} onClick={() => setTab("list")} data-testid="tab-list">
+          {t("mobile.list")}
+        </button>
+      </nav>
+
+      {hoverInfo && hover && !isMobile && (
+        <div className="tooltip" style={{ left: hover.x + 14, top: hover.y + 14 }} role="tooltip" data-testid="tooltip">
+          <strong>{hoverInfo.name}</strong>
+          {hoverInfo.wilaya && <span className="muted small"> · {hoverInfo.wilaya}</span>}
+          {hoverInfo.known ? (
+            <>
+              <div>
+                {fmtRange(hoverInfo.r!, lang)} <span className="muted">{unit}</span>
+              </div>
+              <div className="muted small">
+                {natureName} · {t(`zone.${filters.zone}`)}
+              </div>
+            </>
+          ) : (
+            <div className="muted small">{t("tooltip.noData")}</div>
+          )}
+        </div>
+      )}
+
+      {aboutOpen && <AboutModal meta={ds.meta} t={t} onClose={() => setAboutOpen(false)} />}
+    </div>
+  );
+}
