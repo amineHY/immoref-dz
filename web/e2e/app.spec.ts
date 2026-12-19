@@ -1,0 +1,193 @@
+import { expect, test } from "@playwright/test";
+
+test.describe("Immoref DZ — parcours principal", () => {
+  test("charge la carte, colore les wilayas et affiche le classement", async ({ page }) => {
+    await page.goto("/");
+    await expect(page.getByTestId("app")).toBeVisible();
+    await expect(page.getByTestId("map")).toHaveAttribute("data-ready", "true", { timeout: 30_000 });
+    await expect(page.locator("canvas.maplibregl-canvas")).toBeVisible();
+    await expect(page.getByTestId("legend")).toBeVisible();
+    const rows = page.getByTestId("rank-list").locator("li");
+    await expect(rows).toHaveCount(10);
+    await page.screenshot({ path: "test-results/screens/home.png" });
+  });
+
+  test("le classement ouvre une wilaya puis une commune, Échap remonte d'un niveau", async ({ page }) => {
+    await page.goto("/");
+    await expect(page.getByTestId("map")).toHaveAttribute("data-ready", "true", { timeout: 30_000 });
+    await page.getByTestId("rank-list").locator("button").first().click();
+    await expect(page.getByTestId("detail")).toBeVisible();
+    await expect(page.getByTestId("map")).toHaveAttribute("data-wilaya", /DZ-\d\d/);
+    await expect(page).toHaveURL(/w=DZ-\d\d/);
+    await page.waitForTimeout(1200);
+    await page.screenshot({ path: "test-results/screens/wilaya.png" });
+
+    await page.getByTestId("rank-all").click();
+    await page.getByTestId("rank-list").locator("button").first().click();
+    await expect(page).toHaveURL(/c=/);
+    await expect(page.getByTestId("detail-headline")).toBeVisible();
+    await page.keyboard.press("Escape");
+    await expect(page).not.toHaveURL(/c=/);
+    await page.keyboard.press("Escape");
+    await expect(page).not.toHaveURL(/w=/);
+  });
+
+  test("style SeLoger : le reste de la carte reste visible, on change de wilaya, zoom/dézoom, fil d'Ariane, Précédent", async ({ page }) => {
+    await page.goto("/");
+    const map = page.getByTestId("map");
+    await expect(map).toHaveAttribute("data-ready", "true", { timeout: 30_000 });
+    const zoomOf = async () => Number(await map.getAttribute("data-zoom"));
+    const centerOn = (lng: number, lat: number, zoom: number) =>
+      map.evaluate(
+        (el, a) => {
+          const m = (el as unknown as { __map: { jumpTo: (o: unknown) => void } }).__map;
+          m.jumpTo({ center: [a[0], a[1]], zoom: a[2] });
+        },
+        [lng, lat, zoom],
+      );
+
+    // Alger sélectionnée depuis le classement
+    await page.getByTestId("rank-list").locator("button").first().click();
+    await expect(map).toHaveAttribute("data-wilaya", /DZ-\d\d/);
+    const first = await map.getAttribute("data-wilaya");
+    await expect(page.getByTestId("breadcrumb")).toContainText("Algérie");
+
+    // Zoom avant / arrière via les boutons
+    await page.waitForTimeout(1200);
+    await page.getByTestId("zoom-out").click();
+    await page.getByTestId("zoom-out").click();
+    await page.waitForTimeout(600);
+    await page.screenshot({ path: "test-results/screens/wilaya-context.png" });
+    await page.getByTestId("zoom-in").click();
+    await page.getByTestId("zoom-in").click();
+    await page.waitForTimeout(600);
+    const z0 = await zoomOf();
+    await page.getByTestId("zoom-out").click();
+    await expect.poll(zoomOf).toBeLessThan(z0);
+    await page.getByTestId("zoom-in").click();
+    await expect.poll(zoomOf).toBeGreaterThan(z0 - 1);
+
+    // On clique une autre wilaya (Oran) directement sur la carte, sans repasser par le pays entier
+    await centerOn(-0.64, 35.7, 7);
+    await page.waitForTimeout(500);
+    const box = (await map.boundingBox())!;
+    await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
+    await expect(map).toHaveAttribute("data-wilaya", "DZ-31");
+    expect(first).not.toBe("DZ-31");
+
+    // Précédent ramène à la wilaya d'avant
+    await page.goBack();
+    await expect(map).toHaveAttribute("data-wilaya", first!);
+
+    // Fil d'Ariane et bouton « tout le pays »
+    await page.getByTestId("breadcrumb").getByRole("button", { name: "Algérie" }).click();
+    await expect(map).toHaveAttribute("data-wilaya", "");
+    await page.getByTestId("rank-list").locator("button").first().click();
+    await page.getByTestId("zoom-reset").click();
+    await expect(map).toHaveAttribute("data-wilaya", "");
+  });
+
+  test("le site est en français par défaut, même avec un navigateur anglais", async ({ browser }) => {
+    const ctx = await browser.newContext({ locale: "en-US" });
+    const page = await ctx.newPage();
+    await page.goto("/");
+    await expect(page.getByTestId("app")).toBeVisible();
+    await expect(page.locator("html")).toHaveAttribute("lang", "fr");
+    await expect(page.getByTestId("zoom-in")).toHaveAttribute("aria-label", "Zoom avant");
+    await ctx.close();
+  });
+
+  test("la recherche (/, clavier) sélectionne une wilaya", async ({ page }) => {
+    await page.goto("/");
+    await expect(page.getByTestId("map")).toHaveAttribute("data-ready", "true", { timeout: 30_000 });
+    await page.keyboard.press("/");
+    await expect(page.getByTestId("search-input")).toBeFocused();
+    await page.keyboard.type("bejaia");
+    await expect(page.getByTestId("search-list")).toContainText("Béjaïa");
+    await page.keyboard.press("Enter");
+    await expect(page.getByTestId("detail-title")).toContainText(/b[ée]ja[iï]a/i);
+  });
+
+  test("changer de nature, de zone et de mesure met à jour l'URL et la légende", async ({ page }) => {
+    await page.goto("/");
+    await expect(page.getByTestId("map")).toHaveAttribute("data-ready", "true", { timeout: 30_000 });
+    await page.getByTestId("select-nature").selectOption("collectif");
+    await page.getByTestId("type-standing").click();
+    await page.getByTestId("select-zone").selectOption("centre_ville");
+    await page.getByTestId("measure-hi").click();
+    await expect(page).toHaveURL(/n=collectif/);
+    await expect(page).toHaveURL(/t=standing/);
+    await expect(page).toHaveURL(/z=centre_ville/);
+    await expect(page).toHaveURL(/m=hi/);
+  });
+
+  test("un lien partagé restaure l'état complet", async ({ page }) => {
+    await page.goto("/#n=collectif&t=standing&z=residentielle&m=lo&w=DZ-16");
+    await expect(page.getByTestId("map")).toHaveAttribute("data-ready", "true", { timeout: 30_000 });
+    await expect(page.getByTestId("select-nature")).toHaveValue("collectif");
+    await expect(page.getByTestId("select-zone")).toHaveValue("residentielle");
+    await expect(page.getByTestId("measure-lo")).toHaveAttribute("aria-checked", "true");
+    await expect(page.getByTestId("detail-title")).toContainText("Alger");
+  });
+
+  test("estimateur, comparaison, langue et thème", async ({ page }) => {
+    await page.goto("/#w=DZ-16");
+    await expect(page.getByTestId("detail")).toBeVisible();
+    await page.getByTestId("estimator-input").fill("100");
+    await expect(page.getByTestId("estimator-result")).toContainText("DA");
+    await page.getByTestId("pin-btn").click();
+    await expect(page.getByTestId("compare-item")).toHaveCount(1);
+
+    await page.getByTestId("lang-ar").click();
+    await expect(page.locator("html")).toHaveAttribute("dir", "rtl");
+    await page.getByTestId("lang-en").click();
+    await expect(page.locator("html")).toHaveAttribute("dir", "ltr");
+    await expect(page.getByTestId("compare")).toContainText("Comparison");
+
+    await page.getByTestId("theme-toggle").click();
+    await expect(page.locator("html")).toHaveAttribute("data-theme", /light|dark/);
+    await page.screenshot({ path: "test-results/screens/detail-theme.png" });
+  });
+
+  test("à propos affiche l'avertissement et se ferme avec Échap", async ({ page }) => {
+    await page.goto("/");
+    await page.getByTestId("about-open").click();
+    await expect(page.getByTestId("about")).toContainText(/valeurs fiscales/i);
+    await page.keyboard.press("Escape");
+    await expect(page.getByTestId("about")).toBeHidden();
+  });
+
+  test("export CSV du classement", async ({ page }) => {
+    await page.goto("/");
+    const download = page.waitForEvent("download");
+    await page.getByTestId("export-csv").click();
+    const file = await download;
+    expect(file.suggestedFilename()).toMatch(/^immoref_algerie_individuel_economique_all\.csv$/);
+  });
+
+  test("les données ouvertes sont téléchargeables", async ({ request }) => {
+    const res = await request.get("/data/prix_communes.csv");
+    expect(res.ok()).toBe(true);
+    expect(await res.text()).toContain("wilaya_code");
+  });
+
+  test("affiche une erreur avec réessai si les données sont indisponibles", async ({ page }) => {
+    await page.route("**/data/meta.json", (r) => r.abort());
+    await page.goto("/");
+    await expect(page.getByTestId("error")).toBeVisible();
+    await page.unroute("**/data/meta.json");
+    await page.getByRole("button", { name: /réessayer/i }).click();
+    await expect(page.getByTestId("app")).toBeVisible();
+  });
+
+  test("@mobile bascule entre carte et classement", async ({ page }) => {
+    await page.goto("/");
+    await expect(page.getByTestId("map")).toHaveAttribute("data-ready", "true", { timeout: 30_000 });
+    await page.getByTestId("tab-list").click();
+    await expect(page.getByTestId("ranking")).toBeVisible();
+    await page.screenshot({ path: "test-results/screens/mobile-list.png" });
+    await page.getByTestId("tab-map").click();
+    await expect(page.getByTestId("legend")).toBeVisible();
+    await page.screenshot({ path: "test-results/screens/mobile-map.png" });
+  });
+});

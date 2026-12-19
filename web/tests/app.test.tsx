@@ -1,0 +1,230 @@
+// @vitest-environment jsdom
+import { act, fireEvent, render, screen, within } from "@testing-library/react";
+import userEvent from "@testing-library/user-event";
+import { beforeEach, describe, expect, it, vi } from "vitest";
+import App from "../src/App";
+import { AboutModal } from "../src/components/AboutModal";
+import { Estimator } from "../src/components/Estimator";
+import { Filters } from "../src/components/Filters";
+import { RangeBar } from "../src/components/RangeBar";
+import { SearchBox } from "../src/components/SearchBox";
+import { buildSearchIndex } from "../src/lib/search";
+import { translate } from "../src/lib/i18n";
+import { sampleDataset, sampleRaw } from "./fixtures";
+
+function stubFetch(failures = 0) {
+  let left = failures;
+  const raw = sampleRaw();
+  vi.stubGlobal(
+    "fetch",
+    vi.fn(async (url: string) => {
+      if (left > 0) {
+        left -= 1;
+        throw new Error("réseau");
+      }
+      const body = url.endsWith("meta.json") ? raw.meta : url.endsWith("prices.json") ? { communes: raw.communes } : raw.aggregates;
+      return { ok: true, status: 200, json: async () => body } as Response;
+    }),
+  );
+}
+// MapLibre exige WebGL : on le remplace par un stub qui expose les callbacks.
+vi.mock("../src/components/MapView", () => ({
+  MapView: (p: { selection: { wilaya: string | null }; onSelect: (k: "wilaya" | "commune", id: string) => void; onReset: () => void }) => (
+    <div data-testid="map-stub" data-wilaya={p.selection.wilaya ?? ""}>
+      <button onClick={() => p.onSelect("wilaya", "DZ-16")}>stub-alger</button>
+      <button onClick={() => p.onSelect("commune", "c")}>stub-commune</button>
+      <button onClick={() => p.onSelect("wilaya", "DZ-06")}>stub-bejaia</button>
+      <button onClick={p.onReset}>stub-reset</button>
+    </div>
+  ),
+}));
+
+const t = (k: string, v?: Record<string, string | number>) => translate("fr", k, v);
+
+beforeEach(() => {
+  window.location.hash = "";
+  localStorage.clear();
+  stubFetch();
+});
+
+describe("composants", () => {
+  it("Filters : changer de nature choisit une catégorie valide", async () => {
+    const ds = sampleDataset();
+    const onChange = vi.fn();
+    render(<Filters ds={ds} filters={{ nature: "individuel", type: "economique", zone: "all", measure: "mid" }} lang="fr" t={t} onChange={onChange} />);
+    await userEvent.selectOptions(screen.getByTestId("select-zone"), "centre_ville");
+    expect(onChange).toHaveBeenCalledWith({ zone: "centre_ville" });
+    await userEvent.click(screen.getByTestId("measure-hi"));
+    expect(onChange).toHaveBeenCalledWith({ measure: "hi" });
+    expect(screen.getByTestId("type-economique")).toHaveAttribute("aria-checked", "true");
+  });
+
+  it("SearchBox : navigation clavier, sélection et raccourci /", async () => {
+    const ds = sampleDataset();
+    const onPick = vi.fn();
+    render(<SearchBox index={buildSearchIndex(ds)} wilayaName={(c) => c} t={t} onPick={onPick} />);
+    fireEvent.keyDown(window, { key: "/" });
+    expect(screen.getByTestId("search-input")).toHaveFocus();
+    await userEvent.keyboard("sidi");
+    const list = screen.getByTestId("search-list");
+    expect(within(list).getAllByRole("option")).toHaveLength(2);
+    await userEvent.keyboard("{ArrowDown}{Enter}");
+    expect(onPick).toHaveBeenCalledWith(expect.objectContaining({ kind: "commune" }));
+    expect(screen.getByTestId("search-input")).toHaveValue("");
+  });
+
+  it("SearchBox : message si aucun résultat", async () => {
+    render(<SearchBox index={buildSearchIndex(sampleDataset())} wilayaName={(c) => c} t={t} onPick={vi.fn()} />);
+    await userEvent.type(screen.getByTestId("search-input"), "zzzz");
+    expect(screen.getByText("Aucun résultat")).toBeInTheDocument();
+  });
+
+  it("Estimator : multiplie la fourchette par la surface", async () => {
+    render(<Estimator range={{ lo: 1000, hi: 2000 }} unit="DA/m²" lang="en" t={t} />);
+    expect(screen.queryByTestId("estimator-result")).toBeNull();
+    await userEvent.type(screen.getByTestId("estimator-input"), "10");
+    expect(screen.getByTestId("estimator-result")).toHaveTextContent("10,000 – 20,000 DA");
+  });
+
+  it("Estimator : hint pour les terres agricoles (DA/ha)", () => {
+    render(<Estimator range={{ lo: 1, hi: 2 }} unit="DA/ha" lang="fr" t={t} />);
+    expect(screen.getByText(/hectares/)).toBeInTheDocument();
+  });
+
+  it("RangeBar : segment positionné, vide sans données", () => {
+    const { rerender, container } = render(<RangeBar range={{ lo: 25, hi: 75 }} max={100} lang="fr" />);
+    const fill = container.querySelector<HTMLElement>(".rb-fill")!;
+    expect(fill.style.width).toBe("50%");
+    rerender(<RangeBar range={{ lo: null, hi: null }} max={100} lang="fr" />);
+    expect(container.querySelector(".rb-fill")).toBeNull();
+    expect(screen.getByText("—")).toBeInTheDocument();
+  });
+
+  it("AboutModal : avertissement et fermeture à Échap", () => {
+    const onClose = vi.fn();
+    render(<AboutModal meta={sampleDataset().meta} t={t} onClose={onClose} />);
+    expect(screen.getByRole("dialog")).toHaveTextContent(/valeurs fiscales/);
+    fireEvent.keyDown(window, { key: "Escape" });
+    expect(onClose).toHaveBeenCalled();
+  });
+});
+
+describe("App", () => {
+  it("affiche le chargement puis le classement des wilayas", async () => {
+    render(<App />);
+    expect(screen.getByTestId("loading")).toBeInTheDocument();
+    const list = await screen.findByTestId("rank-list");
+    const names = within(list).getAllByRole("button").map((b) => b.textContent);
+    expect(names[0]).toContain("Alger");
+    expect(names[1]).toContain("Béjaïa");
+  });
+
+  it("sélection depuis la carte : détail, URL, comparaison, Échap", async () => {
+    render(<App />);
+    await screen.findByTestId("rank-list");
+    await userEvent.click(screen.getByText("stub-alger"));
+    expect(screen.getByTestId("detail-title")).toHaveTextContent("Alger");
+    expect(window.location.hash).toContain("w=DZ-16");
+    expect(screen.getByText("Communes de Alger")).toBeInTheDocument();
+
+    await userEvent.click(screen.getByText("stub-commune"));
+    expect(screen.getByTestId("detail-title")).toHaveTextContent("Sidi M'Hamed");
+    expect(window.location.hash).toContain("c=c");
+    expect(screen.getByTestId("detail-diff")).toBeInTheDocument();
+
+    await userEvent.click(screen.getByTestId("pin-btn"));
+    expect(screen.getAllByTestId("compare-item")).toHaveLength(1);
+
+    fireEvent.keyDown(window, { key: "Escape" });
+    expect(screen.getByTestId("detail-title")).toHaveTextContent("Alger");
+    fireEvent.keyDown(window, { key: "Escape" });
+    expect(screen.queryByTestId("detail")).toBeNull();
+  });
+
+  it("fil d'Ariane : remonte d'un niveau, change de wilaya sans repasser par le pays", async () => {
+    render(<App />);
+    await screen.findByTestId("rank-list");
+    await userEvent.click(screen.getByText("stub-alger"));
+    await userEvent.click(screen.getByText("stub-commune"));
+    const crumb = screen.getByTestId("breadcrumb");
+    expect(within(crumb).getAllByRole("listitem").map((li) => li.textContent)).toEqual(["Algérie", "Alger", "Sidi M'Hamed"]);
+
+    await userEvent.click(within(crumb).getByRole("button", { name: "Alger" }));
+    expect(screen.getByTestId("detail-title")).toHaveTextContent("Alger");
+
+    await userEvent.click(screen.getByText("stub-bejaia"));
+    expect(screen.getByTestId("detail-title")).toHaveTextContent("Béjaïa");
+
+    await userEvent.click(within(screen.getByTestId("breadcrumb")).getByRole("button", { name: "Algérie" }));
+    expect(screen.queryByTestId("detail")).toBeNull();
+    await userEvent.click(screen.getByText("stub-alger"));
+    await userEvent.click(screen.getByText("stub-reset"));
+    expect(screen.queryByTestId("detail")).toBeNull();
+  });
+
+  it("historique : Précédent revient à la sélection précédente", async () => {
+    render(<App />);
+    await screen.findByTestId("rank-list");
+    await userEvent.click(screen.getByText("stub-alger"));
+    await userEvent.click(screen.getByText("stub-bejaia"));
+    expect(screen.getByTestId("detail-title")).toHaveTextContent("Béjaïa");
+    act(() => window.history.back());
+    await vi.waitFor(() => expect(screen.getByTestId("detail-title")).toHaveTextContent("Alger"));
+  });
+
+  it("français par défaut, même si le navigateur est en anglais", async () => {
+    vi.spyOn(navigator, "language", "get").mockReturnValue("en-US");
+    render(<App />);
+    await screen.findByTestId("rank-list");
+    expect(document.documentElement.lang).toBe("fr");
+    vi.restoreAllMocks();
+  });
+
+  it("restaure l'état depuis le fragment d'URL et ignore les valeurs invalides", async () => {
+    window.location.hash = "#w=DZ-06&z=bidon&n=inconnue";
+    render(<App />);
+    expect(await screen.findByTestId("detail-title")).toHaveTextContent("Béjaïa");
+    expect(screen.getByTestId("select-zone")).toHaveValue("all");
+  });
+
+  it("change de langue : RTL en arabe, anglais, mémorisation", async () => {
+    render(<App />);
+    await screen.findByTestId("rank-list");
+    await userEvent.click(screen.getByTestId("lang-ar"));
+    expect(document.documentElement.dir).toBe("rtl");
+    await userEvent.click(screen.getByTestId("lang-en"));
+    expect(document.documentElement.dir).toBe("ltr");
+    expect(screen.getByText("Wilaya ranking")).toBeInTheDocument();
+    expect(localStorage.getItem("immoref.lang")).toBe("en");
+  });
+
+  it("bascule de thème et ouverture de la modale", async () => {
+    render(<App />);
+    await screen.findByTestId("rank-list");
+    const before = document.documentElement.dataset.theme;
+    await userEvent.click(screen.getByTestId("theme-toggle"));
+    expect(document.documentElement.dataset.theme).not.toBe(before);
+    await userEvent.click(screen.getByTestId("about-open"));
+    expect(screen.getByTestId("about")).toBeInTheDocument();
+    await act(async () => {
+      fireEvent.keyDown(window, { key: "Escape" });
+    });
+    expect(screen.queryByTestId("about")).toBeNull();
+  });
+
+  it("le classement bascule entre plus chères / plus abordables", async () => {
+    render(<App />);
+    await screen.findByTestId("rank-list");
+    await userEvent.click(screen.getByTestId("rank-bottom"));
+    const first = within(screen.getByTestId("rank-list")).getAllByRole("button")[0];
+    expect(first.textContent).toContain("Béjaïa");
+  });
+
+  it("affiche une erreur avec réessai quand le chargement échoue", async () => {
+    stubFetch(3);
+    render(<App />);
+    expect(await screen.findByTestId("error")).toBeInTheDocument();
+    await userEvent.click(screen.getByRole("button", { name: "Réessayer" }));
+    expect(await screen.findByTestId("rank-list")).toBeInTheDocument();
+  });
+});
