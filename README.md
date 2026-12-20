@@ -96,6 +96,12 @@ Trois wilayas (Mostaganem, Ouargla, Tissemsilt) publient encore le barème 2023-
 
 ## Contribuer
 
+Les contributions sont bienvenues : corrections de barèmes ou de communes, rattachements de polygones,
+traductions FR / EN / AR, accessibilité mobile… Le guide complet (types de contributions, marche à suivre,
+licence des contributions) est dans [CONTRIBUTING.md](CONTRIBUTING.md).
+
+En résumé :
+
 - **Rattacher une commune à son polygone** : ajoutez une ligne `wilaya_code,commune,geo_id` dans
   `reference_data/commune_overrides.csv`, puis `make build`.
 - **Nouvelle période / nouveau PDF** : déposez-le dans `dgi_pdfs/` (nom contenant « wilaya de … »), `make data`.
@@ -113,9 +119,33 @@ Trois wilayas (Mostaganem, Ouargla, Tissemsilt) publient encore le barème 2023-
 
 ## Sources et licence
 
-Données : Direction Générale des Impôts (Algérie), termes de référence FTR — transactions d'immeubles.
-Limites administratives : [geoBoundaries](https://www.geoboundaries.org/) (ADM1 / ADM3).
-Fond de carte : plan, relief et imagerie © Esri (HERE, Garmin, Maxar, Earthstar Geographics) ; ombrage du relief : Mapzen / AWS Terrain Tiles.
-Équipements : © contributeurs [OpenStreetMap](https://www.openstreetmap.org/copyright), licence ODbL.
-Les tuiles Esri sont soumises à leurs conditions d'utilisation : pour un déploiement à fort trafic, prévoir un fournisseur dédié (clé API).
-Le code est publié sous licence MIT (voir `LICENSE`). Les données dérivées sont fournies à titre informatif, sans garantie.
+**Le code de ce dépôt** (pipeline Python, application web) **et sa documentation** sont publiés sous
+licence MIT : voir le fichier [`LICENSE`](LICENSE). Vous pouvez les réutiliser, les modifier et les
+redistribuer, y compris à des fins commerciales, en conservant la mention de copyright et le texte de
+la licence.
+
+**Les données, elles, ne sont pas sous licence MIT** : chacune garde le régime de sa source, résumé
+ci-dessous. Ce résumé est donné à titre d'information, sans valeur d'avis juridique ; en cas de
+réutilisation, reportez-vous aux conditions de chaque source.
+
+- **Barèmes immobiliers** : Direction Générale des Impôts (Algérie), termes de référence FTR —
+  transactions d'immeubles. Les PDF d'origine sont dans `dgi_pdfs/`, les valeurs extraites dans
+  `data/processed/`. Ce sont des **valeurs fiscales de référence, pas des prix de marché**, fournies à
+  titre informatif et sans garantie. Si vous les réutilisez, citez la DGI comme source.
+- **Limites administratives** (wilayas ADM1, communes ADM3) : [geoBoundaries](https://www.geoboundaries.org/)
+  (base gbOpen), attribution requise. geoBoundaries indique que ses limites relèvent de licences
+  compatibles CC BY 4.0 ou ODbL, la licence exacte étant celle du fichier utilisé et de ses
+  métadonnées ; pour le fichier des communes algériennes (ADM3) repris ici, geoBoundaries indique une
+  source OpenStreetMap sous licence CC BY-SA 2.0. Vérifiez les métadonnées du fichier concerné avant
+  toute redistribution.
+- **Équipements** (hôpitaux, écoles, mosquées…) : © contributeurs
+  [OpenStreetMap](https://www.openstreetmap.org/copyright), licence
+  [ODbL](https://opendatacommons.org/licenses/odbl/). Attribution requise, et partage à l'identique :
+  si vous redistribuez publiquement une base dérivée de ces données, elle doit rester sous ODbL.
+- **Fond de carte** : plan, relief et imagerie © Esri (HERE, Garmin, Maxar, Earthstar Geographics) ;
+  ombrage du relief : Mapzen / AWS Terrain Tiles. Ces tuiles restent soumises aux conditions
+  d'utilisation de leurs fournisseurs ; pour un déploiement à fort trafic, prévoir un fournisseur
+  dédié (clé API).
+
+Les données dérivées produites par le pipeline sont fournies à titre informatif, sans garantie
+d'exactitude ni d'exhaustivité.
