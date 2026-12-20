@@ -4,7 +4,7 @@ type Dict = Record<string, string>;
 
 const fr: Dict = {
   "app.title": "ImmoRef DZ",
-  "app.tagline": "La carte des prix de référence immobiliers en Algérie",
+  "app.tagline": "Valeurs de référence officielles de l'immobilier en Algérie",
   "search.placeholder": "Rechercher une wilaya ou une commune…  ( / )",
   "search.empty": "Aucun résultat",
   "search.wilaya": "Wilaya",
@@ -71,8 +71,23 @@ const fr: Dict = {
   "share.copied": "Lien copié !",
   "theme.toggle": "Changer de thème",
   "lang.label": "Langue",
-  "about.open": "À propos",
-  "about.title": "À propos & méthode",
+  "about.open": "À propos : c'est quoi ce site ?",
+  "intro.title": "Bienvenue sur ImmoRef DZ",
+  "intro.body":
+    "Cette carte montre les valeurs de référence officielles de l'immobilier en Algérie (barèmes de la Direction Générale des Impôts), wilaya par wilaya et commune par commune. Touchez un lieu pour voir sa fourchette de prix au m² selon le type de bien.",
+  "intro.explore": "Explorer la carte",
+  "intro.how": "Comment ça marche ?",
+  "intro.close": "Fermer l'explication",
+  "about.what.h": "Ce que c'est",
+  "about.what.p":
+    "Quand un bien immobilier est vendu ou déclaré en Algérie, l'administration utilise des valeurs de référence officielles : les barèmes de la Direction Générale des Impôts (DGI). ImmoRef DZ met ces barèmes sur une carte, pour les 58 wilayas et leurs communes, au lieu de les laisser dans des PDF difficiles à lire.",
+  "about.use.h": "À quoi ça vous sert",
+  "about.use.p":
+    "Avant un achat, une vente ou une déclaration, vous pouvez voir la fourchette de référence d'un logement, d'un local ou d'un terrain dans une commune donnée, et la comparer aux communes voisines. C'est un repère officiel, utile pour préparer une discussion avec un vendeur, un notaire ou l'administration.",
+  "about.read.h": "Comment lire la carte",
+  "about.read.p":
+    "Chaque couleur correspond à un niveau de prix : plus c'est rouge, plus la valeur de référence est élevée. Choisissez le type de bien, le standing et la zone, puis la tranche basse, le milieu ou la tranche haute de la fourchette. Touchez une wilaya pour descendre jusqu'à ses communes.",
+  "about.title": "C'est quoi, ImmoRef DZ ?",
   "about.p1":
     "ImmoRef DZ rend lisibles les barèmes de valeurs vénales de référence publiés par la Direction Générale des Impôts (DGI) pour les 58 wilayas.",
   "about.p2":
@@ -115,7 +130,7 @@ const fr: Dict = {
 
 const en: Dict = {
   ...fr,
-  "app.tagline": "Real-estate reference price map of Algeria",
+  "app.tagline": "Official real-estate reference values in Algeria",
   "search.placeholder": "Search a wilaya or commune…  ( / )",
   "search.empty": "No result",
   "search.wilaya": "Wilaya",
@@ -182,8 +197,23 @@ const en: Dict = {
   "share.copied": "Link copied!",
   "theme.toggle": "Toggle theme",
   "lang.label": "Language",
-  "about.open": "About",
-  "about.title": "About & method",
+  "about.open": "About: what is this site?",
+  "intro.title": "Welcome to ImmoRef DZ",
+  "intro.body":
+    "This map shows the official real-estate reference values in Algeria (scales published by the tax authority, DGI), wilaya by wilaya and commune by commune. Tap a place to see its price range per m² for each property type.",
+  "intro.explore": "Explore the map",
+  "intro.how": "How does it work?",
+  "intro.close": "Close the explanation",
+  "about.what.h": "What it is",
+  "about.what.p":
+    "When property is sold or declared in Algeria, the administration uses official reference values: the scales published by the tax authority (DGI). ImmoRef DZ puts those scales on a map, for all 58 wilayas and their communes, instead of leaving them in hard-to-read PDFs.",
+  "about.use.h": "What it is for",
+  "about.use.p":
+    "Before buying, selling or declaring a property, you can see the reference range for a home, premises or land in a given commune, and compare it with neighbouring communes. It is an official benchmark, useful when preparing a discussion with a seller, a notary or the administration.",
+  "about.read.h": "How to read the map",
+  "about.read.p":
+    "Each colour is a price level: the redder, the higher the reference value. Pick the property type, standing and zone, then the low bound, midpoint or high bound of the range. Tap a wilaya to drill down to its communes.",
+  "about.title": "What is ImmoRef DZ?",
   "about.p1":
     "ImmoRef DZ makes the reference property-value scales published by the Algerian tax authority (DGI) readable for all 58 wilayas.",
   "about.p2":
@@ -226,7 +256,7 @@ const en: Dict = {
 
 const ar: Dict = {
   ...en,
-  "app.tagline": "خريطة الأسعار المرجعية للعقار في الجزائر",
+  "app.tagline": "القيم المرجعية الرسمية للعقار في الجزائر",
   "search.placeholder": "ابحث عن ولاية أو بلدية…  ( / )",
   "search.empty": "لا توجد نتائج",
   "search.wilaya": "ولاية",
@@ -272,8 +302,28 @@ const ar: Dict = {
   "export.data": "بيانات مفتوحة",
   "share.copy": "نسخ الرابط",
   "share.copied": "تم النسخ!",
-  "about.open": "حول",
-  "about.title": "حول المشروع والمنهجية",
+  "about.open": "حول: ما هذا الموقع؟",
+  "intro.title": "مرحبًا بكم في ImmoRef DZ",
+  "intro.body":
+    "تعرض هذه الخريطة القيم المرجعية الرسمية للعقار في الجزائر (جداول المديرية العامة للضرائب)، ولاية بولاية وبلدية ببلدية. اضغط على مكان لرؤية مجال سعره بالمتر المربع حسب نوع العقار.",
+  "intro.explore": "استكشف الخريطة",
+  "intro.how": "كيف يعمل؟",
+  "intro.close": "إغلاق الشرح",
+  "about.what.h": "ما هذا؟",
+  "about.what.p":
+    "عند بيع عقار أو التصريح به في الجزائر، تستعمل الإدارة قيمًا مرجعية رسمية: جداول المديرية العامة للضرائب. يضع ImmoRef DZ هذه الجداول على خريطة، لجميع الولايات الـ58 وبلدياتها، بدل تركها في ملفات PDF صعبة القراءة.",
+  "about.use.h": "لمن يفيد؟",
+  "about.use.p":
+    "قبل شراء عقار أو بيعه أو التصريح به، يمكنك رؤية المجال المرجعي لسكن أو محل أو أرض في بلدية معينة، ومقارنته بالبلديات المجاورة. إنه مرجع رسمي يفيد في التحضير للنقاش مع بائع أو موثق أو الإدارة.",
+  "about.read.h": "كيف تقرأ الخريطة؟",
+  "about.read.p":
+    "كل لون يقابل مستوى سعر: كلما احمرّ اللون ارتفعت القيمة المرجعية. اختر نوع العقار والصنف والمنطقة، ثم الحد الأدنى أو الوسط أو الحد الأقصى للمجال. اضغط على ولاية للنزول إلى بلدياتها.",
+  "about.p3": "الأسعار بالدينار للمتر المربع (للهكتار بالنسبة للأراضي الفلاحية). الألوان مرتبة حسب الرتبة لتبقى مقروءة رغم القيم القصوى.",
+  "about.p4": "بعض البلديات لم يمكن ربطها بمضلع على الخريطة (حدود إدارية ناقصة)؛ تبقى متاحة في الترتيب.",
+  "about.p5": "خريطة الأساس: Esri والتضاريس Mapzen/AWS. التجهيزات (مستشفيات، مدارس، جامعات، مساجد): مساهمو OpenStreetMap، رخصة ODbL.",
+  "about.source": "مصدر البيانات",
+  "about.contrib": "ساهم على GitHub",
+  "about.title": "ما هو ImmoRef DZ؟",
   "about.p1": "يعرض ImmoRef DZ جداول القيم المرجعية الصادرة عن المديرية العامة للضرائب لجميع الولايات الـ58.",
   "about.p2":
     "تنبيه: هذه قيم جبائية مرجعية وليست أسعار السوق، ولا تغني عن خبرة أو عقد موثق.",

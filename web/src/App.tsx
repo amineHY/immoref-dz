@@ -3,6 +3,7 @@ import { AboutModal } from "./components/AboutModal";
 import { Compare } from "./components/Compare";
 import { DetailPanel } from "./components/DetailPanel";
 import { Filters } from "./components/Filters";
+import { IntroCard } from "./components/IntroCard";
 import { Legend } from "./components/Legend";
 import { MapView, type HoverInfo } from "./components/MapView";
 import { RankingList } from "./components/RankingList";
@@ -134,6 +135,14 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
   const [compare, setCompare] = useState<Place[]>([]);
   const [hover, setHover] = useState<HoverInfo | null>(null);
   const [aboutOpen, setAboutOpen] = useState(false);
+  // Carte d'accueil première visite : fermée une fois, elle ne réapparaît pas.
+  const [introOpen, setIntroOpen] = useState(
+    () => typeof localStorage === "undefined" || localStorage.getItem("immoref.introSeen") !== "1",
+  );
+  const closeIntro = useCallback(() => {
+    setIntroOpen(false);
+    try { localStorage.setItem("immoref.introSeen", "1"); } catch { /* stockage indisponible */ }
+  }, []);
   const [basemap, setBasemap] = useState<BasemapId>(() => stored("immoref.basemap", ["plan", "relief", "satellite", "none"] as const, "plan"));
   const [opacity, setOpacity] = useState(() => {
     const n = Number(typeof localStorage !== "undefined" ? localStorage.getItem("immoref.opacity") : null);
@@ -482,6 +491,9 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
         </div>
       )}
 
+      {introOpen && !aboutOpen && (
+        <IntroCard t={t} onClose={closeIntro} onHow={() => { closeIntro(); setAboutOpen(true); }} />
+      )}
       {aboutOpen && <AboutModal meta={ds.meta} t={t} onClose={() => setAboutOpen(false)} />}
     </div>
   );
