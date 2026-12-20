@@ -269,6 +269,25 @@ describe("App", () => {
     expect(screen.queryByTestId("about")).toBeNull();
   });
 
+  it("carte d'accueil première visite : explique le site, se ferme et ne réapparaît pas", async () => {
+    render(<App />);
+    const intro = await screen.findByTestId("intro");
+    expect(intro.textContent).toContain("valeurs de référence officielles");
+    await userEvent.click(screen.getByTestId("intro-explore"));
+    expect(screen.queryByTestId("intro")).toBeNull();
+    expect(localStorage.getItem("immoref.introSeen")).toBe("1");
+  });
+
+  it("carte d'accueil : « Comment ça marche ? » ouvre le panneau d'explication", async () => {
+    render(<App />);
+    await screen.findByTestId("intro");
+    await userEvent.click(screen.getByTestId("intro-how"));
+    expect(screen.queryByTestId("intro")).toBeNull();
+    const about = screen.getByTestId("about");
+    expect(about.textContent).toContain("À quoi ça vous sert");
+    expect(about.textContent).toContain("Comment lire la carte");
+  });
+
   it("le classement bascule entre plus chères / plus abordables", async () => {
     render(<App />);
     await screen.findByTestId("rank-list");

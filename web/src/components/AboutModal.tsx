@@ -34,7 +34,12 @@ export function AboutModal({ meta, t, onClose }: Props) {
             ✕
           </button>
         </header>
-        <p>{t("about.p1")}</p>
+        <h3>{t("about.what.h")}</h3>
+        <p>{t("about.what.p")}</p>
+        <h3>{t("about.use.h")}</h3>
+        <p>{t("about.use.p")}</p>
+        <h3>{t("about.read.h")}</h3>
+        <p>{t("about.read.p")}</p>
         <p className="warn">{t("about.p2")}</p>
         <p>{t("about.p3")}</p>
         <p>{t("about.p4")}</p>
@@ -43,7 +48,7 @@ export function AboutModal({ meta, t, onClose }: Props) {
           {t("about.source")} : {meta.source} · {meta.generated}
         </p>
         <p>
-          <a href="https://github.com/amineHY/immorefalgerie" target="_blank" rel="noreferrer">
+          <a href="https://github.com/amineHY/immoref-dz" target="_blank" rel="noreferrer">
             {t("about.contrib")} ↗
           </a>
         </p>

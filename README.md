@@ -7,6 +7,10 @@
 carte vectorielle (MapLibre GL), filtres instantanés, classements, comparaison, estimateur, export CSV,
 interface FR / EN / العربية, thème clair / sombre, partage par lien.
 
+**À quoi ça sert ?** Avant un achat, une vente ou une déclaration, voir la fourchette de référence
+officielle d'un logement, d'un local ou d'un terrain dans une commune donnée, et la comparer aux
+communes voisines. Le site l'explique dès l'arrivée (carte d'accueil première visite, bouton « ? »).
+
 *English summary: an open-source, fully automated pipeline (PDF → clean open data → interactive map) that lets
 anyone explore Algerian real-estate reference price ranges per wilaya and commune. Code in this repo, data in
 `data/processed/`. See "Démarrage rapide" below.*
