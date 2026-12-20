@@ -175,6 +175,7 @@ test.describe("ImmoRef DZ — parcours principal", () => {
     await expect(map).toHaveAttribute("data-basemap", "plan");
     expect(await vis("bm-light")).toBe("visible");
     expect(await vis("bm-sat")).toBe("none");
+    await page.getByTestId("attrib-toggle").click();
     await expect(page.getByTestId("map-attrib")).toContainText("OpenStreetMap");
 
     await page.getByTestId("basemap-satellite").click();
