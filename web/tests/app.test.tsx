@@ -31,7 +31,7 @@ function stubFetch(failures = 0) {
 }
 // MapLibre exige WebGL : on le remplace par un stub qui expose les callbacks.
 vi.mock("../src/components/MapView", () => ({
-  MapView: (p: { selection: { wilaya: string | null }; onSelect: (k: "wilaya" | "commune", id: string) => void; onReset: () => void; onHover: (h: unknown) => void }) => (
+  MapView: (p: { selection: { wilaya: string | null }; onSelect: (k: "wilaya" | "commune", id: string) => void; onReset: () => void; onHover: (h: unknown) => void; onUserInteract?: () => void; onMapTap?: () => void }) => (
     <div data-testid="map-stub" data-wilaya={p.selection.wilaya ?? ""}>
       <button onClick={() => p.onSelect("wilaya", "DZ-16")}>stub-alger</button>
       <button onClick={() => p.onSelect("commune", "c")}>stub-commune</button>
@@ -39,6 +39,8 @@ vi.mock("../src/components/MapView", () => ({
       <button onClick={p.onReset}>stub-reset</button>
       <button onClick={() => p.onHover({ kind: "commune", id: "69997007B1", name: "?????", x: 10, y: 10 })}>stub-hover-orphan</button>
       <button onClick={() => p.onHover({ kind: "commune", id: "c", name: "Sidi M'Hamed", x: 10, y: 10 })}>stub-hover-known</button>
+      <button onClick={() => p.onUserInteract?.()}>stub-pan</button>
+      <button onClick={() => p.onMapTap?.()}>stub-tap</button>
     </div>
   ),
 }));
@@ -103,7 +105,7 @@ describe("composants", () => {
     const onPick = vi.fn();
     render(<SearchBox index={buildSearchIndex(ds)} wilayaName={(c) => c} t={t} onPick={onPick} />);
     fireEvent.keyDown(window, { key: "/" });
-    expect(screen.getByTestId("search-input")).toHaveFocus();
+    await vi.waitFor(() => expect(screen.getByTestId("search-input")).toHaveFocus());
     await userEvent.keyboard("sidi");
     const list = screen.getByTestId("search-list");
     expect(within(list).getAllByRole("option")).toHaveLength(2);
@@ -183,6 +185,7 @@ describe("App", () => {
   it("fil d'Ariane : remonte d'un niveau, change de wilaya sans repasser par le pays", async () => {
     render(<App />);
     await screen.findByTestId("rank-list");
+    expect(screen.queryByTestId("breadcrumb")).toBeNull(); // pas de chip « Algérie » flottant sans sélection
     await userEvent.click(screen.getByText("stub-alger"));
     await userEvent.click(screen.getByText("stub-commune"));
     const crumb = screen.getByTestId("breadcrumb");
@@ -307,6 +310,45 @@ describe("App", () => {
     expect(handle.textContent).toContain("Fermer");
     fireEvent.keyDown(window, { key: "Escape" });
     expect(handle).toHaveAttribute("aria-expanded", "false");
+  });
+
+  it("mobile : loupe et menu déploient recherche et réglages, les widgets s'effacent au pan et reviennent au tap", async () => {
+    vi.stubGlobal("matchMedia", (query: string) => ({
+      matches: query.includes("820px"), media: query,
+      addEventListener: () => {}, removeEventListener: () => {}, addListener: () => {}, removeListener: () => {},
+      onchange: null, dispatchEvent: () => false,
+    }));
+    try {
+      render(<App />);
+      await screen.findByTestId("rank-list");
+      await userEvent.click(screen.getByTestId("intro-explore"));
+      const app = screen.getByTestId("app");
+      // Menu ⋯ : langues, thème, partage, aide regroupés
+      await userEvent.click(screen.getByTestId("menu-toggle"));
+      expect(screen.getByTestId("menu-toggle")).toHaveAttribute("aria-expanded", "true");
+      await userEvent.click(screen.getByTestId("lang-en"));
+      expect(document.documentElement.lang).toBe("en");
+      await userEvent.click(screen.getByTestId("menu-toggle"));
+      // Loupe : la recherche se déploie et prend le focus
+      await userEvent.click(screen.getByTestId("search-toggle"));
+      expect(screen.getByTestId("search-toggle")).toHaveAttribute("aria-expanded", "true");
+      await vi.waitFor(() => expect(screen.getByTestId("search-input")).toHaveFocus());
+      fireEvent.keyDown(window, { key: "Escape" });
+      expect(screen.getByTestId("search-toggle")).toHaveAttribute("aria-expanded", "false");
+      // Pan sur la carte : les widgets du haut s'effacent, bouton discret pour les ramener
+      await userEvent.click(screen.getByText("stub-pan"));
+      expect(app.className).toContain("chrome-hidden");
+      await userEvent.click(screen.getByTestId("chrome-reveal"));
+      expect(app.className).not.toContain("chrome-hidden");
+      // Tap sur la carte après un nouveau pan : réapparition aussi
+      await userEvent.click(screen.getByText("stub-pan"));
+      expect(app.className).toContain("chrome-hidden");
+      await userEvent.click(screen.getByText("stub-tap"));
+      expect(app.className).not.toContain("chrome-hidden");
+    } finally {
+      vi.unstubAllGlobals();
+      stubFetch();
+    }
   });
 
   it("affiche une erreur avec réessai quand le chargement échoue", async () => {

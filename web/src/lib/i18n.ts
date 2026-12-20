@@ -126,6 +126,12 @@ const fr: Dict = {
   "filters.open": "Filtres",
   "filters.close": "Fermer",
   "mobile.map": "Carte",
+  "menu.open": "Ouvrir le menu",
+  "menu.close": "Fermer le menu",
+  "search.open": "Ouvrir la recherche",
+  "search.close": "Fermer la recherche",
+  "chrome.show": "Afficher les commandes",
+  "map.attribution": "Sources de la carte",
 };
 
 const en: Dict = {
@@ -252,6 +258,12 @@ const en: Dict = {
   "filters.open": "Filters",
   "filters.close": "Close",
   "mobile.map": "Map",
+  "menu.open": "Open menu",
+  "menu.close": "Close menu",
+  "search.open": "Open search",
+  "search.close": "Close search",
+  "chrome.show": "Show controls",
+  "map.attribution": "Map sources",
 };
 
 const ar: Dict = {
@@ -347,6 +359,15 @@ const ar: Dict = {
   "map.locateDenied": "تم رفض تحديد الموقع. اسمح به في إعدادات المتصفح.",
   "map.locateUnavailable": "الموقع غير متاح حاليًا. حاول مرة أخرى.",
   "crumb.root": "الجزائر",
+  "menu.open": "فتح القائمة",
+  "menu.close": "إغلاق القائمة",
+  "search.open": "فتح البحث",
+  "search.close": "إغلاق البحث",
+  "chrome.show": "إظهار عناصر التحكم",
+  "map.attribution": "مصادر الخريطة",
+  "theme.toggle": "تغيير المظهر",
+  "lang.label": "اللغة",
+  "crumb.label": "مسار التنقل",
 };
 
 const DICTS: Record<Lang, Dict> = { fr, en, ar };
