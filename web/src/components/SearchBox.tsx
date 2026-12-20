@@ -7,9 +7,11 @@ interface Props {
   wilayaName: (code: string) => string;
   t: T;
   onPick: (hit: SearchHit) => void;
+  /** Mobile : la barre est repliée derrière une loupe ; le raccourci / doit la déployer. */
+  onRequestOpen?: () => void;
 }
 
-export function SearchBox({ index, wilayaName, t, onPick }: Props) {
+export function SearchBox({ index, wilayaName, t, onPick, onRequestOpen }: Props) {
   const [q, setQ] = useState("");
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(0);
@@ -23,12 +25,14 @@ export function SearchBox({ index, wilayaName, t, onPick }: Props) {
       const typing = el && (el.tagName === "INPUT" || el.tagName === "TEXTAREA" || el.tagName === "SELECT" || el.isContentEditable);
       if (e.key === "/" && !typing) {
         e.preventDefault();
-        input.current?.focus();
+        onRequestOpen?.();
+        // Laisser la barre se déployer (mobile) avant de prendre le focus.
+        setTimeout(() => input.current?.focus());
       }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, []);
+  }, [onRequestOpen]);
 
   const choose = (hit: SearchHit) => {
     onPick(hit);
