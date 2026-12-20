@@ -108,6 +108,8 @@ const fr: Dict = {
   "crumb.label": "Fil d'Ariane",
   "mobile.list": "Classement",
   "filters.toggle": "Afficher ou masquer les filtres",
+  "filters.open": "Filtres",
+  "filters.close": "Fermer",
   "mobile.map": "Carte",
 };
 
@@ -217,6 +219,8 @@ const en: Dict = {
   "crumb.label": "Breadcrumb",
   "mobile.list": "Ranking",
   "filters.toggle": "Show or hide filters",
+  "filters.open": "Filters",
+  "filters.close": "Close",
   "mobile.map": "Map",
 };
 
@@ -280,6 +284,8 @@ const ar: Dict = {
   "unit.ha": "دج/هكتار",
   "mobile.list": "الترتيب",
   "filters.toggle": "إظهار أو إخفاء المرشحات",
+  "filters.open": "المرشحات",
+  "filters.close": "إغلاق",
   "mobile.map": "الخريطة",
   "map.zoomIn": "تكبير",
   "map.zoomOut": "تصغير",

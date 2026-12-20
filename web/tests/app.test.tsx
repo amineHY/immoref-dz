@@ -277,6 +277,19 @@ describe("App", () => {
     expect(first.textContent).toContain("Béjaïa");
   });
 
+  it("feuille paramètres : bouton Filtres/Fermer explicite et résumé visible", async () => {
+    render(<App />);
+    await screen.findByTestId("rank-list");
+    const handle = screen.getByTestId("sheet-handle");
+    expect(handle).toHaveAttribute("aria-expanded", "false");
+    expect(handle.textContent).toContain("Filtres");
+    await userEvent.click(handle);
+    expect(handle).toHaveAttribute("aria-expanded", "true");
+    expect(handle.textContent).toContain("Fermer");
+    fireEvent.keyDown(window, { key: "Escape" });
+    expect(handle).toHaveAttribute("aria-expanded", "false");
+  });
+
   it("affiche une erreur avec réessai quand le chargement échoue", async () => {
     stubFetch(3);
     render(<App />);

@@ -156,6 +156,32 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
   const [tab, setTab] = useState<"map" | "list">("map");
   const [sheetOpen, setSheetOpen] = useState(false);
   const isMobile = useIsMobile();
+  // Glissement de la feuille mobile : offset vertical pendant le drag, null au repos.
+  const [sheetDragY, setSheetDragY] = useState<number | null>(null);
+  const sheetDrag = useRef<{ startY: number; dy: number; moved: boolean } | null>(null);
+  const sheetDragged = useRef(false);
+  const onSheetPointerDown = (e: React.PointerEvent<HTMLButtonElement>) => {
+    if (!isMobile) return;
+    sheetDrag.current = { startY: e.clientY, dy: 0, moved: false };
+    e.currentTarget.setPointerCapture(e.pointerId);
+  };
+  const onSheetPointerMove = (e: React.PointerEvent<HTMLButtonElement>) => {
+    const d = sheetDrag.current;
+    if (!d) return;
+    d.dy = e.clientY - d.startY;
+    if (Math.abs(d.dy) > 6) d.moved = true;
+    // Ouverte : on tire vers le bas pour fermer. Fermée : vers le haut pour ouvrir.
+    setSheetDragY(sheetOpen ? Math.max(0, d.dy) : Math.min(0, d.dy));
+  };
+  const onSheetPointerUp = () => {
+    const d = sheetDrag.current;
+    sheetDrag.current = null;
+    setSheetDragY(null);
+    if (!d?.moved) return;
+    sheetDragged.current = true; // le clic qui suit un glissement ne doit pas re-basculer
+    if (sheetOpen && d.dy > 48) setSheetOpen(false);
+    else if (!sheetOpen && d.dy < -48) setSheetOpen(true);
+  };
 
   // État <-> URL : un changement de lieu crée une entrée d'historique (bouton Précédent), un simple filtre non.
   const lastPlace = useRef(`${state.selection.wilaya ?? ""}/${state.selection.commune ?? ""}`);
@@ -208,12 +234,13 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key !== "Escape" || aboutOpen) return;
-      if (selection.commune) clearCommune();
+      if (sheetOpen) setSheetOpen(false);
+      else if (selection.commune) clearCommune();
       else if (selection.wilaya) clearAll();
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [aboutOpen, selection, clearCommune, clearAll]);
+  }, [aboutOpen, selection, clearCommune, clearAll, sheetOpen]);
 
   const place: Place | null = selection.commune
     ? { kind: "commune", id: selection.commune }
@@ -287,7 +314,7 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
         amenityNames={{ sante: t("amenity.sante"), ecole: t("amenity.ecole"), universite: t("amenity.universite"), mosquee: t("amenity.mosquee") }}
         label={t("map.label")}
         onSelect={select}
-        onClear={() => (selection.commune ? clearCommune() : undefined)}
+        onClear={() => { setSheetOpen(false); if (selection.commune) clearCommune(); }}
         onReset={clearAll}
         labels={{ zoomIn: t("map.zoomIn"), zoomOut: t("map.zoomOut"), reset: t("map.reset"), controls: t("map.controls"),
           noWebgl: t("map.noWebgl"),
@@ -339,20 +366,35 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
         onWilaya={clearCommune}
       />
 
-      <aside className={`col left ${sheetOpen ? "sheet-open" : "sheet-closed"}`} id="filters-sheet">
+      <aside
+        className={`col left ${sheetOpen ? "sheet-open" : "sheet-closed"}${sheetDragY !== null ? " sheet-dragging" : ""}`}
+        id="filters-sheet"
+        style={isMobile && sheetDragY ? { transform: `translateY(${sheetDragY}px)` } : undefined}
+      >
         <button
           type="button"
           className="sheet-handle"
           aria-expanded={sheetOpen}
-          aria-controls="filters-sheet"
+          aria-controls="filters-sheet-body"
           aria-label={t("filters.toggle")}
           data-testid="sheet-handle"
-          onClick={() => setSheetOpen((o) => !o)}
+          onClick={() => {
+            if (sheetDragged.current) { sheetDragged.current = false; return; }
+            setSheetOpen((o) => !o);
+          }}
+          onPointerDown={onSheetPointerDown}
+          onPointerMove={onSheetPointerMove}
+          onPointerUp={onSheetPointerUp}
+          onPointerCancel={onSheetPointerUp}
         >
           <span className="sheet-grip" aria-hidden="true" />
           <span className="sheet-summary">{filterSummary}</span>
-          <span className="sheet-chevron" aria-hidden="true">{sheetOpen ? "▾" : "▴"}</span>
+          <span className="sheet-action" aria-hidden="true">
+            {sheetOpen ? `✕ ${t("filters.close")}` : `⚙ ${t("filters.open")}`}
+          </span>
         </button>
+        <div className="sheet-body" id="filters-sheet-body" inert={isMobile && !sheetOpen}>
+          <div className="sheet-body-inner">
         <Filters ds={ds} filters={filters} lang={lang} t={t} onChange={setFilters} />
         <Legend
           scale={selection.wilaya ? view.communeScale : view.wilayaScale}
@@ -366,6 +408,8 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
         <a className="btn ghost" href={`${import.meta.env.BASE_URL}data/prix_communes.csv`} download data-testid="open-data">
           ⬇ {t("export.data")}
         </a>
+          </div>
+        </div>
       </aside>
 
       <aside className="col right">
