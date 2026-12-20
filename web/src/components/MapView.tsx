@@ -49,6 +49,11 @@ interface Props {
     locateOutside: string;
     locateDenied: string;
     locateUnavailable: string;
+    locateTimeout: string;
+    locateExplain: string;
+    locateUse: string;
+    locateRetry: string;
+    locateClose: string;
     attribution: string;
   };
   /** marges (px) laissées libres par les panneaux flottants */
@@ -133,7 +138,7 @@ export function MapView({ ds, view, selection, theme, lang, basemap, fillScale, 
   const areas = useRef<{ communes: AreaFeature[]; wilayas: AreaFeature[]; wilayaBoxes: Map<string, BBox> }>({ communes: [], wilayas: [], wilayaBoxes: new Map() });
   const toastTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
   const [locating, setLocating] = useState(false);
-  const [toast, setToast] = useState<{ text: string; error: boolean } | null>(null);
+  const [toast, setToast] = useState<{ text: string; kind: "info" | "error" | "prompt" } | null>(null);
   const [amenityTip, setAmenityTip] = useState<{ x: number; y: number; text: string } | null>(null);
   const [ready, setReady] = useState(false);
   const [attribOpen, setAttribOpen] = useState(false);
@@ -535,21 +540,27 @@ export function MapView({ ds, view, selection, theme, lang, basemap, fillScale, 
     );
   }, [lang, ready]);
 
-  const say = (text: string, error = false) => {
+  const say = (text: string, kind: "info" | "error" | "prompt" = "info") => {
     clearTimeout(toastTimer.current);
-    setToast({ text, error });
-    toastTimer.current = setTimeout(() => setToast(null), 7000);
+    setToast({ text, kind });
+    // Les messages d'erreur/explication laissent le temps de lire et d'agir,
+    // puis s'effacent seuls pour ne pas masquer la carte.
+    toastTimer.current = setTimeout(() => setToast(null), kind === "info" ? 7000 : 12000);
+  };
+  const dismissToast = () => {
+    clearTimeout(toastTimer.current);
+    setToast(null);
   };
   useEffect(() => () => clearTimeout(toastTimer.current), []);
 
   /** Position GPS -> point bleu sur la carte, puis sélection de la commune (ou wilaya) où l'on se trouve. */
-  const locate = () => {
+  const requestLocate = () => {
     const map = mapRef.current;
     if (!map || !map.getSource("me")) return;
-    if (!navigator.geolocation) return say(labels.locateUnavailable, true);
+    if (!navigator.geolocation) return say(labels.locateUnavailable, "error");
     setLocating(true);
     clearTimeout(toastTimer.current);
-    setToast({ text: labels.locating, error: false });
+    setToast({ text: labels.locating, kind: "info" });
     navigator.geolocation.getCurrentPosition(
       ({ coords }) => {
         setLocating(false);
@@ -564,7 +575,7 @@ export function MapView({ ds, view, selection, theme, lang, basemap, fillScale, 
         if (box.current) box.current.dataset.located = "true";
         if (!inBBox(ALGERIA_BBOX, lng, lat)) {
           map.flyTo({ center: [lng, lat], zoom: 8, duration: 900 });
-          return say(labels.locateOutside, true);
+          return say(labels.locateOutside, "error");
         }
         const { ds, selection: sel } = latest.current;
         const commune = featureAt(areas.current.communes, bboxes.current, lng, lat);
@@ -580,10 +591,40 @@ export function MapView({ ds, view, selection, theme, lang, basemap, fillScale, 
       },
       (err) => {
         setLocating(false);
-        say(err.code === err.PERMISSION_DENIED ? labels.locateDenied : labels.locateUnavailable, true);
+        say(
+          err.code === err.PERMISSION_DENIED
+            ? labels.locateDenied
+            : err.code === err.TIMEOUT
+              ? labels.locateTimeout
+              : labels.locateUnavailable,
+          "error",
+        );
       },
       { enableHighAccuracy: true, timeout: 12_000, maximumAge: 60_000 },
     );
+  };
+
+  /**
+   * Premier tap : micro-explication avant la demande système, pour que
+   * l'autorisation ne tombe pas sans contexte. Ensuite, demande directe.
+   */
+  const locate = () => {
+    let explained = false;
+    try {
+      explained = localStorage.getItem("immoref.locateExplained") === "1";
+    } catch {
+      /* stockage indisponible : on explique à chaque fois, sans bloquer */
+    }
+    if (!explained) return say(labels.locateExplain, "prompt");
+    requestLocate();
+  };
+  const confirmLocate = () => {
+    try {
+      localStorage.setItem("immoref.locateExplained", "1");
+    } catch {
+      /* idem */
+    }
+    requestLocate();
   };
 
   return (
@@ -623,8 +664,23 @@ export function MapView({ ds, view, selection, theme, lang, basemap, fillScale, 
         {attribOpen && <span className="attrib-text">{attribution(basemap, amenityKinds.length > 0)}</span>}
       </div>
       {toast && (
-        <div className={`map-toast${toast.error ? " error" : ""}`} role="status" data-testid="locate-toast">
-          {toast.text}
+        <div
+          className={`map-toast${toast.kind !== "info" ? ` ${toast.kind}` : ""}`}
+          role="status"
+          aria-live="polite"
+          data-testid="locate-toast"
+        >
+          <p>{toast.text}</p>
+          {toast.kind !== "info" && (
+            <div className="map-toast-actions">
+              <button type="button" className="toast-primary" onClick={toast.kind === "prompt" ? confirmLocate : requestLocate} data-testid="locate-retry">
+                {toast.kind === "prompt" ? labels.locateUse : labels.locateRetry}
+              </button>
+              <button type="button" onClick={dismissToast} aria-label={labels.locateClose} data-testid="locate-close">
+                {labels.locateClose}
+              </button>
+            </div>
+          )}
         </div>
       )}
       <div className="map-controls" role="group" aria-label={labels.controls}>
