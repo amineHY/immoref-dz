@@ -33,6 +33,10 @@ interface Props {
   onClear: () => void;
   onHover: (h: HoverInfo | null) => void;
   onReset: () => void;
+  /** Manipulation directe de la carte (pan/zoom utilisateur) : l'interface peut s'effacer. */
+  onUserInteract?: () => void;
+  /** Tap/clic sur la carte : l'interface masquée réapparaît. */
+  onMapTap?: () => void;
   labels: {
     zoomIn: string;
     zoomOut: string;
@@ -45,6 +49,7 @@ interface Props {
     locateOutside: string;
     locateDenied: string;
     locateUnavailable: string;
+    attribution: string;
   };
   /** marges (px) laissées libres par les panneaux flottants */
   padding: { top: number; bottom: number; left: number; right: number };
@@ -116,14 +121,14 @@ function fillOpacities(wilaya: string | null, s: number) {
 
 const EMPTY_FC = { type: "FeatureCollection", features: [] } as const;
 
-export function MapView({ ds, view, selection, theme, lang, basemap, fillScale, amenityKinds, amenityNames, label, labels, onSelect, onClear, onHover, onReset, padding }: Props) {
+export function MapView({ ds, view, selection, theme, lang, basemap, fillScale, amenityKinds, amenityNames, label, labels, onSelect, onClear, onHover, onReset, onUserInteract, onMapTap, padding }: Props) {
   const box = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MLMap | null>(null);
   const bboxes = useRef<Map<string, BBox>>(new Map());
   const painted = useRef<{ w: Set<string>; c: Set<string> }>({ w: new Set(), c: new Set() });
   const hovered = useRef<{ src: string; id: string } | null>(null);
-  const latest = useRef({ onSelect, onClear, onHover, padding, selection, ds, fillScale, amenityKinds, amenityNames });
-  latest.current = { onSelect, onClear, onHover, padding, selection, ds, fillScale, amenityKinds, amenityNames };
+  const latest = useRef({ onSelect, onClear, onHover, onUserInteract, onMapTap, padding, selection, ds, fillScale, amenityKinds, amenityNames });
+  latest.current = { onSelect, onClear, onHover, onUserInteract, onMapTap, padding, selection, ds, fillScale, amenityKinds, amenityNames };
   const amenitiesLoaded = useRef(false);
   const areas = useRef<{ communes: AreaFeature[]; wilayas: AreaFeature[]; wilayaBoxes: Map<string, BBox> }>({ communes: [], wilayas: [], wilayaBoxes: new Map() });
   const toastTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
@@ -131,6 +136,7 @@ export function MapView({ ds, view, selection, theme, lang, basemap, fillScale, 
   const [toast, setToast] = useState<{ text: string; error: boolean } | null>(null);
   const [amenityTip, setAmenityTip] = useState<{ x: number; y: number; text: string } | null>(null);
   const [ready, setReady] = useState(false);
+  const [attribOpen, setAttribOpen] = useState(false);
   const [failed, setFailed] = useState(false);
 
   // Initialisation unique de la carte
@@ -391,7 +397,13 @@ export function MapView({ ds, view, selection, theme, lang, basemap, fillScale, 
       setHover(null);
       latest.current.onHover(null);
     });
+    // Seuls les mouvements déclenchés par l'utilisateur (originalEvent) effacent
+    // l'interface ; les fitBounds programmatiques de sélection la laissent en place.
+    map.on("movestart", (e) => {
+      if (e.originalEvent) latest.current.onUserInteract?.();
+    });
     map.on("click", (e) => {
+      latest.current.onMapTap?.();
       const hit = pick(e.point);
       if (hit) latest.current.onSelect(hit.kind, hit.id);
       else latest.current.onClear();
@@ -596,8 +608,19 @@ export function MapView({ ds, view, selection, theme, lang, basemap, fillScale, 
           {labels.noWebgl}
         </div>
       )}
-      <div className="map-attrib" data-testid="map-attrib">
-        {attribution(basemap, amenityKinds.length > 0)}
+      <div className={`map-attrib${attribOpen ? " open" : ""}`} data-testid="map-attrib">
+        <button
+          type="button"
+          className="attrib-btn"
+          aria-expanded={attribOpen}
+          aria-label={labels.attribution}
+          title={labels.attribution}
+          data-testid="attrib-toggle"
+          onClick={() => setAttribOpen((o) => !o)}
+        >
+          ⓘ
+        </button>
+        {attribOpen && <span className="attrib-text">{attribution(basemap, amenityKinds.length > 0)}</span>}
       </div>
       {toast && (
         <div className={`map-toast${toast.error ? " error" : ""}`} role="status" data-testid="locate-toast">
