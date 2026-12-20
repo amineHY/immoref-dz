@@ -1,9 +1,9 @@
-# Immoref DZ — la carte des prix de référence immobiliers en Algérie
+# ImmoRef DZ — la carte des prix de référence immobiliers en Algérie
 
 > Explorez, wilaya par wilaya et commune par commune, les **tranches basse et haute** des valeurs de référence
 > immobilières publiées par la Direction Générale des Impôts (DGI) — par type de bien, standing et zone.
 
-**Immoref DZ** transforme 58 PDF de barèmes (un par wilaya) en une application web fluide et ouverte :
+**ImmoRef DZ** transforme 58 PDF de barèmes (un par wilaya) en une application web fluide et ouverte :
 carte vectorielle (MapLibre GL), filtres instantanés, classements, comparaison, estimateur, export CSV,
 interface FR / EN / العربية, thème clair / sombre, partage par lien.
 

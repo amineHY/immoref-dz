@@ -3,7 +3,7 @@ import type { Lang } from "./types";
 type Dict = Record<string, string>;
 
 const fr: Dict = {
-  "app.title": "Immoref DZ",
+  "app.title": "ImmoRef DZ",
   "app.tagline": "La carte des prix de référence immobiliers en Algérie",
   "search.placeholder": "Rechercher une wilaya ou une commune…  ( / )",
   "search.empty": "Aucun résultat",
@@ -74,7 +74,7 @@ const fr: Dict = {
   "about.open": "À propos",
   "about.title": "À propos & méthode",
   "about.p1":
-    "Immoref DZ rend lisibles les barèmes de valeurs vénales de référence publiés par la Direction Générale des Impôts (DGI) pour les 58 wilayas.",
+    "ImmoRef DZ rend lisibles les barèmes de valeurs vénales de référence publiés par la Direction Générale des Impôts (DGI) pour les 58 wilayas.",
   "about.p2":
     "Attention : ces montants sont des valeurs fiscales de référence (termes de référence FTR), pas des prix de transaction du marché. Ils servent d'ordre de grandeur et ne remplacent ni une expertise ni un acte notarié.",
   "about.p3":
@@ -185,7 +185,7 @@ const en: Dict = {
   "about.open": "About",
   "about.title": "About & method",
   "about.p1":
-    "Immoref DZ makes the reference property-value scales published by the Algerian tax authority (DGI) readable for all 58 wilayas.",
+    "ImmoRef DZ makes the reference property-value scales published by the Algerian tax authority (DGI) readable for all 58 wilayas.",
   "about.p2":
     "Note: these are fiscal reference values (FTR), not market transaction prices. Treat them as an order of magnitude; they do not replace an appraisal or a notarial deed.",
   "about.p3":
@@ -274,7 +274,7 @@ const ar: Dict = {
   "share.copied": "تم النسخ!",
   "about.open": "حول",
   "about.title": "حول المشروع والمنهجية",
-  "about.p1": "يعرض Immoref DZ جداول القيم المرجعية الصادرة عن المديرية العامة للضرائب لجميع الولايات الـ58.",
+  "about.p1": "يعرض ImmoRef DZ جداول القيم المرجعية الصادرة عن المديرية العامة للضرائب لجميع الولايات الـ58.",
   "about.p2":
     "تنبيه: هذه قيم جبائية مرجعية وليست أسعار السوق، ولا تغني عن خبرة أو عقد موثق.",
   "loading": "جارٍ التحميل…",

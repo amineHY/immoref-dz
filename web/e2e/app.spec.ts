@@ -1,6 +1,6 @@
 import { expect, test } from "./fixtures";
 
-test.describe("Immoref DZ — parcours principal", () => {
+test.describe("ImmoRef DZ — parcours principal", () => {
   test("charge la carte, colore les wilayas et affiche le classement", async ({ page }) => {
     await page.goto("/");
     await expect(page.getByTestId("app")).toBeVisible();
