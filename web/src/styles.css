@@ -156,7 +156,7 @@ select, input[type="number"] { padding: 9px 10px; border-radius: 10px; border: 1
 .spinner { width: 34px; height: 34px; border-radius: 50%; border: 3px solid var(--border); border-top-color: var(--accent); animation: spin 0.8s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
 
-.mobile-tabs { display: none; }
+.mobile-tabs, .sheet-handle { display: none; }
 .map-controls {
   position: absolute; bottom: 20px; inset-inline-start: 364px; z-index: 3; display: flex; flex-direction: column;
   background: var(--panel-solid); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden;
@@ -205,17 +205,35 @@ select, input[type="number"] { padding: 9px 10px; border-radius: 10px; border: 1
   .brand { padding: 6px 10px; }
   .brand p { display: none; }
   .search { order: 3; width: 100%; flex-basis: 100%; }
-  .col { inset-inline: 8px !important; width: auto !important; top: auto; bottom: 62px; max-height: 42vh; }
+  .col { inset-inline: 8px !important; width: auto !important; top: auto; bottom: 66px; }
+  /* Feuille de filtres repliable : fermée par défaut, seul le résumé reste visible. */
+  .col.left { max-height: 62vh; transition: max-height 0.25s ease; }
+  .col.left.sheet-closed { max-height: 56px; overflow: hidden; }
+  .col.left.sheet-closed > *:not(.sheet-handle) { display: none; }
+  .sheet-handle {
+    display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 8px 14px;
+    background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius);
+    backdrop-filter: blur(14px); box-shadow: var(--shadow); cursor: pointer; text-align: start;
+  }
+  .sheet-grip { flex-shrink: 0; width: 36px; height: 4px; border-radius: 999px; background: var(--muted); opacity: 0.6; }
+  .sheet-summary { flex: 1; min-width: 0; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .sheet-chevron { flex-shrink: 0; color: var(--muted); font-size: 16px; }
   .col.right { display: none; }
   .tab-list .col.left { display: none; }
   .tab-list .col.right { display: flex; top: 120px; max-height: none; }
   .tab-list .map-wrap { visibility: hidden; }
   .mobile-tabs { position: absolute; bottom: 10px; inset-inline: 8px; z-index: 6; display: flex; gap: 6px; background: var(--panel); border: 1px solid var(--border); border-radius: 999px; padding: 4px; backdrop-filter: blur(12px); }
-  .mobile-tabs button { flex: 1; border: 0; background: transparent; padding: 10px; border-radius: 999px; cursor: pointer; font-weight: 600; }
+  .mobile-tabs button { flex: 1; border: 0; background: transparent; padding: 10px; min-height: 48px; border-radius: 999px; cursor: pointer; font-weight: 600; }
   .mobile-tabs button.on { background: var(--accent); color: var(--accent-ink); }
-  .map-controls { bottom: auto; top: 150px; inset-inline-start: auto; inset-inline-end: 8px; }
+  .map-controls { bottom: 190px; top: auto; inset-inline-start: auto; inset-inline-end: 8px; }
+  .map-controls button { width: 44px; height: 44px; }
   .breadcrumb { top: 118px; inset-inline-start: 8px; }
-  .map-attrib { bottom: auto; top: 154px; inset-inline-start: 8px; max-width: calc(100% - 70px); }
+  .map-attrib { bottom: 128px; top: auto; inset-inline-start: 8px; max-width: calc(100% - 76px); font-size: 9.5px; line-height: 1.35; }
+  /* Cibles tactiles >= 44px */
+  .chip, .segmented button, .icon-btn { min-height: 44px; }
+  .icon-btn { width: 44px; }
+  select, .search input { min-height: 44px; }
+  .search-list li { padding: 12px 10px; }
 }
 @media (max-width: 820px) { .map-toast { bottom: auto; top: 196px; max-width: calc(100% - 80px); border-radius: 14px; } }
 @media (prefers-reduced-motion: reduce) { .spinner { animation: none; } .map-controls button.busy svg { animation: none; } }
