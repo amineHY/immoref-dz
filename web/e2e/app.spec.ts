@@ -214,6 +214,8 @@ test.describe("ImmoRef DZ — parcours principal", () => {
       const map = page.getByTestId("map");
       await expect(map).toHaveAttribute("data-ready", "true", { timeout: 30_000 });
       await page.getByTestId("locate").click();
+      await expect(page.getByTestId("locate-toast")).toContainText("Utiliser votre position");
+      await page.getByTestId("locate-retry").click();
       await expect(map).toHaveAttribute("data-located", "true");
       await expect(page.getByTestId("locate-toast")).toContainText("Vous êtes ici");
       await expect(map).toHaveAttribute("data-wilaya", "DZ-16");
@@ -237,6 +239,7 @@ test.describe("ImmoRef DZ — parcours principal", () => {
       await page.goto("/");
       await expect(page.getByTestId("map")).toHaveAttribute("data-ready", "true", { timeout: 30_000 });
       await page.getByTestId("locate").click();
+      await page.getByTestId("locate-retry").click();
       await expect(page.getByTestId("locate-toast")).toContainText("hors d'Algérie");
       await expect(page.getByTestId("map")).toHaveAttribute("data-wilaya", "");
     });
@@ -250,7 +253,12 @@ test.describe("ImmoRef DZ — parcours principal", () => {
     await page.goto("/");
     await expect(page.getByTestId("map")).toHaveAttribute("data-ready", "true", { timeout: 30_000 });
     await page.getByTestId("locate").click();
-    await expect(page.getByTestId("locate-toast")).toContainText("Localisation refusée");
+    await expect(page.getByTestId("locate-toast")).toContainText("Utiliser votre position");
+    await page.getByTestId("locate-retry").click();
+    await expect(page.getByTestId("locate-toast")).toContainText("Pas de souci");
+    await expect(page.getByTestId("locate-retry")).toContainText("Réessayer");
+    await page.getByTestId("locate-close").click();
+    await expect(page.getByTestId("locate-toast")).toHaveCount(0);
   });
 
   test("les données ouvertes sont téléchargeables", async ({ request }) => {

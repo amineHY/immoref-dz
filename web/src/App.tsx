@@ -374,6 +374,11 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
           locateOutside: t("map.locateOutside"),
           locateDenied: t("map.locateDenied"),
           locateUnavailable: t("map.locateUnavailable"),
+          locateTimeout: t("map.locateTimeout"),
+          locateExplain: t("map.locateExplain"),
+          locateUse: t("map.locateUse"),
+          locateRetry: t("map.locateRetry"),
+          locateClose: t("map.locateClose"),
           attribution: t("map.attribution"),
         }}
         onHover={setHover}
