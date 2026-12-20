@@ -165,6 +165,44 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
   const [tab, setTab] = useState<"map" | "list">("map");
   const [sheetOpen, setSheetOpen] = useState(false);
   const isMobile = useIsMobile();
+  // Widgets du haut (mobile) : regroupés derrière loupe + menu, et effacés quand
+  // on manipule la carte ou après quelques secondes sans s'en servir, pour que
+  // la carte domine. Un bouton discret (et le tap sur la carte) les ramène.
+  const [chromeVisible, setChromeVisible] = useState(true);
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [searchOpen, setSearchOpen] = useState(false);
+  const headerRef = useRef<HTMLElement>(null);
+  const chromeBusy = aboutOpen || introOpen || sheetOpen || menuOpen || searchOpen || tab === "list";
+  const chromeBusyRef = useRef(chromeBusy);
+  chromeBusyRef.current = chromeBusy;
+  const showChrome = useCallback(() => setChromeVisible(true), []);
+  const hideChrome = useCallback(() => {
+    if (!chromeBusyRef.current) setChromeVisible(false);
+  }, []);
+  // Inactivité : les widgets s'estompent, sauf si l'un d'eux est en cours d'usage.
+  useEffect(() => {
+    if (!isMobile || !chromeVisible || chromeBusy) return;
+    const id = setTimeout(() => setChromeVisible(false), 7000);
+    return () => clearTimeout(id);
+  }, [isMobile, chromeVisible, chromeBusy, copied, lang, theme, selection]);
+  // Tap hors de l'en-tête : referme menu et recherche déployés.
+  useEffect(() => {
+    if (!menuOpen && !searchOpen) return;
+    const onDown = (e: PointerEvent) => {
+      if (headerRef.current && !headerRef.current.contains(e.target as Node)) {
+        setMenuOpen(false);
+        setSearchOpen(false);
+      }
+    };
+    document.addEventListener("pointerdown", onDown);
+    return () => document.removeEventListener("pointerdown", onDown);
+  }, [menuOpen, searchOpen]);
+  const openSearch = useCallback(() => {
+    setChromeVisible(true);
+    setMenuOpen(false);
+    setSearchOpen(true);
+    setTimeout(() => document.querySelector<HTMLInputElement>('[data-testid="search-input"]')?.focus());
+  }, []);
   // Glissement de la feuille mobile : offset vertical pendant le drag, null au repos.
   const [sheetDragY, setSheetDragY] = useState<number | null>(null);
   const sheetDrag = useRef<{ startY: number; dy: number; moved: boolean } | null>(null);
@@ -237,19 +275,22 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
   const onPickSearch = (hit: SearchHit) => {
     select(hit.kind, hit.id);
     setTab("map");
+    setSearchOpen(false);
   };
 
   // Échap : remonte d'un niveau (commune -> wilaya -> pays)
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key !== "Escape" || aboutOpen) return;
-      if (sheetOpen) setSheetOpen(false);
+      if (menuOpen) setMenuOpen(false);
+      else if (searchOpen) setSearchOpen(false);
+      else if (sheetOpen) setSheetOpen(false);
       else if (selection.commune) clearCommune();
       else if (selection.wilaya) clearAll();
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [aboutOpen, selection, clearCommune, clearAll, sheetOpen]);
+  }, [aboutOpen, selection, clearCommune, clearAll, sheetOpen, menuOpen, searchOpen]);
 
   const place: Place | null = selection.commune
     ? { kind: "commune", id: selection.commune }
@@ -290,7 +331,7 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
   };
 
   const padding = isMobile
-    ? { top: 124, bottom: sheetOpen ? 380 : 140, left: 16, right: 16 }
+    ? { top: 84, bottom: sheetOpen ? 380 : 140, left: 16, right: 16 }
     : { top: 40, bottom: 40, left: lang === "ar" ? 400 : 360, right: lang === "ar" ? 360 : 400 };
 
   const hoverInfo = hover
@@ -310,7 +351,7 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
   const selectedSeries = seriesIndex(ds, filters.nature, filters.type);
 
   return (
-    <div className={`app tab-${tab}`} data-testid="app" data-series={selectedSeries ?? ""}>
+    <div className={`app tab-${tab}${isMobile && !chromeVisible ? " chrome-hidden" : ""}`} data-testid="app" data-series={selectedSeries ?? ""}>
       <MapView
         ds={ds}
         view={view}
@@ -333,21 +374,51 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
           locateOutside: t("map.locateOutside"),
           locateDenied: t("map.locateDenied"),
           locateUnavailable: t("map.locateUnavailable"),
+          attribution: t("map.attribution"),
         }}
         onHover={setHover}
+        onUserInteract={() => { if (isMobile) hideChrome(); }}
+        onMapTap={() => { setMenuOpen(false); setSearchOpen(false); showChrome(); }}
         padding={padding}
       />
 
-      <header className="topbar">
+      <header
+        ref={headerRef}
+        className={`topbar${menuOpen ? " menu-open" : ""}${searchOpen ? " search-open" : ""}`}
+        inert={isMobile && !chromeVisible}
+        onPointerDown={showChrome}
+      >
         <div className="brand">
           <span className="logo" aria-hidden="true">◈</span>
-          <div>
+          <div className="brand-text">
             <h1>{t("app.title")}</h1>
             <p className="muted small">{t("app.tagline")}</p>
           </div>
         </div>
-        <SearchBox index={index} wilayaName={wilayaName} t={t} onPick={onPickSearch} />
-        <div className="tools">
+        <SearchBox index={index} wilayaName={wilayaName} t={t} onPick={onPickSearch} onRequestOpen={openSearch} />
+        <div className="chrome-actions">
+          <button
+            type="button"
+            className="icon-btn"
+            aria-expanded={searchOpen}
+            aria-label={searchOpen ? t("search.close") : t("search.open")}
+            data-testid="search-toggle"
+            onClick={() => (searchOpen ? setSearchOpen(false) : openSearch())}
+          >
+            🔍
+          </button>
+          <button
+            type="button"
+            className="icon-btn"
+            aria-expanded={menuOpen}
+            aria-label={menuOpen ? t("menu.close") : t("menu.open")}
+            data-testid="menu-toggle"
+            onClick={() => { setSearchOpen(false); setMenuOpen((o) => !o); }}
+          >
+            ⋯
+          </button>
+        </div>
+        <div className="tools" inert={isMobile && !menuOpen}>
           <div className="segmented small" role="group" aria-label={t("lang.label")}>
             {LANGS.map((l) => (
               <button key={l.id} type="button" className={lang === l.id ? "on" : ""} aria-pressed={lang === l.id} data-testid={`lang-${l.id}`} onClick={() => setLang(l.id)}>
@@ -355,25 +426,35 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
               </button>
             ))}
           </div>
-          <button type="button" className="icon-btn" onClick={() => setTheme(theme === "dark" ? "light" : "dark")} aria-label={t("theme.toggle")} data-testid="theme-toggle">
-            {theme === "dark" ? "☀" : "☾"}
+          <button type="button" className="icon-btn tool-row" onClick={() => setTheme(theme === "dark" ? "light" : "dark")} aria-label={t("theme.toggle")} data-testid="theme-toggle">
+            <span aria-hidden="true">{theme === "dark" ? "☀" : "☾"}</span>
+            <span className="tool-label">{t("theme.toggle")}</span>
           </button>
-          <button type="button" className="icon-btn" onClick={share} aria-label={t("share.copy")} data-testid="share">
-            {copied ? "✓" : "🔗"}
+          <button type="button" className="icon-btn tool-row" onClick={share} aria-label={t("share.copy")} data-testid="share">
+            <span aria-hidden="true">{copied ? "✓" : "🔗"}</span>
+            <span className="tool-label">{copied ? t("share.copied") : t("share.copy")}</span>
           </button>
-          <button type="button" className="icon-btn" onClick={() => setAboutOpen(true)} aria-label={t("about.open")} data-testid="about-open">
-            ?
+          <button type="button" className="icon-btn tool-row" onClick={() => { setMenuOpen(false); setAboutOpen(true); }} aria-label={t("about.open")} data-testid="about-open">
+            <span aria-hidden="true">?</span>
+            <span className="tool-label">{t("about.title")}</span>
           </button>
         </div>
       </header>
+      {isMobile && !chromeVisible && (
+        <button type="button" className="chrome-reveal" aria-label={t("chrome.show")} data-testid="chrome-reveal" onClick={showChrome}>
+          ☰
+        </button>
+      )}
 
+      {selection.wilaya && (
       <Breadcrumb
-        wilayaName={selection.wilaya ? wilayaName(selection.wilaya) : null}
+        wilayaName={wilayaName(selection.wilaya)}
         communeName={selection.commune ? (ds.communes[selection.commune]?.n ?? selection.commune) : null}
         t={t}
         onRoot={clearAll}
         onWilaya={clearCommune}
       />
+      )}
 
       <aside
         className={`col left ${sheetOpen ? "sheet-open" : "sheet-closed"}${sheetDragY !== null ? " sheet-dragging" : ""}`}
