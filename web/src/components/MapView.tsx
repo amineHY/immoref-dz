@@ -52,9 +52,14 @@ const ALGERIA: BBox = [-8.7, 18.9, 12.0, 37.2];
 const COMMUNE_ZOOM = 6.4;
 const DIM_OPACITY = 0.38;
 
+/**
+ * Contours lisibles sur les aplats colorés : quasi-noir en clair, blanc cassé en sombre.
+ * Hiérarchie wilaya > commune par l'épaisseur (layers) et l'opacité (ici),
+ * pour voir d'un coup d'œil quand on change de commune ou de wilaya.
+ */
 const THEME_PAINT = {
-  dark: { bg: "#0b1220", line: "#0b1220", sel: "#ffffff" },
-  light: { bg: "#eef2f8", line: "#ffffff", sel: "#0b1220" },
+  dark: { bg: "#0b1220", wilaya: "#f5f5f0", wilayaOpacity: 0.8, commune: "#f5f5f0", communeOpacity: 0.4, sel: "#ffffff" },
+  light: { bg: "#eef2f8", wilaya: "#1a1a1a", wilayaOpacity: 0.85, commune: "#1a1a1a", communeOpacity: 0.45, sel: "#0b1220" },
 } as const;
 
 function hasWebGL(): boolean {
@@ -178,12 +183,6 @@ export function MapView({ ds, view, selection, theme, basemap, fillScale, amenit
           },
         });
         map.addLayer({
-          id: "wilayas-line",
-          type: "line",
-          source: "wilayas",
-          paint: { "line-color": THEME_PAINT.dark.line, "line-width": ["interpolate", ["linear"], ["zoom"], 4, 0.6, 8, 1.6] as never },
-        });
-        map.addLayer({
           id: "communes-fill",
           type: "fill",
           source: "communes",
@@ -198,21 +197,37 @@ export function MapView({ ds, view, selection, theme, basemap, fillScale, amenit
           type: "line",
           source: "communes",
           minzoom: COMMUNE_ZOOM - 0.4,
-          paint: { "line-color": THEME_PAINT.dark.line, "line-width": ["interpolate", ["linear"], ["zoom"], 6, 0.2, 10, 1] as never },
+          paint: {
+            "line-color": THEME_PAINT.dark.commune,
+            "line-opacity": THEME_PAINT.dark.communeOpacity,
+            "line-width": ["interpolate", ["linear"], ["zoom"], 6, 0.4, 10, 1.1, 13, 1.6] as never,
+          },
+        });
+        // Contour wilaya après les communes : sinon leur remplissage le masque au zoom.
+        map.addLayer({
+          id: "wilayas-line",
+          type: "line",
+          source: "wilayas",
+          paint: {
+            "line-color": THEME_PAINT.dark.wilaya,
+            "line-opacity": THEME_PAINT.dark.wilayaOpacity,
+            "line-width": ["interpolate", ["linear"], ["zoom"], 4, 0.8, 8, 1.8, 11, 2.4] as never,
+          },
         });
         map.addLayer({
           id: "selected-line",
           type: "line",
           source: "communes",
           filter: ["==", ["get", "id"], ""],
-          paint: { "line-color": THEME_PAINT.dark.sel, "line-width": 2.5 },
+          // Double trait (gap) : la sélection reste distincte des contours noirs ordinaires.
+          paint: { "line-color": THEME_PAINT.dark.sel, "line-width": 2, "line-gap-width": 2 },
         });
         map.addLayer({
           id: "selected-wilaya-line",
           type: "line",
           source: "wilayas",
           filter: ["==", ["get", "id"], ""],
-          paint: { "line-color": THEME_PAINT.dark.sel, "line-width": 2 },
+          paint: { "line-color": THEME_PAINT.dark.sel, "line-width": 1.8, "line-gap-width": 2.2 },
         });
         for (const id of ["bm-light-labels", "bm-dark-labels"]) {
           map.addLayer({ id, type: "raster", source: id, layout: { visibility: "none" } });
@@ -348,8 +363,10 @@ export function MapView({ ds, view, selection, theme, basemap, fillScale, amenit
     if (!map || !ready) return;
     const t = THEME_PAINT[theme];
     map.setPaintProperty("bg", "background-color", t.bg);
-    map.setPaintProperty("wilayas-line", "line-color", t.line);
-    map.setPaintProperty("communes-line", "line-color", t.line);
+    map.setPaintProperty("wilayas-line", "line-color", t.wilaya);
+    map.setPaintProperty("wilayas-line", "line-opacity", t.wilayaOpacity);
+    map.setPaintProperty("communes-line", "line-color", t.commune);
+    map.setPaintProperty("communes-line", "line-opacity", t.communeOpacity);
     map.setPaintProperty("selected-line", "line-color", t.sel);
     map.setPaintProperty("selected-wilaya-line", "line-color", t.sel);
     const color = ["coalesce", ["feature-state", "c"], NO_DATA_COLOR[theme]];
