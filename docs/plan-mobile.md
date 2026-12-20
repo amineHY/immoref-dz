@@ -1,4 +1,4 @@
-# Plan d'adaptation mobile — Immoref DZ
+# Plan d'adaptation mobile — ImmoRef DZ
 
 Constat (capture mobile du 20 décembre 2026) : le panneau de filtres occupe en
 permanence la moitié basse de l'écran (`max-height: 42vh`), l'attribution du fond

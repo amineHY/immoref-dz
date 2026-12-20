@@ -4,7 +4,8 @@ import { useEffect, useRef, useState } from "react";
 import { NO_DATA_COLOR } from "../lib/color";
 import { AMENITY_COLOR, AMENITY_KINDS, attribution, DEM_TILES, RASTER_SOURCES, visibleLayers } from "../lib/basemap";
 import { ALGERIA_BBOX, bboxIndex, circlePolygon, featureAt, inBBox, type AreaFeature, type BBox } from "../lib/geo";
-import type { AmenityKind, BasemapId, Dataset, Selection, Theme } from "../lib/types";
+import type { AmenityKind, BasemapId, Dataset, Lang, Selection, Theme } from "../lib/types";
+import { buildLabelFeatures } from "../lib/labels";
 import type { View } from "../lib/view";
 
 export interface HoverInfo {
@@ -21,6 +22,7 @@ interface Props {
   view: View;
   selection: Selection;
   theme: Theme;
+  lang: Lang;
   basemap: BasemapId;
   /** multiplicateur d'opacité des aplats de couleur (1 = opaque) */
   fillScale: number;
@@ -58,9 +60,31 @@ const DIM_OPACITY = 0.38;
  * pour voir d'un coup d'œil quand on change de commune ou de wilaya.
  */
 const THEME_PAINT = {
-  dark: { bg: "#0b1220", wilaya: "#f5f5f0", wilayaOpacity: 0.8, commune: "#f5f5f0", communeOpacity: 0.4, sel: "#ffffff" },
-  light: { bg: "#eef2f8", wilaya: "#1a1a1a", wilayaOpacity: 0.85, commune: "#1a1a1a", communeOpacity: 0.45, sel: "#0b1220" },
+  dark: { bg: "#0b1220", wilaya: "#f5f5f0", wilayaOpacity: 0.8, commune: "#f5f5f0", communeOpacity: 0.4, sel: "#ffffff", label: "#f8fafc", labelHalo: "rgba(11,18,32,0.85)" },
+  light: { bg: "#eef2f8", wilaya: "#1a1a1a", wilayaOpacity: 0.85, commune: "#1a1a1a", communeOpacity: 0.45, sel: "#0b1220", label: "#111827", labelHalo: "rgba(255,255,255,0.9)" },
 } as const;
+
+/**
+ * Étiquettes hiérarchiques : noms de wilayas au zoom moyen, noms de communes
+ * au zoom fort. Les noms du fond Esri ne suffisent pas (rares, gris, aucune
+ * commune) : on étiquette nos propres territoires, au-dessus des aplats.
+ * Glyphes Noto Sans (latin + arabe) servis par OpenFreeMap, comme les tuiles
+ * de fond sont servies par Esri ; plugin RTL chargé paresseusement pour
+ * l'arabe (lettres liées, ordre droite-à-gauche).
+ */
+const GLYPHS_URL = "https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf";
+const WILAYA_LABEL_MINZOOM = 5.2;
+const COMMUNE_LABEL_MINZOOM = 7.8;
+let rtlPluginSet = false;
+function ensureRtlPlugin() {
+  if (rtlPluginSet) return;
+  rtlPluginSet = true;
+  try {
+    void maplibregl.setRTLTextPlugin("https://unpkg.com/@mapbox/mapbox-gl-rtl-text@0.4.0/dist/mapbox-gl-rtl-text.js", true);
+  } catch {
+    /* arabe dégradé plutôt que carte cassée */
+  }
+}
 
 function hasWebGL(): boolean {
   try {
@@ -92,7 +116,7 @@ function fillOpacities(wilaya: string | null, s: number) {
 
 const EMPTY_FC = { type: "FeatureCollection", features: [] } as const;
 
-export function MapView({ ds, view, selection, theme, basemap, fillScale, amenityKinds, amenityNames, label, labels, onSelect, onClear, onHover, onReset, padding }: Props) {
+export function MapView({ ds, view, selection, theme, lang, basemap, fillScale, amenityKinds, amenityNames, label, labels, onSelect, onClear, onHover, onReset, padding }: Props) {
   const box = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MLMap | null>(null);
   const bboxes = useRef<Map<string, BBox>>(new Map());
@@ -116,11 +140,12 @@ export function MapView({ ds, view, selection, theme, basemap, fillScale, amenit
       setFailed(true);
       return;
     }
+    ensureRtlPlugin();
     let map: MLMap;
     try {
       map = new maplibregl.Map({
         container: box.current,
-        style: { version: 8, sources: {}, layers: [{ id: "bg", type: "background", paint: { "background-color": THEME_PAINT.dark.bg } }] },
+        style: { version: 8, glyphs: GLYPHS_URL, sources: {}, layers: [{ id: "bg", type: "background", paint: { "background-color": THEME_PAINT.dark.bg } }] },
         bounds: toBounds(ALGERIA),
         fitBoundsOptions: { padding: latest.current.padding },
         attributionControl: false,
@@ -232,6 +257,54 @@ export function MapView({ ds, view, selection, theme, basemap, fillScale, amenit
         for (const id of ["bm-light-labels", "bm-dark-labels"]) {
           map.addLayer({ id, type: "raster", source: id, layout: { visibility: "none" } });
         }
+        // Étiquettes au-dessus des aplats, des contours et des noms du fond.
+        const nameAr = new Map([...latest.current.ds.wilayaByCode.values()].map((w) => [w.code, w.nameAr]));
+        map.addSource("wilaya-labels", { type: "geojson", data: buildLabelFeatures(wil.features, nameAr) as never });
+        map.addSource("commune-labels", { type: "geojson", data: buildLabelFeatures(com.features) as never });
+        map.addLayer({
+          id: "commune-labels",
+          type: "symbol",
+          source: "commune-labels",
+          minzoom: COMMUNE_LABEL_MINZOOM,
+          layout: {
+            "text-field": ["get", "n"],
+            "text-font": ["Noto Sans Regular"],
+            "text-size": ["interpolate", ["linear"], ["zoom"], 7.8, 9.5, 10, 11, 12.5, 12.5],
+            "text-max-width": 9,
+            "text-padding": 2,
+            "text-allow-overlap": false,
+            "symbol-sort-key": ["get", "s"],
+          },
+          paint: {
+            "text-color": THEME_PAINT.dark.label,
+            "text-halo-color": THEME_PAINT.dark.labelHalo,
+            "text-halo-width": 1.4,
+            "text-opacity": ["interpolate", ["linear"], ["zoom"], COMMUNE_LABEL_MINZOOM, 0, COMMUNE_LABEL_MINZOOM + 0.5, 1],
+          },
+        } as never);
+        map.addLayer({
+          id: "wilaya-labels",
+          type: "symbol",
+          source: "wilaya-labels",
+          minzoom: WILAYA_LABEL_MINZOOM,
+          maxzoom: 10.6,
+          layout: {
+            "text-field": ["get", "n"],
+            "text-font": ["Noto Sans Bold"],
+            "text-size": ["interpolate", ["linear"], ["zoom"], 5.2, 10, 7, 13, 9, 15],
+            "text-max-width": 10,
+            "text-padding": 3,
+            "text-allow-overlap": false,
+            "symbol-sort-key": ["get", "s"],
+          },
+          paint: {
+            "text-color": THEME_PAINT.dark.label,
+            "text-halo-color": THEME_PAINT.dark.labelHalo,
+            "text-halo-width": 1.6,
+            // Apparaît en zoomant, s'efface quand les communes prennent le relais.
+            "text-opacity": ["interpolate", ["linear"], ["zoom"], WILAYA_LABEL_MINZOOM, 0, WILAYA_LABEL_MINZOOM + 0.6, 1, 9.9, 1, 10.6, 0],
+          },
+        } as never);
         map.addSource("amenities", { type: "geojson", data: EMPTY_FC as never });
         for (const kind of AMENITY_KINDS) {
           map.addLayer({
@@ -369,6 +442,10 @@ export function MapView({ ds, view, selection, theme, basemap, fillScale, amenit
     map.setPaintProperty("communes-line", "line-opacity", t.communeOpacity);
     map.setPaintProperty("selected-line", "line-color", t.sel);
     map.setPaintProperty("selected-wilaya-line", "line-color", t.sel);
+    for (const id of ["wilaya-labels", "commune-labels"]) {
+      map.setPaintProperty(id, "text-color", t.label);
+      map.setPaintProperty(id, "text-halo-color", t.labelHalo);
+    }
     const color = ["coalesce", ["feature-state", "c"], NO_DATA_COLOR[theme]];
     map.setPaintProperty("wilayas-fill", "fill-color", color);
     map.setPaintProperty("communes-fill", "fill-color", color);
@@ -417,6 +494,7 @@ export function MapView({ ds, view, selection, theme, basemap, fillScale, amenit
     const { wilaya, commune } = selection;
     map.setFilter("communes-fill", wilaya ? ["==", ["get", "w"], wilaya] : null);
     map.setFilter("communes-line", wilaya ? ["==", ["get", "w"], wilaya] : null);
+    map.setFilter("commune-labels", wilaya ? ["==", ["get", "w"], wilaya] : null);
     map.setFilter("selected-line", ["==", ["get", "id"], commune ?? ""]);
     map.setFilter("selected-wilaya-line", ["==", ["get", "id"], wilaya ?? ""]);
     map.setLayerZoomRange("communes-fill", wilaya ? 0 : COMMUNE_ZOOM - 0.4, 24);
@@ -432,6 +510,18 @@ export function MapView({ ds, view, selection, theme, basemap, fillScale, amenit
       map.fitBounds(toBounds(ALGERIA), { padding: pad, duration: 800 });
     }
   }, [selection.wilaya, selection.commune, ready]);
+
+  // Langue des étiquettes : wilayas en arabe si l'interface est en arabe
+  // (nom arabe connu), communes en français (seul nom porté par les données).
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !ready) return;
+    map.setLayoutProperty(
+      "wilaya-labels",
+      "text-field",
+      lang === "ar" ? ["case", ["!=", ["get", "na"], ""], ["get", "na"], ["get", "n"]] : ["get", "n"],
+    );
+  }, [lang, ready]);
 
   const say = (text: string, error = false) => {
     clearTimeout(toastTimer.current);
