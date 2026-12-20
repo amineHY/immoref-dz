@@ -9,6 +9,7 @@ import { estimate, hasData, measureOf, pctDiff, rangeFor, valueFor } from "../sr
 import { buildSearchIndex, search } from "../src/lib/search";
 import { decodeState, DEFAULT_STATE, encodeState } from "../src/lib/urlState";
 import { communeRows, computeView, nationalValue, wilayaRows } from "../src/lib/view";
+import { buildLabelFeatures, labelPoint } from "../src/lib/labels";
 import { sampleDataset } from "./fixtures";
 
 // zones : centre-ville, résidentielle, périphérique, éloignement
@@ -247,5 +248,47 @@ describe("géolocalisation", () => {
     expect(ring[0]).toEqual(ring[ring.length - 1]);
     const dLat = Math.max(...ring.map((p) => p[1])) - 36;
     expect(dLat * 111_320).toBeCloseTo(1000, -1);
+  });
+});
+
+
+describe("labels", () => {
+  const squareAt = (x: number, y: number, d: number) => ({
+    type: "Polygon",
+    coordinates: [[[x, y], [x + d, y], [x + d, y + d], [x, y + d], [x, y]]],
+  });
+
+  it("place l'étiquette au centre d'un territoire simple", () => {
+    const lp = labelPoint({ properties: { id: "a", n: "A" }, geometry: squareAt(0, 0, 2) } as never);
+    expect(lp?.point).toEqual([1, 1]);
+    expect(lp?.area).toBeCloseTo(4);
+  });
+
+  it("reste à l'intérieur d'un territoire concave", () => {
+    // Forme en C : le centroïde tombe dans le creux, hors du polygone.
+    const cShape = {
+      type: "Polygon",
+      coordinates: [[[0, 0], [4, 0], [4, 1], [1, 1], [1, 3], [4, 3], [4, 4], [0, 4], [0, 0]]],
+    };
+    const feat = { properties: { id: "c", n: "C" }, geometry: cShape };
+    const lp = labelPoint(feat as never);
+    expect(lp).not.toBeNull();
+    expect(pointInGeometry(cShape as never, lp!.point[0], lp!.point[1])).toBe(true);
+  });
+
+  it("construit les points d'étiquette avec nom arabe et priorité aux grands territoires", () => {
+    const fc = buildLabelFeatures(
+      [
+        { properties: { id: "DZ-01", n: "Grande" }, geometry: squareAt(0, 0, 4) },
+        { properties: { id: "DZ-02", n: "Petite", w: "DZ-01" }, geometry: squareAt(10, 10, 1) },
+        { properties: { id: "DZ-03" }, geometry: squareAt(20, 20, 1) },
+      ] as never,
+      new Map([["DZ-01", "كبيرة"]]),
+    );
+    expect(fc.features).toHaveLength(2);
+    expect(fc.features[0].properties).toMatchObject({ n: "Grande", na: "كبيرة" });
+    expect(fc.features[1].properties).toMatchObject({ n: "Petite", na: "", w: "DZ-01" });
+    // Clé de tri plus petite = placé en premier : le grand territoire gagne.
+    expect(fc.features[0].properties.s).toBeLessThan(fc.features[1].properties.s);
   });
 });

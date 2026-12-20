@@ -280,6 +280,7 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
         view={view}
         selection={selection}
         theme={theme}
+        lang={lang}
         basemap={basemap}
         fillScale={computeFillScale(basemap, opacity)}
         amenityKinds={amenityKinds}
