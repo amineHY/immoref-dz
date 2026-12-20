@@ -107,6 +107,7 @@ const fr: Dict = {
   "crumb.root": "Algérie",
   "crumb.label": "Fil d'Ariane",
   "mobile.list": "Classement",
+  "filters.toggle": "Afficher ou masquer les filtres",
   "mobile.map": "Carte",
 };
 
@@ -215,6 +216,7 @@ const en: Dict = {
   "crumb.root": "Algeria",
   "crumb.label": "Breadcrumb",
   "mobile.list": "Ranking",
+  "filters.toggle": "Show or hide filters",
   "mobile.map": "Map",
 };
 
@@ -277,6 +279,7 @@ const ar: Dict = {
   "unit.m2": "دج/م²",
   "unit.ha": "دج/هكتار",
   "mobile.list": "الترتيب",
+  "filters.toggle": "إظهار أو إخفاء المرشحات",
   "mobile.map": "الخريطة",
   "map.zoomIn": "تكبير",
   "map.zoomOut": "تصغير",

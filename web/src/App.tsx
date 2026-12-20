@@ -154,6 +154,7 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
   }, [basemap, opacity]);
   const [copied, setCopied] = useState(false);
   const [tab, setTab] = useState<"map" | "list">("map");
+  const [sheetOpen, setSheetOpen] = useState(false);
   const isMobile = useIsMobile();
 
   // État <-> URL : un changement de lieu crée une entrée d'historique (bouton Précédent), un simple filtre non.
@@ -191,6 +192,7 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
         if (c) setSelection({ wilaya: c.w, commune: id });
       }
       setHover(null);
+      setSheetOpen(false);
     },
     [ds, setSelection],
   );
@@ -252,7 +254,7 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
   };
 
   const padding = isMobile
-    ? { top: 130, bottom: 260, left: 20, right: 20 }
+    ? { top: 124, bottom: sheetOpen ? 380 : 140, left: 16, right: 16 }
     : { top: 40, bottom: 40, left: lang === "ar" ? 400 : 360, right: lang === "ar" ? 360 : 400 };
 
   const hoverInfo = hover
@@ -267,6 +269,8 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
     : null;
 
   const natureName = natureLabel(lang, filters.nature, ds.meta.natures.find((n) => n.id === filters.nature)?.label ?? "");
+  const typeName = ds.meta.natures.find((n) => n.id === filters.nature)?.types.find((x) => x.id === filters.type)?.label ?? filters.type;
+  const filterSummary = `${natureName} · ${typeName} · ${t(`measure.${filters.measure}`)}`;
   const selectedSeries = seriesIndex(ds, filters.nature, filters.type);
 
   return (
@@ -334,7 +338,20 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
         onWilaya={clearCommune}
       />
 
-      <aside className="col left">
+      <aside className={`col left ${sheetOpen ? "sheet-open" : "sheet-closed"}`} id="filters-sheet">
+        <button
+          type="button"
+          className="sheet-handle"
+          aria-expanded={sheetOpen}
+          aria-controls="filters-sheet"
+          aria-label={t("filters.toggle")}
+          data-testid="sheet-handle"
+          onClick={() => setSheetOpen((o) => !o)}
+        >
+          <span className="sheet-grip" aria-hidden="true" />
+          <span className="sheet-summary">{filterSummary}</span>
+          <span className="sheet-chevron" aria-hidden="true">{sheetOpen ? "▾" : "▴"}</span>
+        </button>
         <Filters ds={ds} filters={filters} lang={lang} t={t} onChange={setFilters} />
         <Legend
           scale={selection.wilaya ? view.communeScale : view.wilayaScale}
