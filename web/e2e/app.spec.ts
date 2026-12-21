@@ -52,16 +52,31 @@ test.describe("ImmoRef DZ — parcours principal", () => {
     const first = await map.getAttribute("data-wilaya");
     await expect(page.getByTestId("breadcrumb")).toContainText("Algérie");
 
-    // Zoom avant / arrière via les boutons
-    await page.waitForTimeout(1200);
+    // Zoom avant / arrière via les boutons. data-zoom n'est mis à jour qu'à zoomend :
+    // on attend que le niveau se stabilise plutôt qu'un délai fixe, trop court sur le runner CI.
+    const zoomStable = async () => {
+      let prev = await zoomOf();
+      await expect
+        .poll(
+          async () => {
+            const z = await zoomOf();
+            const stable = z === prev;
+            prev = z;
+            return stable;
+          },
+          { intervals: [300] },
+        )
+        .toBe(true);
+      return prev;
+    };
+    await zoomStable();
     await page.getByTestId("zoom-out").click();
     await page.getByTestId("zoom-out").click();
-    await page.waitForTimeout(600);
+    await zoomStable();
     await page.screenshot({ path: "test-results/screens/wilaya-context.png" });
     await page.getByTestId("zoom-in").click();
     await page.getByTestId("zoom-in").click();
-    await page.waitForTimeout(600);
-    const z0 = await zoomOf();
+    const z0 = await zoomStable();
     await page.getByTestId("zoom-out").click();
     await expect.poll(zoomOf).toBeLessThan(z0);
     await page.getByTestId("zoom-in").click();
@@ -199,6 +214,8 @@ test.describe("ImmoRef DZ — parcours principal", () => {
     await page.getByTestId("amenity-sante").check();
     expect((await geojson).ok()).toBe(true);
     expect(await vis("amenity-sante")).toBe("visible");
+    // l'attribution est réduite au bouton ⓘ et se referme au rechargement : on la rouvre
+    await page.getByTestId("attrib-toggle").click();
     await expect(page.getByTestId("map-attrib")).toContainText("ODbL");
     await page.getByTestId("rank-list").locator("button").first().click();
     await expect(page.getByTestId("detail-amenities")).toBeVisible();
@@ -283,6 +300,9 @@ test.describe("ImmoRef DZ — parcours principal", () => {
     await expect(page.getByTestId("ranking")).toBeVisible();
     await page.screenshot({ path: "test-results/screens/mobile-list.png" });
     await page.getByTestId("tab-map").click();
+    // en mobile la légende vit dans la feuille filtres, fermée par défaut : on l'ouvre
+    await expect(page.getByTestId("sheet-handle")).toBeVisible();
+    await page.getByTestId("sheet-handle").click();
     await expect(page.getByTestId("legend")).toBeVisible();
     await page.screenshot({ path: "test-results/screens/mobile-map.png" });
   });
