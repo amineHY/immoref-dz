@@ -55,16 +55,21 @@ test.describe("ImmoRef DZ — parcours principal", () => {
     // Zoom avant / arrière via les boutons. data-zoom n'est mis à jour qu'à zoomend :
     // on attend que le niveau se stabilise plutôt qu'un délai fixe, trop court sur le runner CI.
     const zoomStable = async () => {
+      // Laisser l'animation démarrer, puis exiger un niveau inchangé sur
+      // plusieurs lectures : un seul poll passerait avant même le zoomend,
+      // et les clics suivants tomberaient pendant l'animation.
+      await page.waitForTimeout(700);
       let prev = await zoomOf();
+      let unchanged = 0;
       await expect
         .poll(
           async () => {
             const z = await zoomOf();
-            const stable = z === prev;
+            unchanged = z === prev ? unchanged + 1 : 0;
             prev = z;
-            return stable;
+            return unchanged >= 4;
           },
-          { intervals: [300] },
+          { intervals: [300], timeout: 15_000 },
         )
         .toBe(true);
       return prev;
