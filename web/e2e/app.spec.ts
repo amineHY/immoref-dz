@@ -253,6 +253,38 @@ test.describe("ImmoRef DZ — parcours principal", () => {
       expect(px.y).toBeGreaterThan(0);
       await page.screenshot({ path: "test-results/screens/located.png" });
     });
+
+    test("stockage indisponible : l'explication n'est donnée qu'une fois", async ({ page }) => {
+      await page.addInitScript(() => {
+        Object.defineProperty(window, "localStorage", {
+          configurable: true,
+          get() {
+            throw new DOMException("accès refusé", "SecurityError");
+          },
+        });
+        const w = window as unknown as { __geoCalls: number };
+        w.__geoCalls = 0;
+        const real = navigator.geolocation.getCurrentPosition.bind(navigator.geolocation);
+        navigator.geolocation.getCurrentPosition = (ok, ko, opts) => {
+          w.__geoCalls += 1;
+          real(ok, ko, opts);
+        };
+      });
+      await page.goto("/");
+      const map = page.getByTestId("map");
+      await expect(map).toHaveAttribute("data-ready", "true", { timeout: 30_000 });
+      const geoCalls = () => page.evaluate(() => (window as unknown as { __geoCalls: number }).__geoCalls);
+      await page.getByTestId("locate").click();
+      await expect(page.getByTestId("locate-toast")).toContainText("Utiliser votre position");
+      expect(await geoCalls()).toBe(0);
+      await page.getByTestId("locate-retry").click();
+      await expect(page.getByTestId("locate-toast")).toContainText("Vous êtes ici");
+      expect(await geoCalls()).toBe(1);
+      // Deuxième tap : demande directe, sans nouvelle explication.
+      await page.getByTestId("locate").click();
+      await expect.poll(geoCalls).toBe(2);
+      await expect(page.getByTestId("locate-retry")).toHaveCount(0);
+    });
   });
 
   test.describe("ma position hors d'Algérie", () => {

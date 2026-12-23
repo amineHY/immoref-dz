@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import { bboxIndex, circlePolygon, featureAt, inBBox, pointInGeometry, ALGERIA_BBOX } from "../src/lib/geo";
 import { attribution, fillScale, visibleLayers } from "../src/lib/basemap";
 import { buildScale, rampColor, RAMP } from "../src/lib/color";
@@ -10,6 +10,7 @@ import { buildSearchIndex, search } from "../src/lib/search";
 import { decodeState, DEFAULT_STATE, encodeState } from "../src/lib/urlState";
 import { communeRows, computeView, nationalValue, wilayaRows } from "../src/lib/view";
 import { buildLabelFeatures, labelPoint } from "../src/lib/labels";
+import { readStored, writeStored } from "../src/lib/storage";
 import { sampleDataset } from "./fixtures";
 
 // zones : centre-ville, résidentielle, périphérique, éloignement
@@ -267,6 +268,32 @@ describe("géolocalisation", () => {
     expect(ring[0]).toEqual(ring[ring.length - 1]);
     const dLat = Math.max(...ring.map((p) => p[1])) - 36;
     expect(dLat * 111_320).toBeCloseTo(1000, -1);
+  });
+
+  it("sans localStorage, l'explication n'est donnée qu'une fois par session (repli mémoire)", () => {
+    const broken = { getItem: vi.fn(() => { throw new Error("SecurityError"); }), setItem: vi.fn(() => { throw new Error("QuotaExceededError"); }) };
+    vi.stubGlobal("localStorage", broken);
+    try {
+      expect(readStored("test.explained.sansStockage")).toBeNull();
+      writeStored("test.explained.sansStockage", "1");
+      expect(readStored("test.explained.sansStockage")).toBe("1");
+      expect(broken.setItem).toHaveBeenCalled();
+    } finally {
+      vi.unstubAllGlobals();
+    }
+  });
+
+  it("avec localStorage, le choix est persisté entre les visites", () => {
+    const store = new Map<string, string>();
+    vi.stubGlobal("localStorage", { getItem: (k: string) => store.get(k) ?? null, setItem: (k: string, v: string) => void store.set(k, v) });
+    try {
+      writeStored("test.explained.avecStockage", "1");
+      expect(store.get("test.explained.avecStockage")).toBe("1");
+      store.set("test.autreVisite", "1");
+      expect(readStored("test.autreVisite")).toBe("1");
+    } finally {
+      vi.unstubAllGlobals();
+    }
   });
 });
 

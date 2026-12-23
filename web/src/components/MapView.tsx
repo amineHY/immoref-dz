@@ -6,6 +6,7 @@ import { AMENITY_COLOR, AMENITY_KINDS, attribution, DEM_TILES, RASTER_SOURCES, v
 import { ALGERIA_BBOX, bboxIndex, circlePolygon, featureAt, inBBox, type AreaFeature, type BBox } from "../lib/geo";
 import type { AmenityKind, BasemapId, Dataset, Lang, Selection, Theme } from "../lib/types";
 import { buildLabelFeatures } from "../lib/labels";
+import { readStored, writeStored } from "../lib/storage";
 import type { View } from "../lib/view";
 
 export interface HoverInfo {
@@ -606,24 +607,15 @@ export function MapView({ ds, view, selection, theme, lang, basemap, fillScale, 
 
   /**
    * Premier tap : micro-explication avant la demande système, pour que
-   * l'autorisation ne tombe pas sans contexte. Ensuite, demande directe.
+   * l'autorisation ne tombe pas sans contexte. Ensuite, demande directe
+   * (mémorisé ; en mémoire pour la session si localStorage est indisponible).
    */
   const locate = () => {
-    let explained = false;
-    try {
-      explained = localStorage.getItem("immoref.locateExplained") === "1";
-    } catch {
-      /* stockage indisponible : on explique à chaque fois, sans bloquer */
-    }
-    if (!explained) return say(labels.locateExplain, "prompt");
+    if (readStored("immoref.locateExplained") !== "1") return say(labels.locateExplain, "prompt");
     requestLocate();
   };
   const confirmLocate = () => {
-    try {
-      localStorage.setItem("immoref.locateExplained", "1");
-    } catch {
-      /* idem */
-    }
+    writeStored("immoref.locateExplained", "1");
     requestLocate();
   };
 

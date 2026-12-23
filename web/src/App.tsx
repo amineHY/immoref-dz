@@ -18,6 +18,7 @@ import { Breadcrumb } from "./components/Breadcrumb";
 import { LANGS, natureLabel, translate } from "./lib/i18n";
 import { rangeFor } from "./lib/query";
 import { buildSearchIndex, type SearchHit } from "./lib/search";
+import { readStored, writeStored } from "./lib/storage";
 import type { AmenityKind, AmenityStats, BasemapId, Dataset, Filters as FiltersState, Lang, Selection, Theme } from "./lib/types";
 import { decodeState, encodeState, type AppState } from "./lib/urlState";
 import { communeRows, computeView, valuesOf, wilayaRows, type Place } from "./lib/view";
@@ -25,19 +26,19 @@ import { communeRows, computeView, valuesOf, wilayaRows, type Place } from "./li
 const MAX_COMPARE = 3;
 
 function initialTheme(): Theme {
-  const saved = typeof localStorage !== "undefined" ? localStorage.getItem("immoref.theme") : null;
+  const saved = readStored("immoref.theme");
   if (saved === "light" || saved === "dark") return saved;
   return typeof matchMedia !== "undefined" && matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
 }
 
 function initialLang(): Lang {
-  const saved = typeof localStorage !== "undefined" ? localStorage.getItem("immoref.lang") : null;
+  const saved = readStored("immoref.lang");
   if (saved === "fr" || saved === "en" || saved === "ar") return saved;
   return "fr";
 }
 
 function stored<T extends string>(key: string, allowed: readonly T[], fallback: T): T {
-  const v = typeof localStorage !== "undefined" ? localStorage.getItem(key) : null;
+  const v = readStored(key);
   return (allowed as readonly string[]).includes(v ?? "") ? (v as T) : fallback;
 }
 
@@ -75,11 +76,11 @@ export default function App() {
   useEffect(() => {
     document.documentElement.lang = lang;
     document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
-    localStorage.setItem("immoref.lang", lang);
+    writeStored("immoref.lang", lang);
   }, [lang]);
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
-    localStorage.setItem("immoref.theme", theme);
+    writeStored("immoref.theme", theme);
   }, [theme]);
 
   if (error) {
@@ -137,16 +138,14 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
   const [hover, setHover] = useState<HoverInfo | null>(null);
   const [aboutOpen, setAboutOpen] = useState(false);
   // Carte d'accueil première visite : fermée une fois, elle ne réapparaît pas.
-  const [introOpen, setIntroOpen] = useState(
-    () => typeof localStorage === "undefined" || localStorage.getItem("immoref.introSeen") !== "1",
-  );
+  const [introOpen, setIntroOpen] = useState(() => readStored("immoref.introSeen") !== "1");
   const closeIntro = useCallback(() => {
     setIntroOpen(false);
-    try { localStorage.setItem("immoref.introSeen", "1"); } catch { /* stockage indisponible */ }
+    writeStored("immoref.introSeen", "1");
   }, []);
   const [basemap, setBasemap] = useState<BasemapId>(() => stored("immoref.basemap", ["plan", "relief", "satellite", "none"] as const, "plan"));
   const [opacity, setOpacity] = useState(() => {
-    const n = Number(typeof localStorage !== "undefined" ? localStorage.getItem("immoref.opacity") : null);
+    const n = Number(readStored("immoref.opacity"));
     return n >= 0.2 && n <= 1 ? n : 0.7;
   });
   const [amenityKinds, setAmenityKinds] = useState<AmenityKind[]>([]);
@@ -159,8 +158,8 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
     };
   }, []);
   useEffect(() => {
-    localStorage.setItem("immoref.basemap", basemap);
-    localStorage.setItem("immoref.opacity", String(opacity));
+    writeStored("immoref.basemap", basemap);
+    writeStored("immoref.opacity", String(opacity));
   }, [basemap, opacity]);
   const [copied, setCopied] = useState(false);
   const [tab, setTab] = useState<"map" | "list">("map");

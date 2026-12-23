@@ -422,6 +422,23 @@ describe("App", () => {
     }
   });
 
+  it("stockage bloqué (cookies refusés) : l'application s'affiche quand même", async () => {
+    const original = Object.getOwnPropertyDescriptor(globalThis, "localStorage")!;
+    Object.defineProperty(globalThis, "localStorage", {
+      configurable: true,
+      get() {
+        throw new DOMException("accès refusé", "SecurityError");
+      },
+    });
+    try {
+      render(<App />);
+      expect(await screen.findByTestId("rank-list")).toBeInTheDocument();
+      expect(screen.getByTestId("intro")).toBeInTheDocument();
+    } finally {
+      Object.defineProperty(globalThis, "localStorage", original);
+    }
+  });
+
   it("affiche une erreur avec réessai quand le chargement échoue", async () => {
     stubFetch(3);
     render(<App />);
