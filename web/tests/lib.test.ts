@@ -4,7 +4,7 @@ import { attribution, fillScale, visibleLayers } from "../src/lib/basemap";
 import { buildScale, rampColor, RAMP } from "../src/lib/color";
 import { rowsToCsv } from "../src/lib/csv";
 import { fmtCompact, fmtPct, fmtRange, normalize } from "../src/lib/format";
-import { translate } from "../src/lib/i18n";
+import { DICTS, translate } from "../src/lib/i18n";
 import { estimate, hasData, measureOf, pctDiff, rangeFor, valueFor } from "../src/lib/query";
 import { buildSearchIndex, search } from "../src/lib/search";
 import { decodeState, DEFAULT_STATE, encodeState } from "../src/lib/urlState";
@@ -190,8 +190,27 @@ describe("csv & i18n", () => {
   });
   it("traduit avec repli et variables", () => {
     expect(translate("en", "panel.ranking.communes", { name: "Alger" })).toBe("Communes of Alger");
-    expect(translate("ar", "legend.note")).toBe(translate("en", "legend.note"));
+    expect(translate("ar", "legend.note")).not.toBe(translate("en", "legend.note"));
     expect(translate("fr", "cle.inconnue")).toBe("cle.inconnue");
+  });
+  it("FR, EN et AR définissent exactement les mêmes clés", () => {
+    const keys = (lang: keyof typeof DICTS) => Object.keys(DICTS[lang]).sort();
+    expect(keys("en")).toEqual(keys("fr"));
+    expect(keys("ar")).toEqual(keys("fr"));
+  });
+  it("chaque traduction garde les variables du français, sans texte vide", () => {
+    const vars = (s: string) => (s.match(/\{\w+\}/g) ?? []).sort();
+    for (const lang of ["en", "ar"] as const) {
+      for (const [k, fr] of Object.entries(DICTS.fr)) {
+        const s = DICTS[lang][k as keyof typeof DICTS.fr];
+        expect(s.trim(), `${lang}:${k}`).not.toBe("");
+        expect(vars(s), `${lang}:${k}`).toEqual(vars(fr));
+      }
+    }
+  });
+  it("l'arabe est réellement traduit (pas de repli français ou anglais recopié)", () => {
+    const latinOnly = Object.entries(DICTS.ar).filter(([k, s]) => k !== "app.title" && !/[\u0600-\u06FF]/.test(s));
+    expect(latinOnly).toEqual([]);
   });
 });
 

@@ -2,7 +2,9 @@ import type { Lang } from "./types";
 
 type Dict = Record<string, string>;
 
-const fr: Dict = {
+// Le français est la référence : l'anglais et l'arabe doivent définir exactement
+// les mêmes clés (vérifié au typage et par tests/lib.test.ts), sans repli silencieux.
+const fr = {
   "app.title": "ImmoRef DZ",
   "app.tagline": "Valeurs de référence officielles de l'immobilier en Algérie",
   "search.placeholder": "Rechercher une wilaya ou une commune…  ( / )",
@@ -137,10 +139,13 @@ const fr: Dict = {
   "search.close": "Fermer la recherche",
   "chrome.show": "Afficher les commandes",
   "map.attribution": "Sources de la carte",
-};
+  "mobile.tabs": "Vue carte ou classement",
+} satisfies Dict;
 
-const en: Dict = {
-  ...fr,
+export type MessageKey = keyof typeof fr;
+
+const en: Record<MessageKey, string> = {
+  "app.title": "ImmoRef DZ",
   "app.tagline": "Official real-estate reference values in Algeria",
   "search.placeholder": "Search a wilaya or commune…  ( / )",
   "search.empty": "No result",
@@ -274,10 +279,11 @@ const en: Dict = {
   "search.close": "Close search",
   "chrome.show": "Show controls",
   "map.attribution": "Map sources",
+  "mobile.tabs": "Map or ranking view",
 };
 
-const ar: Dict = {
-  ...en,
+const ar: Record<MessageKey, string> = {
+  "app.title": "ImmoRef DZ",
   "app.tagline": "القيم المرجعية الرسمية للعقار في الجزائر",
   "search.placeholder": "ابحث عن ولاية أو بلدية…  ( / )",
   "search.empty": "لا توجد نتائج",
@@ -295,12 +301,20 @@ const ar: Dict = {
   "zone.peripherique": "منطقة محيطية",
   "zone.eloignement": "منطقة بعيدة",
   "legend.title": "السعر المرجعي",
+  "legend.note": "ألوان حسب الرتبة: كل درجة لون تضم الحصة نفسها من الأماكن.",
   "legend.nodata": "لا بيانات",
+  "legend.scopeWilaya": "سلّم خاص بالولاية",
+  "legend.scopeNational": "سلّم وطني",
   "panel.ranking.wilayas": "ترتيب الولايات",
   "panel.ranking.communes": "بلديات {name}",
   "panel.ranking.top": "الأغلى",
   "panel.ranking.bottom": "الأرخص",
   "panel.ranking.all": "الكل ({n})",
+  "layers.title": "خريطة الأساس والتجهيزات",
+  "layers.basemap": "خريطة الأساس",
+  "layers.opacity": "شفافية الألوان",
+  "layers.amenities": "التجهيزات (OpenStreetMap)",
+  "layers.amenities.hint": "المنطقة التي لا توجد فيها تجهيزات مسجّلة تكون غالبًا غير مأهولة (صحراء، جبال). بيانات OSM: التغطية متفاوتة.",
   "basemap.plan": "خريطة",
   "basemap.relief": "تضاريس",
   "basemap.satellite": "قمر صناعي",
@@ -309,17 +323,28 @@ const ar: Dict = {
   "amenity.ecole": "مدارس",
   "amenity.universite": "جامعات",
   "amenity.mosquee": "مساجد",
+  "detail.amenities": "التجهيزات المسجّلة",
+  "detail.amenities.none": "لا توجد تجهيزات مسجّلة في OpenStreetMap: منطقة على الأرجح قليلة السكان أو غير مأهولة.",
   "tooltip.unnamed": "بلدية غير محددة",
   "tooltip.noData": "لا توجد أسعار مرتبطة بهذه المنطقة",
   "panel.close": "إغلاق",
   "panel.back": "→ كل الجزائر",
   "detail.zones": "المجالات حسب المنطقة",
+  "detail.vsNational": "مقارنة بالوسيط الوطني",
+  "detail.vsWilaya": "مقارنة بوسيط الولاية",
+  "detail.communes": "بلدية مسعّرة",
+  "detail.noMap": "هذه البلدية ليس لها مضلّع على الخريطة.",
+  "detail.noData": "لا توجد بيانات لهذه الفئة.",
+  "detail.period": "جدول {period}",
+  "detail.allCategories": "كل الأصناف",
   "estimator.title": "المقدّر",
   "estimator.surface": "المساحة (م²)",
   "estimator.result": "القيمة المرجعية التقديرية",
+  "estimator.hint": "المساحة بالهكتار بالنسبة للأراضي الفلاحية.",
   "compare.add": "قارن",
   "compare.remove": "إزالة",
   "compare.title": "مقارنة",
+  "compare.empty": "ثبّت حتى 3 أماكن لمقارنتها.",
   "export.csv": "تصدير CSV",
   "export.data": "بيانات مفتوحة",
   "share.copy": "نسخ الرابط",
@@ -354,6 +379,11 @@ const ar: Dict = {
   "retry": "إعادة المحاولة",
   "unit.m2": "دج/م²",
   "unit.ha": "دج/هكتار",
+  "tooltip.communes": "{n} بلدية",
+  "tooltip.click": "انقر للاستكشاف",
+  "map.label": "خريطة تفاعلية للأسعار المرجعية للعقار حسب الولاية والبلدية",
+  "map.controls": "عناصر التحكم في الخريطة",
+  "map.noWebgl": "WebGL غير متاح: لا يمكن عرض الخريطة. يبقى الترتيب متاحًا للاستعمال.",
   "mobile.list": "الترتيب",
   "filters.toggle": "إظهار أو إخفاء المرشحات",
   "filters.open": "المرشحات",
@@ -383,9 +413,10 @@ const ar: Dict = {
   "theme.toggle": "تغيير المظهر",
   "lang.label": "اللغة",
   "crumb.label": "مسار التنقل",
+  "mobile.tabs": "عرض الخريطة أو الترتيب",
 };
 
-const DICTS: Record<Lang, Dict> = { fr, en, ar };
+export const DICTS: Record<Lang, Record<MessageKey, string>> = { fr, en, ar };
 
 const NATURE_EN: Record<string, string> = {
   individuel: "Individual housing",
@@ -414,7 +445,7 @@ export function natureLabel(lang: Lang, id: string, fallback: string): string {
 }
 
 export function translate(lang: Lang, key: string, vars?: Record<string, string | number>): string {
-  let s = DICTS[lang][key] ?? fr[key] ?? key;
+  let s = (DICTS[lang] as Dict)[key] ?? (fr as Dict)[key] ?? key;
   if (vars) for (const [k, v] of Object.entries(vars)) s = s.replace(`{${k}}`, String(v));
   return s;
 }

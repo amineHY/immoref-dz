@@ -549,7 +549,7 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
         />
       </aside>
 
-      <nav className="mobile-tabs" aria-label="vue">
+      <nav className="mobile-tabs" aria-label={t("mobile.tabs")}>
         <button type="button" className={tab === "map" ? "on" : ""} onClick={() => setTab("map")} data-testid="tab-map">
           {t("mobile.map")}
         </button>
