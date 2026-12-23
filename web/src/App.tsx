@@ -8,6 +8,7 @@ import { Legend } from "./components/Legend";
 import { MapView, type HoverInfo } from "./components/MapView";
 import { RankingList } from "./components/RankingList";
 import { SearchBox } from "./components/SearchBox";
+import { useIdleHide } from "./hooks/useIdleHide";
 import { downloadText, rowsToCsv } from "./lib/csv";
 import { fillScale as computeFillScale } from "./lib/basemap";
 import { loadAmenityStats, loadDataset, seriesIndex, unitOf } from "./lib/data";
@@ -166,25 +167,15 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
   const [sheetOpen, setSheetOpen] = useState(false);
   const isMobile = useIsMobile();
   // Widgets du haut (mobile) : regroupés derrière loupe + menu, et effacés quand
-  // on manipule la carte ou après quelques secondes sans s'en servir, pour que
-  // la carte domine. Un bouton discret (et le tap sur la carte) les ramène.
-  const [chromeVisible, setChromeVisible] = useState(true);
+  // on manipule la carte ou après quelques secondes sans aucune interaction, pour
+  // que la carte domine. Un bouton discret (et le tap sur la carte) les ramène.
   const [menuOpen, setMenuOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const headerRef = useRef<HTMLElement>(null);
   const chromeBusy = aboutOpen || introOpen || sheetOpen || menuOpen || searchOpen || tab === "list";
-  const chromeBusyRef = useRef(chromeBusy);
-  chromeBusyRef.current = chromeBusy;
-  const showChrome = useCallback(() => setChromeVisible(true), []);
-  const hideChrome = useCallback(() => {
-    if (!chromeBusyRef.current) setChromeVisible(false);
-  }, []);
-  // Inactivité : les widgets s'estompent, sauf si l'un d'eux est en cours d'usage.
-  useEffect(() => {
-    if (!isMobile || !chromeVisible || chromeBusy) return;
-    const id = setTimeout(() => setChromeVisible(false), 7000);
-    return () => clearTimeout(id);
-  }, [isMobile, chromeVisible, chromeBusy, copied, lang, theme, selection]);
+  const { visible: chromeVisible, show: showChrome, hide: hideChrome, poke: pokeChrome } = useIdleHide(isMobile, chromeBusy);
+  // Changement de lieu sans interaction dans la page (Précédent, géolocalisation) : délai relancé.
+  useEffect(() => pokeChrome(), [pokeChrome, selection]);
   // Tap hors de l'en-tête : referme menu et recherche déployés.
   useEffect(() => {
     if (!menuOpen && !searchOpen) return;
@@ -198,11 +189,11 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
     return () => document.removeEventListener("pointerdown", onDown);
   }, [menuOpen, searchOpen]);
   const openSearch = useCallback(() => {
-    setChromeVisible(true);
+    showChrome();
     setMenuOpen(false);
     setSearchOpen(true);
     setTimeout(() => document.querySelector<HTMLInputElement>('[data-testid="search-input"]')?.focus());
-  }, []);
+  }, [showChrome]);
   // Glissement de la feuille mobile : offset vertical pendant le drag, null au repos.
   const [sheetDragY, setSheetDragY] = useState<number | null>(null);
   const sheetDrag = useRef<{ startY: number; dy: number; moved: boolean } | null>(null);
@@ -382,7 +373,7 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
           attribution: t("map.attribution"),
         }}
         onHover={setHover}
-        onUserInteract={() => { if (isMobile) hideChrome(); }}
+        onUserInteract={hideChrome}
         onMapTap={() => { setMenuOpen(false); setSearchOpen(false); showChrome(); }}
         padding={padding}
       />

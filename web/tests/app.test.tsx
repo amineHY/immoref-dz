@@ -1,8 +1,9 @@
 // @vitest-environment jsdom
-import { act, fireEvent, render, screen, within } from "@testing-library/react";
+import { act, fireEvent, render, renderHook, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { beforeEach, describe, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import App from "../src/App";
+import { useIdleHide } from "../src/hooks/useIdleHide";
 import { AboutModal } from "../src/components/AboutModal";
 import { Estimator } from "../src/components/Estimator";
 import { DetailPanel } from "../src/components/DetailPanel";
@@ -147,6 +148,76 @@ describe("composants", () => {
     expect(screen.getByRole("dialog")).toHaveTextContent(/valeurs fiscales/);
     fireEvent.keyDown(window, { key: "Escape" });
     expect(onClose).toHaveBeenCalled();
+  });
+});
+
+describe("useIdleHide (widgets mobiles qui s'effacent)", () => {
+  beforeEach(() => vi.useFakeTimers());
+  afterEach(() => vi.useRealTimers());
+  const wait = (ms: number) => act(() => vi.advanceTimersByTime(ms));
+
+  it("s'efface après 7 s sans interaction", () => {
+    const { result } = renderHook(() => useIdleHide(true, false));
+    wait(6900);
+    expect(result.current.visible).toBe(true);
+    wait(200);
+    expect(result.current.visible).toBe(false);
+  });
+
+  it("toute interaction, y compris sur la carte, relance le délai", () => {
+    const map = document.body.appendChild(document.createElement("canvas"));
+    try {
+      const { result } = renderHook(() => useIdleHide(true, false));
+      for (const fire of [
+        () => fireEvent.pointerDown(map),
+        () => fireEvent.touchStart(map),
+        () => fireEvent.wheel(map),
+        () => fireEvent.keyDown(document.body, { key: "+" }),
+      ]) {
+        wait(6000);
+        fire();
+      }
+      wait(6000);
+      expect(result.current.visible).toBe(true);
+      wait(1100);
+      expect(result.current.visible).toBe(false);
+      // Effacé : une interaction ne le ramène pas, seul show() (tap carte, bouton ☰) le fait.
+      fireEvent.pointerDown(map);
+      expect(result.current.visible).toBe(false);
+      act(() => result.current.show());
+      expect(result.current.visible).toBe(true);
+      wait(7100);
+      expect(result.current.visible).toBe(false);
+    } finally {
+      map.remove();
+    }
+  });
+
+  it("rien ne s'efface tant qu'un widget est en cours d'usage, ni sur desktop", () => {
+    const { result, rerender } = renderHook(({ busy }) => useIdleHide(true, busy), { initialProps: { busy: true } });
+    wait(20_000);
+    act(() => result.current.hide());
+    expect(result.current.visible).toBe(true);
+    rerender({ busy: false });
+    wait(6900);
+    expect(result.current.visible).toBe(true);
+    wait(200);
+    expect(result.current.visible).toBe(false);
+
+    const desktop = renderHook(() => useIdleHide(false, false));
+    wait(20_000);
+    act(() => desktop.result.current.hide());
+    expect(desktop.result.current.visible).toBe(true);
+  });
+
+  it("hide() efface tout de suite (pan de la carte), poke() relance le délai", () => {
+    const { result } = renderHook(() => useIdleHide(true, false));
+    wait(6000);
+    act(() => result.current.poke());
+    wait(6000);
+    expect(result.current.visible).toBe(true);
+    act(() => result.current.hide());
+    expect(result.current.visible).toBe(false);
   });
 });
 
