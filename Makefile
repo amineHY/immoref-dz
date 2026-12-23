@@ -1,4 +1,4 @@
-.PHONY: help install data extract amenities build web-dev web-build test test-py test-web e2e lint all clean
+.PHONY: help install data extract amenities build web-dev web-build test test-py test-web e2e all clean
 
 help: ## Affiche cette aide
 	@grep -E '^[a-z-]+:.*##' $(MAKEFILE_LIST) | awk -F':.*## ' '{printf "  \033[36m%-10s\033[0m %s\n", $$1, $$2}'

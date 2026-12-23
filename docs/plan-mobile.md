@@ -23,11 +23,15 @@ ouverte contient filtres, légende, couches et export, défilables, plafonnée �
 62vh pour laisser la carte visible. Évolution possible : glissement (drag) en
 plus du tap.
 
-## 3. Fiche wilaya / commune en carte du bas
-Aujourd'hui la colonne droite (fiche lieu, classement) est masquée en mobile
-sauf onglet Classement : toucher une wilaya ne montre rien. À terme, la fiche
-du lieu sélectionné s'affiche en carte du bas par-dessus la feuille fermée,
-avec fermeture claire, sans passer par l'onglet Classement.
+## 3. Fiche wilaya / commune en carte du bas — fait
+Au tap sur la carte (onglet Carte), la fiche du lieu sélectionné (`DetailPanel`)
+s'affiche en carte du bas (`PlaceCard`), juste au-dessus de la feuille filtres
+fermée (filtres toujours accessibles), hauteur bornée (`min(36vh, 320px)`) pour
+laisser la carte visible ; le lieu est cadré au-dessus d'elle. Fermeture par ✕ ou
+Échap sans changer la sélection ; toute nouvelle sélection la rouvre. Comme les
+widgets du haut, elle se réduit à l'en-tête (nom, fourchette) quand on manipule
+la carte et se rouvre au tap (carte, poignée ou fiche). Ouvrir la feuille filtres
+la masque le temps du réglage. Onglet Classement et desktop inchangés.
 
 ## 4. Attribution compacte
 Ne plus la placer sur la zone utile de la carte. Étape 1 : petit bloc en bas à
@@ -48,7 +52,7 @@ et champ de recherche : minimum 44px de hauteur en mobile.
 ## 7. Ordre d'implémentation
 1. Feuille de filtres repliable + padding carte + attribution repositionnée +
    cibles tactiles des éléments touchés (plus gros gain, PR `feat/mobile-ux`).
-2. Fiche lieu en carte du bas (point 3).
+2. Fiche lieu en carte du bas (point 3) — fait.
 3. Topbar compacte (point 5), attribution ⓘ (point 4, étape 2).
-4. Polish : glissement de la feuille, tests e2e mobile dédiés (viewport
-   390x844, feuille fermée par défaut, ouverture, sélection d'une wilaya).
+4. Polish : glissement de la feuille, tests e2e mobile dédiés (projet Playwright
+   `mobile`, Pixel 7 : onglets, feuille filtres, tap → fiche lieu → fermeture) — faits.

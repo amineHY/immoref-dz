@@ -1,8 +1,9 @@
 // @vitest-environment jsdom
-import { act, fireEvent, render, screen, within } from "@testing-library/react";
+import { act, fireEvent, render, renderHook, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { beforeEach, describe, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import App from "../src/App";
+import { useIdleHide } from "../src/hooks/useIdleHide";
 import { AboutModal } from "../src/components/AboutModal";
 import { Estimator } from "../src/components/Estimator";
 import { DetailPanel } from "../src/components/DetailPanel";
@@ -31,8 +32,8 @@ function stubFetch(failures = 0) {
 }
 // MapLibre exige WebGL : on le remplace par un stub qui expose les callbacks.
 vi.mock("../src/components/MapView", () => ({
-  MapView: (p: { selection: { wilaya: string | null }; onSelect: (k: "wilaya" | "commune", id: string) => void; onReset: () => void; onHover: (h: unknown) => void; onUserInteract?: () => void; onMapTap?: () => void }) => (
-    <div data-testid="map-stub" data-wilaya={p.selection.wilaya ?? ""}>
+  MapView: (p: { selection: { wilaya: string | null }; padding: { bottom: number }; onSelect: (k: "wilaya" | "commune", id: string) => void; onReset: () => void; onHover: (h: unknown) => void; onUserInteract?: () => void; onMapTap?: () => void }) => (
+    <div data-testid="map-stub" data-wilaya={p.selection.wilaya ?? ""} data-padding-bottom={p.padding.bottom}>
       <button onClick={() => p.onSelect("wilaya", "DZ-16")}>stub-alger</button>
       <button onClick={() => p.onSelect("commune", "c")}>stub-commune</button>
       <button onClick={() => p.onSelect("wilaya", "DZ-06")}>stub-bejaia</button>
@@ -46,6 +47,15 @@ vi.mock("../src/components/MapView", () => ({
 }));
 
 const t = (k: string, v?: Record<string, string | number>) => translate("fr", k, v);
+
+/** Mise en page mobile (breakpoint 820px) ; à défaire avec vi.unstubAllGlobals() puis stubFetch(). */
+function stubMobile() {
+  vi.stubGlobal("matchMedia", (query: string) => ({
+    matches: query.includes("820px"), media: query,
+    addEventListener: () => {}, removeEventListener: () => {}, addListener: () => {}, removeListener: () => {},
+    onchange: null, dispatchEvent: () => false,
+  }));
+}
 
 beforeEach(() => {
   window.location.hash = "";
@@ -147,6 +157,76 @@ describe("composants", () => {
     expect(screen.getByRole("dialog")).toHaveTextContent(/valeurs fiscales/);
     fireEvent.keyDown(window, { key: "Escape" });
     expect(onClose).toHaveBeenCalled();
+  });
+});
+
+describe("useIdleHide (widgets mobiles qui s'effacent)", () => {
+  beforeEach(() => vi.useFakeTimers());
+  afterEach(() => vi.useRealTimers());
+  const wait = (ms: number) => act(() => vi.advanceTimersByTime(ms));
+
+  it("s'efface après 7 s sans interaction", () => {
+    const { result } = renderHook(() => useIdleHide(true, false));
+    wait(6900);
+    expect(result.current.visible).toBe(true);
+    wait(200);
+    expect(result.current.visible).toBe(false);
+  });
+
+  it("toute interaction, y compris sur la carte, relance le délai", () => {
+    const map = document.body.appendChild(document.createElement("canvas"));
+    try {
+      const { result } = renderHook(() => useIdleHide(true, false));
+      for (const fire of [
+        () => fireEvent.pointerDown(map),
+        () => fireEvent.touchStart(map),
+        () => fireEvent.wheel(map),
+        () => fireEvent.keyDown(document.body, { key: "+" }),
+      ]) {
+        wait(6000);
+        fire();
+      }
+      wait(6000);
+      expect(result.current.visible).toBe(true);
+      wait(1100);
+      expect(result.current.visible).toBe(false);
+      // Effacé : une interaction ne le ramène pas, seul show() (tap carte, bouton ☰) le fait.
+      fireEvent.pointerDown(map);
+      expect(result.current.visible).toBe(false);
+      act(() => result.current.show());
+      expect(result.current.visible).toBe(true);
+      wait(7100);
+      expect(result.current.visible).toBe(false);
+    } finally {
+      map.remove();
+    }
+  });
+
+  it("rien ne s'efface tant qu'un widget est en cours d'usage, ni sur desktop", () => {
+    const { result, rerender } = renderHook(({ busy }) => useIdleHide(true, busy), { initialProps: { busy: true } });
+    wait(20_000);
+    act(() => result.current.hide());
+    expect(result.current.visible).toBe(true);
+    rerender({ busy: false });
+    wait(6900);
+    expect(result.current.visible).toBe(true);
+    wait(200);
+    expect(result.current.visible).toBe(false);
+
+    const desktop = renderHook(() => useIdleHide(false, false));
+    wait(20_000);
+    act(() => desktop.result.current.hide());
+    expect(desktop.result.current.visible).toBe(true);
+  });
+
+  it("hide() efface tout de suite (pan de la carte), poke() relance le délai", () => {
+    const { result } = renderHook(() => useIdleHide(true, false));
+    wait(6000);
+    act(() => result.current.poke());
+    wait(6000);
+    expect(result.current.visible).toBe(true);
+    act(() => result.current.hide());
+    expect(result.current.visible).toBe(false);
   });
 });
 
@@ -313,11 +393,7 @@ describe("App", () => {
   });
 
   it("mobile : loupe et menu déploient recherche et réglages, les widgets s'effacent au pan et reviennent au tap", async () => {
-    vi.stubGlobal("matchMedia", (query: string) => ({
-      matches: query.includes("820px"), media: query,
-      addEventListener: () => {}, removeEventListener: () => {}, addListener: () => {}, removeListener: () => {},
-      onchange: null, dispatchEvent: () => false,
-    }));
+    stubMobile();
     try {
       render(<App />);
       await screen.findByTestId("rank-list");
@@ -348,6 +424,103 @@ describe("App", () => {
     } finally {
       vi.unstubAllGlobals();
       stubFetch();
+    }
+  });
+
+  it("mobile : un lieu touché sur la carte s'ouvre en fiche du bas, réduite au pan, fermée par ✕ ou Échap", async () => {
+    stubMobile();
+    try {
+      render(<App />);
+      await screen.findByTestId("rank-list");
+      await userEvent.click(screen.getByTestId("intro-explore"));
+      expect(screen.queryByTestId("place-card")).toBeNull();
+      const card = () => screen.getByTestId("place-card");
+
+      await userEvent.click(screen.getByText("stub-alger"));
+      expect(within(card()).getByTestId("detail-title")).toHaveTextContent("Alger");
+      expect(screen.getAllByTestId("detail")).toHaveLength(1); // pas de doublon caché dans la colonne Classement
+      expect(card()).toHaveAttribute("data-state", "open");
+      expect(screen.getByTestId("app").className).toContain("place-open");
+
+      // Manipuler la carte réduit la fiche ; un tap sur la carte, la poignée ou la fiche la rouvre.
+      await userEvent.click(screen.getByText("stub-pan"));
+      expect(card()).toHaveAttribute("data-state", "peek");
+      await userEvent.click(screen.getByText("stub-tap"));
+      expect(card()).toHaveAttribute("data-state", "open");
+      await userEvent.click(screen.getByTestId("place-card-toggle"));
+      expect(card()).toHaveAttribute("data-state", "peek");
+      expect(screen.getByTestId("place-card-toggle")).toHaveAttribute("aria-label", "Agrandir la fiche du lieu");
+      await userEvent.click(within(card()).getByTestId("detail-title"));
+      expect(card()).toHaveAttribute("data-state", "open");
+
+      // ✕ ferme la fiche sans changer la sélection ; une nouvelle sélection la rouvre.
+      await userEvent.click(screen.getByTestId("detail-close"));
+      expect(screen.queryByTestId("place-card")).toBeNull();
+      expect(window.location.hash).toContain("w=DZ-16");
+      await userEvent.click(screen.getByText("stub-commune"));
+      expect(within(card()).getByTestId("detail-title")).toHaveTextContent("Sidi M'Hamed");
+
+      // Échap : ferme d'abord la fiche, puis remonte d'un niveau (fiche de la wilaya).
+      fireEvent.keyDown(window, { key: "Escape" });
+      expect(screen.queryByTestId("place-card")).toBeNull();
+      expect(window.location.hash).toContain("c=c");
+      fireEvent.keyDown(window, { key: "Escape" });
+      expect(window.location.hash).not.toContain("c=c");
+      expect(within(card()).getByTestId("detail-title")).toHaveTextContent("Alger");
+
+      // Feuille filtres ouverte : la fiche s'efface le temps du réglage, puis revient.
+      await userEvent.click(screen.getByTestId("sheet-handle"));
+      expect(screen.queryByTestId("place-card")).toBeNull();
+      await userEvent.click(screen.getByTestId("sheet-handle"));
+      expect(card()).toBeInTheDocument();
+
+      // Onglet Classement : la fiche reste dans la colonne, pas en carte du bas.
+      await userEvent.click(screen.getByTestId("tab-list"));
+      expect(screen.queryByTestId("place-card")).toBeNull();
+      expect(screen.getByTestId("detail-title")).toHaveTextContent("Alger");
+    } finally {
+      vi.unstubAllGlobals();
+      stubFetch();
+    }
+  });
+
+  it("mobile : un lieu choisi dans le Classement est cadré au-dessus de la fiche qui l'attend sur la carte", async () => {
+    stubMobile();
+    try {
+      render(<App />);
+      await screen.findByTestId("rank-list");
+      await userEvent.click(screen.getByTestId("intro-explore"));
+      const padBottom = () => Number(screen.getByTestId("map-stub").dataset.paddingBottom);
+      const noCard = padBottom();
+      await userEvent.click(screen.getByTestId("tab-list"));
+      await userEvent.click(within(screen.getByTestId("rank-list")).getAllByRole("button")[0]);
+      // Marge utilisée pour cadrer le lieu au moment de la sélection (carte masquée)…
+      const atSelection = padBottom();
+      expect(atSelection).toBeGreaterThan(noCard);
+      // …identique à celle de la fiche affichée au retour sur la carte.
+      await userEvent.click(screen.getByTestId("tab-map"));
+      expect(screen.getByTestId("place-card")).toBeInTheDocument();
+      expect(padBottom()).toBe(atSelection);
+    } finally {
+      vi.unstubAllGlobals();
+      stubFetch();
+    }
+  });
+
+  it("stockage bloqué (cookies refusés) : l'application s'affiche quand même", async () => {
+    const original = Object.getOwnPropertyDescriptor(globalThis, "localStorage")!;
+    Object.defineProperty(globalThis, "localStorage", {
+      configurable: true,
+      get() {
+        throw new DOMException("accès refusé", "SecurityError");
+      },
+    });
+    try {
+      render(<App />);
+      expect(await screen.findByTestId("rank-list")).toBeInTheDocument();
+      expect(screen.getByTestId("intro")).toBeInTheDocument();
+    } finally {
+      Object.defineProperty(globalThis, "localStorage", original);
     }
   });
 
