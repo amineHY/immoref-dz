@@ -275,10 +275,13 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
   // Fiche du lieu en carte du bas (mobile, onglet Carte). Fermeture et réduction
   // valent pour la sélection en cours : toute nouvelle sélection (nouvel objet)
   // rouvre la fiche en grand dès le rendu où elle change, cadrage carte compris.
+  // Le cadrage en tient compte même depuis l'onglet Classement (carte masquée) :
+  // le lieu reste visible au-dessus de la fiche au retour sur la carte.
   const [placeCardClosedFor, setPlaceCardClosedFor] = useState<Selection | null>(null);
   const [placeCardPeekFor, setPlaceCardPeekFor] = useState<Selection | null>(null);
-  const placeCardShown = isMobile && tab === "map" && !sheetOpen && !!selection.wilaya && placeCardClosedFor !== selection;
-  const placeCardPeek = placeCardShown && placeCardPeekFor === selection;
+  const placeCardOnMap = isMobile && !sheetOpen && !!selection.wilaya && placeCardClosedFor !== selection;
+  const placeCardShown = placeCardOnMap && tab === "map";
+  const placeCardPeek = placeCardOnMap && placeCardPeekFor === selection;
 
   // Échap : referme ce qui est déployé (menu, recherche, feuille, fiche mobile),
   // puis remonte d'un niveau (commune -> wilaya -> pays).
@@ -337,7 +340,7 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
   // Hauteur de la fiche mobile, reprise de styles.css (--place-h) pour cadrer le lieu au-dessus d'elle.
   const placeCardH = placeCardPeek ? PLACE_CARD_PEEK_H : Math.min(window.innerHeight * 0.36, 320);
   const padding = isMobile
-    ? { top: 84, bottom: sheetOpen ? 380 : placeCardShown ? PLACE_CARD_BOTTOM + placeCardH + 12 : 140, left: 16, right: 16 }
+    ? { top: 84, bottom: sheetOpen ? 380 : placeCardOnMap ? PLACE_CARD_BOTTOM + placeCardH + 12 : 140, left: 16, right: 16 }
     : { top: 40, bottom: 40, left: lang === "ar" ? 400 : 360, right: lang === "ar" ? 360 : 400 };
 
   const detailPanel = (onClose: () => void) =>
@@ -377,7 +380,7 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
 
   return (
     <div
-      className={`app tab-${tab}${isMobile && !chromeVisible ? " chrome-hidden" : ""}${placeCardShown ? " place-open" : ""}${placeCardPeek ? " place-peek" : ""}`}
+      className={`app tab-${tab}${isMobile && !chromeVisible ? " chrome-hidden" : ""}${placeCardShown ? " place-open" : ""}${placeCardShown && placeCardPeek ? " place-peek" : ""}`}
       data-testid="app"
       data-series={selectedSeries ?? ""}
     >

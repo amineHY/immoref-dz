@@ -32,8 +32,8 @@ function stubFetch(failures = 0) {
 }
 // MapLibre exige WebGL : on le remplace par un stub qui expose les callbacks.
 vi.mock("../src/components/MapView", () => ({
-  MapView: (p: { selection: { wilaya: string | null }; onSelect: (k: "wilaya" | "commune", id: string) => void; onReset: () => void; onHover: (h: unknown) => void; onUserInteract?: () => void; onMapTap?: () => void }) => (
-    <div data-testid="map-stub" data-wilaya={p.selection.wilaya ?? ""}>
+  MapView: (p: { selection: { wilaya: string | null }; padding: { bottom: number }; onSelect: (k: "wilaya" | "commune", id: string) => void; onReset: () => void; onHover: (h: unknown) => void; onUserInteract?: () => void; onMapTap?: () => void }) => (
+    <div data-testid="map-stub" data-wilaya={p.selection.wilaya ?? ""} data-padding-bottom={p.padding.bottom}>
       <button onClick={() => p.onSelect("wilaya", "DZ-16")}>stub-alger</button>
       <button onClick={() => p.onSelect("commune", "c")}>stub-commune</button>
       <button onClick={() => p.onSelect("wilaya", "DZ-06")}>stub-bejaia</button>
@@ -478,6 +478,29 @@ describe("App", () => {
       await userEvent.click(screen.getByTestId("tab-list"));
       expect(screen.queryByTestId("place-card")).toBeNull();
       expect(screen.getByTestId("detail-title")).toHaveTextContent("Alger");
+    } finally {
+      vi.unstubAllGlobals();
+      stubFetch();
+    }
+  });
+
+  it("mobile : un lieu choisi dans le Classement est cadré au-dessus de la fiche qui l'attend sur la carte", async () => {
+    stubMobile();
+    try {
+      render(<App />);
+      await screen.findByTestId("rank-list");
+      await userEvent.click(screen.getByTestId("intro-explore"));
+      const padBottom = () => Number(screen.getByTestId("map-stub").dataset.paddingBottom);
+      const noCard = padBottom();
+      await userEvent.click(screen.getByTestId("tab-list"));
+      await userEvent.click(within(screen.getByTestId("rank-list")).getAllByRole("button")[0]);
+      // Marge utilisée pour cadrer le lieu au moment de la sélection (carte masquée)…
+      const atSelection = padBottom();
+      expect(atSelection).toBeGreaterThan(noCard);
+      // …identique à celle de la fiche affichée au retour sur la carte.
+      await userEvent.click(screen.getByTestId("tab-map"));
+      expect(screen.getByTestId("place-card")).toBeInTheDocument();
+      expect(padBottom()).toBe(atSelection);
     } finally {
       vi.unstubAllGlobals();
       stubFetch();

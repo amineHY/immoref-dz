@@ -352,6 +352,38 @@ test.describe("ImmoRef DZ — parcours principal", () => {
     await page.screenshot({ path: "test-results/screens/mobile-map.png" });
   });
 
+  test("@mobile un lieu choisi dans le Classement reste visible au-dessus de sa fiche sur la carte", async ({ page }) => {
+    await page.goto("/");
+    const map = page.getByTestId("map");
+    await expect(map).toHaveAttribute("data-ready", "true", { timeout: 30_000 });
+    await page.getByTestId("intro-explore").click();
+    await page.getByTestId("tab-list").click();
+    await page.getByTestId("rank-list").locator("button").first().click();
+    await expect(map).toHaveAttribute("data-wilaya", /DZ-\d\d/);
+    const code = (await map.getAttribute("data-wilaya"))!;
+    await page.getByTestId("tab-map").click();
+    const card = page.getByTestId("place-card");
+    await expect(card).toBeVisible();
+    await zoomStable(page, map);
+    // Point le plus bas du contour de la wilaya, en pixels écran.
+    const placeBottom = await map.evaluate((el, id) => {
+      type Coords = number[] | Coords[];
+      const m = (el as unknown as {
+        __map: { querySourceFeatures: (s: string, o: unknown) => { geometry: { coordinates: Coords } }[]; project: (c: number[]) => { y: number } };
+      }).__map;
+      let maxY = -Infinity;
+      const walk = (c: Coords): void => {
+        if (typeof c[0] === "number") maxY = Math.max(maxY, m.project(c as number[]).y);
+        else (c as Coords[]).forEach(walk);
+      };
+      for (const f of m.querySourceFeatures("wilayas", { filter: ["==", ["get", "id"], id] })) walk(f.geometry.coordinates);
+      return maxY;
+    }, code);
+    const cardTop = (await card.boundingBox())!.y;
+    expect(placeBottom).toBeGreaterThan(0);
+    expect(placeBottom).toBeLessThanOrEqual(cardTop);
+  });
+
   test("@mobile feuille filtres : fermée par défaut, ouverture, réglage, fermeture", async ({ page }) => {
     await page.goto("/");
     await expect(page.getByTestId("map")).toHaveAttribute("data-ready", "true", { timeout: 30_000 });
