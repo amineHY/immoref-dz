@@ -89,9 +89,12 @@ L'exhaustivité d'OpenStreetMap varie selon les régions : un décompte nul est 
 
 ### Qualité des données
 
-Le pipeline écrit `data/processed/quality.json`. État actuel : **58/58 wilayas, 1 546 communes chiffrées,
-96,8 % rattachées à un polygone**. Les communes restantes (~50) correspondent à des polygones sans nom dans le fond de carte :
-elles restent disponibles dans les classements. Les valeurs nulles ou incohérentes (min > max) sont écartées et comptées.
+Le pipeline écrit `data/processed/quality.json`, qui fait foi : les chiffres ci-dessous en sont un instantané et
+peuvent évoluer à chaque `make build`. Au dernier build : **58/58 wilayas, 1 546 communes chiffrées
+(`communes_priced`), dont 1 506 rattachées à un polygone (`communes_matched_to_map`, soit 97,4 %)**. Les 40 communes
+restantes (liste `unmatched_communes`) n'ont pas pu être associées à un polygone du fond de carte (graphie différente,
+polygone sans nom, découpage particulier comme les deux secteurs d'Oran) : elles restent disponibles dans les
+classements. Les valeurs nulles ou incohérentes (min > max) sont écartées et comptées.
 Trois wilayas (Mostaganem, Ouargla, Tissemsilt) publient encore le barème 2023-2024.
 
 ## Contribuer
@@ -114,8 +117,12 @@ En résumé :
 | Pipeline (extraction, nettoyage, rattachement) | pytest | `tests/` |
 | Logique front (requêtes, couleurs, URL, recherche, i18n) | Vitest | `web/tests/lib.test.ts` |
 | Composants et application (jsdom) | Testing Library | `web/tests/app.test.tsx` |
-| Contrat pipeline → web (données réellement générées) | Vitest | `web/tests/data-contract.test.ts` |
+| Contrat pipeline → web (données réellement générées) | Vitest | `web/tests/data-contract.test.ts` ¹ |
 | Parcours utilisateur (WebGL réel, mobile, erreurs) | Playwright | `web/e2e/` |
+
+¹ Ce contrat lit les fichiers de `web/public/data/`, qui ne sont pas versionnés : en local, il est **ignoré (skipped)**
+tant que les données n'ont pas été générées (`make data`). La CI génère toujours les données avant les tests web, il y
+est donc toujours exécuté.
 
 ## Sources et licence
 
@@ -146,6 +153,15 @@ réutilisation, reportez-vous aux conditions de chaque source.
   ombrage du relief : Mapzen / AWS Terrain Tiles. Ces tuiles restent soumises aux conditions
   d'utilisation de leurs fournisseurs ; pour un déploiement à fort trafic, prévoir un fournisseur
   dédié (clé API).
+- **Ressources tierces chargées par le navigateur** (code et polices, hors données) :
+  - extension d'affichage du texte de droite à gauche
+    [`@mapbox/mapbox-gl-rtl-text` 0.4.0](https://github.com/mapbox/mapbox-gl-rtl-text) (© Mapbox, licence BSD-2-Clause),
+    chargée à la demande depuis le CDN unpkg
+    (`https://unpkg.com/@mapbox/mapbox-gl-rtl-text@0.4.0/dist/mapbox-gl-rtl-text.js`) : sans elle, les noms de
+    wilayas en arabe s'afficheraient avec des lettres non liées et dans le mauvais ordre. Si le CDN est
+    indisponible, la carte reste utilisable, seules les étiquettes arabes sont dégradées ;
+  - polices Noto Sans (licence SIL Open Font License 1.1) des étiquettes de la carte, servies par
+    [OpenFreeMap](https://openfreemap.org/).
 
 Les données dérivées produites par le pipeline sont fournies à titre informatif, sans garantie
 d'exactitude ni d'exhaustivité.
