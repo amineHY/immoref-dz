@@ -140,6 +140,8 @@ const fr = {
   "chrome.show": "Afficher les commandes",
   "map.attribution": "Sources de la carte",
   "mobile.tabs": "Vue carte ou classement",
+  "place.expand": "Agrandir la fiche du lieu",
+  "place.collapse": "Réduire la fiche du lieu",
 } satisfies Dict;
 
 export type MessageKey = keyof typeof fr;
@@ -280,6 +282,8 @@ const en: Record<MessageKey, string> = {
   "chrome.show": "Show controls",
   "map.attribution": "Map sources",
   "mobile.tabs": "Map or ranking view",
+  "place.expand": "Expand the place details",
+  "place.collapse": "Collapse the place details",
 };
 
 const ar: Record<MessageKey, string> = {
@@ -414,6 +418,8 @@ const ar: Record<MessageKey, string> = {
   "lang.label": "اللغة",
   "crumb.label": "مسار التنقل",
   "mobile.tabs": "عرض الخريطة أو الترتيب",
+  "place.expand": "توسيع بطاقة المكان",
+  "place.collapse": "تصغير بطاقة المكان",
 };
 
 export const DICTS: Record<Lang, Record<MessageKey, string>> = { fr, en, ar };

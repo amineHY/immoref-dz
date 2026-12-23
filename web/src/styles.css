@@ -166,7 +166,7 @@ select, input[type="number"] { padding: 9px 10px; border-radius: 10px; border: 1
 .spinner { width: 34px; height: 34px; border-radius: 50%; border: 3px solid var(--border); border-top-color: var(--accent); animation: spin 0.8s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
 
-.mobile-tabs, .sheet-handle, .chrome-actions, .chrome-reveal, .tool-label { display: none; }
+.mobile-tabs, .sheet-handle, .chrome-actions, .chrome-reveal, .tool-label, .place-card { display: none; }
 .topbar, .breadcrumb, .map-controls { transition: opacity 0.28s ease, transform 0.28s ease; }
 .sheet-body, .sheet-body-inner { display: contents; }
 .map-controls {
@@ -342,7 +342,31 @@ select, input[type="number"] { padding: 9px 10px; border-radius: 10px; border: 1
   .icon-btn { width: 44px; }
   select, .search input { min-height: 44px; }
   .search-list li { padding: 12px 10px; }
+  /* Fiche du lieu en carte du bas (onglet Carte) : au-dessus de la feuille filtres
+     fermée, hauteur bornée pour laisser la carte visible ; réduite à l'en-tête
+     (nom, fourchette) quand on manipule la carte. Hauteurs reprises dans App.tsx
+     (PLACE_CARD_BOTTOM, PLACE_CARD_PEEK_H) pour cadrer le lieu au-dessus. */
+  .app { --place-h: min(36vh, 320px); }
+  .app.place-peek { --place-h: 160px; }
+  .place-card {
+    position: absolute; z-index: 5; inset-inline: 8px; bottom: 130px; height: var(--place-h);
+    display: flex; flex-direction: column; overflow: hidden;
+    background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius);
+    backdrop-filter: blur(16px) saturate(1.4); box-shadow: var(--shadow);
+    transition: height 0.32s cubic-bezier(0.32, 0.72, 0.24, 1);
+    animation: place-in 0.28s ease;
+  }
+  .place-card.peek { cursor: pointer; }
+  .place-card-handle {
+    position: relative; flex-shrink: 0; width: 100%; min-height: 24px; border: 0; background: transparent; cursor: pointer;
+  }
+  .place-card-body { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; }
+  .place-card.peek .place-card-body { overflow: hidden; mask-image: linear-gradient(to bottom, #000 82%, transparent); }
+  .place-card .detail { background: none; border: 0; box-shadow: none; backdrop-filter: none; padding-top: 0; }
+  .place-open .map-controls, .place-open .map-attrib { bottom: calc(140px + var(--place-h)); }
+  .place-open .map-toast { bottom: calc(154px + var(--place-h)); }
 }
 @media (max-width: 820px) { .map-toast { bottom: 150px; inset-inline-start: 12px; transform: none; width: calc(100% - 84px); max-width: calc(100% - 84px); animation-name: toast-in-mobile; } }
 @keyframes toast-in-mobile { from { opacity: 0; transform: translateY(10px); } }
-@media (prefers-reduced-motion: reduce) { .map-toast { animation: none; } .spinner { animation: none; } .map-controls button.busy svg { animation: none; } .col.left, .sheet-body, .topbar, .breadcrumb, .map-controls, .search, .tools { transition: none; } }
+@keyframes place-in { from { opacity: 0; transform: translateY(16px); } }
+@media (prefers-reduced-motion: reduce) { .map-toast { animation: none; } .spinner { animation: none; } .map-controls button.busy svg { animation: none; } .col.left, .sheet-body, .topbar, .breadcrumb, .map-controls, .search, .tools { transition: none; } .place-card { transition: none; animation: none; } }

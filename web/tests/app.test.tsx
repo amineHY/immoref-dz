@@ -48,6 +48,15 @@ vi.mock("../src/components/MapView", () => ({
 
 const t = (k: string, v?: Record<string, string | number>) => translate("fr", k, v);
 
+/** Mise en page mobile (breakpoint 820px) ; à défaire avec vi.unstubAllGlobals() puis stubFetch(). */
+function stubMobile() {
+  vi.stubGlobal("matchMedia", (query: string) => ({
+    matches: query.includes("820px"), media: query,
+    addEventListener: () => {}, removeEventListener: () => {}, addListener: () => {}, removeListener: () => {},
+    onchange: null, dispatchEvent: () => false,
+  }));
+}
+
 beforeEach(() => {
   window.location.hash = "";
   localStorage.clear();
@@ -384,11 +393,7 @@ describe("App", () => {
   });
 
   it("mobile : loupe et menu déploient recherche et réglages, les widgets s'effacent au pan et reviennent au tap", async () => {
-    vi.stubGlobal("matchMedia", (query: string) => ({
-      matches: query.includes("820px"), media: query,
-      addEventListener: () => {}, removeEventListener: () => {}, addListener: () => {}, removeListener: () => {},
-      onchange: null, dispatchEvent: () => false,
-    }));
+    stubMobile();
     try {
       render(<App />);
       await screen.findByTestId("rank-list");
@@ -416,6 +421,63 @@ describe("App", () => {
       expect(app.className).toContain("chrome-hidden");
       await userEvent.click(screen.getByText("stub-tap"));
       expect(app.className).not.toContain("chrome-hidden");
+    } finally {
+      vi.unstubAllGlobals();
+      stubFetch();
+    }
+  });
+
+  it("mobile : un lieu touché sur la carte s'ouvre en fiche du bas, réduite au pan, fermée par ✕ ou Échap", async () => {
+    stubMobile();
+    try {
+      render(<App />);
+      await screen.findByTestId("rank-list");
+      await userEvent.click(screen.getByTestId("intro-explore"));
+      expect(screen.queryByTestId("place-card")).toBeNull();
+      const card = () => screen.getByTestId("place-card");
+
+      await userEvent.click(screen.getByText("stub-alger"));
+      expect(within(card()).getByTestId("detail-title")).toHaveTextContent("Alger");
+      expect(screen.getAllByTestId("detail")).toHaveLength(1); // pas de doublon caché dans la colonne Classement
+      expect(card()).toHaveAttribute("data-state", "open");
+      expect(screen.getByTestId("app").className).toContain("place-open");
+
+      // Manipuler la carte réduit la fiche ; un tap sur la carte, la poignée ou la fiche la rouvre.
+      await userEvent.click(screen.getByText("stub-pan"));
+      expect(card()).toHaveAttribute("data-state", "peek");
+      await userEvent.click(screen.getByText("stub-tap"));
+      expect(card()).toHaveAttribute("data-state", "open");
+      await userEvent.click(screen.getByTestId("place-card-toggle"));
+      expect(card()).toHaveAttribute("data-state", "peek");
+      expect(screen.getByTestId("place-card-toggle")).toHaveAttribute("aria-label", "Agrandir la fiche du lieu");
+      await userEvent.click(within(card()).getByTestId("detail-title"));
+      expect(card()).toHaveAttribute("data-state", "open");
+
+      // ✕ ferme la fiche sans changer la sélection ; une nouvelle sélection la rouvre.
+      await userEvent.click(screen.getByTestId("detail-close"));
+      expect(screen.queryByTestId("place-card")).toBeNull();
+      expect(window.location.hash).toContain("w=DZ-16");
+      await userEvent.click(screen.getByText("stub-commune"));
+      expect(within(card()).getByTestId("detail-title")).toHaveTextContent("Sidi M'Hamed");
+
+      // Échap : ferme d'abord la fiche, puis remonte d'un niveau (fiche de la wilaya).
+      fireEvent.keyDown(window, { key: "Escape" });
+      expect(screen.queryByTestId("place-card")).toBeNull();
+      expect(window.location.hash).toContain("c=c");
+      fireEvent.keyDown(window, { key: "Escape" });
+      expect(window.location.hash).not.toContain("c=c");
+      expect(within(card()).getByTestId("detail-title")).toHaveTextContent("Alger");
+
+      // Feuille filtres ouverte : la fiche s'efface le temps du réglage, puis revient.
+      await userEvent.click(screen.getByTestId("sheet-handle"));
+      expect(screen.queryByTestId("place-card")).toBeNull();
+      await userEvent.click(screen.getByTestId("sheet-handle"));
+      expect(card()).toBeInTheDocument();
+
+      // Onglet Classement : la fiche reste dans la colonne, pas en carte du bas.
+      await userEvent.click(screen.getByTestId("tab-list"));
+      expect(screen.queryByTestId("place-card")).toBeNull();
+      expect(screen.getByTestId("detail-title")).toHaveTextContent("Alger");
     } finally {
       vi.unstubAllGlobals();
       stubFetch();

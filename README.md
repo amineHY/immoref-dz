@@ -53,7 +53,7 @@ Autres commandes (`make help` pour la liste) :
 - **Comparaison** de 3 lieux, **classements** (plus chères / plus abordables), **recherche** (`/`), **export CSV**.
 - **Lien partageable** : tout l'état est dans l'URL (`#n=collectif&t=standing&z=centre_ville&w=DZ-16`).
 - **Données ouvertes** : `data/processed/prix_communes.csv` (téléchargeable depuis l'app).
-- Accessible (clavier, ARIA, `prefers-reduced-motion`), responsive (mobile : onglets Carte / Classement), RTL pour l'arabe.
+- Accessible (clavier, ARIA, `prefers-reduced-motion`), responsive (mobile : onglets Carte / Classement, feuille filtres repliable, fiche du lieu en carte du bas), RTL pour l'arabe.
 
 ## Architecture
 

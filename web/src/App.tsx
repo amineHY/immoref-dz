@@ -6,6 +6,7 @@ import { Filters } from "./components/Filters";
 import { IntroCard } from "./components/IntroCard";
 import { Legend } from "./components/Legend";
 import { MapView, type HoverInfo } from "./components/MapView";
+import { PlaceCard } from "./components/PlaceCard";
 import { RankingList } from "./components/RankingList";
 import { SearchBox } from "./components/SearchBox";
 import { useIdleHide } from "./hooks/useIdleHide";
@@ -24,6 +25,9 @@ import { decodeState, encodeState, type AppState } from "./lib/urlState";
 import { communeRows, computeView, valuesOf, wilayaRows, type Place } from "./lib/view";
 
 const MAX_COMPARE = 3;
+/** Fiche lieu mobile : décalage au-dessus de la feuille filtres fermée et hauteur réduite (cf. styles.css). */
+const PLACE_CARD_BOTTOM = 130;
+const PLACE_CARD_PEEK_H = 160;
 
 function initialTheme(): Theme {
   const saved = readStored("immoref.theme");
@@ -268,19 +272,29 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
     setSearchOpen(false);
   };
 
-  // Échap : remonte d'un niveau (commune -> wilaya -> pays)
+  // Fiche du lieu en carte du bas (mobile, onglet Carte). Fermeture et réduction
+  // valent pour la sélection en cours : toute nouvelle sélection (nouvel objet)
+  // rouvre la fiche en grand dès le rendu où elle change, cadrage carte compris.
+  const [placeCardClosedFor, setPlaceCardClosedFor] = useState<Selection | null>(null);
+  const [placeCardPeekFor, setPlaceCardPeekFor] = useState<Selection | null>(null);
+  const placeCardShown = isMobile && tab === "map" && !sheetOpen && !!selection.wilaya && placeCardClosedFor !== selection;
+  const placeCardPeek = placeCardShown && placeCardPeekFor === selection;
+
+  // Échap : referme ce qui est déployé (menu, recherche, feuille, fiche mobile),
+  // puis remonte d'un niveau (commune -> wilaya -> pays).
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key !== "Escape" || aboutOpen) return;
       if (menuOpen) setMenuOpen(false);
       else if (searchOpen) setSearchOpen(false);
       else if (sheetOpen) setSheetOpen(false);
+      else if (placeCardShown) setPlaceCardClosedFor(selection);
       else if (selection.commune) clearCommune();
       else if (selection.wilaya) clearAll();
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [aboutOpen, selection, clearCommune, clearAll, sheetOpen, menuOpen, searchOpen]);
+  }, [aboutOpen, selection, clearCommune, clearAll, sheetOpen, menuOpen, searchOpen, placeCardShown]);
 
   const place: Place | null = selection.commune
     ? { kind: "commune", id: selection.commune }
@@ -320,9 +334,30 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
     setTimeout(() => setCopied(false), 1800);
   };
 
+  // Hauteur de la fiche mobile, reprise de styles.css (--place-h) pour cadrer le lieu au-dessus d'elle.
+  const placeCardH = placeCardPeek ? PLACE_CARD_PEEK_H : Math.min(window.innerHeight * 0.36, 320);
   const padding = isMobile
-    ? { top: 84, bottom: sheetOpen ? 380 : 140, left: 16, right: 16 }
+    ? { top: 84, bottom: sheetOpen ? 380 : placeCardShown ? PLACE_CARD_BOTTOM + placeCardH + 12 : 140, left: 16, right: 16 }
     : { top: 40, bottom: 40, left: lang === "ar" ? 400 : 360, right: lang === "ar" ? 360 : 400 };
+
+  const detailPanel = (onClose: () => void) =>
+    place && (
+      <DetailPanel
+        ds={ds}
+        place={place}
+        filters={filters}
+        view={view}
+        lang={lang}
+        unit={unit}
+        pinned={pinned}
+        canPin={compare.length < MAX_COMPARE}
+        amenities={amenityStats}
+        t={t}
+        onTogglePin={togglePin}
+        onClose={onClose}
+        onOpenWilaya={(code) => select("wilaya", code)}
+      />
+    );
 
   const hoverInfo = hover
     ? (() => {
@@ -341,7 +376,11 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
   const selectedSeries = seriesIndex(ds, filters.nature, filters.type);
 
   return (
-    <div className={`app tab-${tab}${isMobile && !chromeVisible ? " chrome-hidden" : ""}`} data-testid="app" data-series={selectedSeries ?? ""}>
+    <div
+      className={`app tab-${tab}${isMobile && !chromeVisible ? " chrome-hidden" : ""}${placeCardShown ? " place-open" : ""}${placeCardPeek ? " place-peek" : ""}`}
+      data-testid="app"
+      data-series={selectedSeries ?? ""}
+    >
       <MapView
         ds={ds}
         view={view}
@@ -372,8 +411,11 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
           attribution: t("map.attribution"),
         }}
         onHover={setHover}
-        onUserInteract={hideChrome}
-        onMapTap={() => { setMenuOpen(false); setSearchOpen(false); showChrome(); }}
+        onUserInteract={() => {
+          hideChrome();
+          setPlaceCardPeekFor(selection);
+        }}
+        onMapTap={() => { setMenuOpen(false); setSearchOpen(false); showChrome(); setPlaceCardPeekFor(null); }}
         padding={padding}
       />
 
@@ -509,23 +551,7 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
           onRemove={(p) => setCompare((c) => c.filter((x) => !(x.kind === p.kind && x.id === p.id)))}
           onOpen={(p) => select(p.kind, p.id)}
         />
-        {place && (
-          <DetailPanel
-            ds={ds}
-            place={place}
-            filters={filters}
-            view={view}
-            lang={lang}
-            unit={unit}
-            pinned={pinned}
-            canPin={compare.length < MAX_COMPARE}
-            amenities={amenityStats}
-            t={t}
-            onTogglePin={togglePin}
-            onClose={() => (place.kind === "commune" ? clearCommune() : clearAll())}
-            onOpenWilaya={(code) => select("wilaya", code)}
-          />
-        )}
+        {place && (!isMobile || tab === "list") && detailPanel(() => (place.kind === "commune" ? clearCommune() : clearAll()))}
         <RankingList
           title={selection.wilaya ? t("panel.ranking.communes", { name: wilayaName(selection.wilaya) }) : t("panel.ranking.wilayas")}
           rows={rows}
@@ -538,6 +564,12 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
           onBack={selection.wilaya ? clearAll : undefined}
         />
       </aside>
+
+      {placeCardShown && (
+        <PlaceCard peek={placeCardPeek} t={t} onToggle={() => setPlaceCardPeekFor(placeCardPeek ? null : selection)}>
+          {detailPanel(() => setPlaceCardClosedFor(selection))}
+        </PlaceCard>
+      )}
 
       <nav className="mobile-tabs" aria-label={t("mobile.tabs")}>
         <button type="button" className={tab === "map" ? "on" : ""} onClick={() => setTab("map")} data-testid="tab-map">
