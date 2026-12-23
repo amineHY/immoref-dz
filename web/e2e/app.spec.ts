@@ -1,13 +1,20 @@
 import type { Locator, Page } from "@playwright/test";
 import { expect, test } from "./fixtures";
 
-/** Recentre la carte sans animation (accès à l'instance MapLibre exposée pour les tests). */
+/**
+ * Recentre la carte sans animation (accès à l'instance MapLibre exposée pour les tests),
+ * puis attend l'événement « idle » : nouvelle vue rendue, tuiles chargées. Un délai fixe
+ * ne suffit pas sur le runner CI (rendu logiciel lent) : un clic trop tôt ne touche rien.
+ */
 const centerOn = (map: Locator, lng: number, lat: number, zoom: number) =>
   map.evaluate(
-    (el, a) => {
-      const m = (el as unknown as { __map: { jumpTo: (o: unknown) => void } }).__map;
-      m.jumpTo({ center: [a[0], a[1]], zoom: a[2] });
-    },
+    (el, a) =>
+      new Promise<void>((resolve) => {
+        const m = (el as unknown as { __map: { jumpTo: (o: unknown) => void; once: (e: string, cb: () => void) => void } }).__map;
+        m.once("idle", () => resolve());
+        m.jumpTo({ center: [a[0], a[1]], zoom: a[2] });
+        setTimeout(resolve, 15_000);
+      }),
     [lng, lat, zoom],
   );
 
@@ -97,7 +104,6 @@ test.describe("ImmoRef DZ — parcours principal", () => {
 
     // On clique une autre wilaya (Oran) directement sur la carte, sans repasser par le pays entier
     await centerOn(map, -0.64, 35.7, 7);
-    await page.waitForTimeout(500);
     const box = (await map.boundingBox())!;
     await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
     await expect(map).toHaveAttribute("data-wilaya", "DZ-31");
@@ -419,7 +425,6 @@ test.describe("ImmoRef DZ — parcours principal", () => {
 
     // Tap sur Alger, à un zoom où seules les wilayas sont cliquables.
     await centerOn(map, 3.06, 36.7, 5.5);
-    await page.waitForTimeout(500);
     const box = (await map.boundingBox())!;
     const center = { x: box.x + box.width / 2, y: box.y + box.height / 2 };
     await page.touchscreen.tap(center.x, center.y);
