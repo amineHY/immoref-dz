@@ -28,6 +28,8 @@ interface Props {
   /** multiplicateur d'opacité des aplats de couleur (1 = opaque) */
   fillScale: number;
   amenityKinds: AmenityKind[];
+  /** Coordonnées GPS fournies par l'utilisateur, à projeter (nonce = re-déclenche). */
+  coordRequest?: { lat: number; lng: number; nonce: number } | null;
   amenityNames: Record<AmenityKind, string>;
   label: string;
   onSelect: (kind: "wilaya" | "commune", id: string) => void;
@@ -55,6 +57,9 @@ interface Props {
     locateUse: string;
     locateRetry: string;
     locateClose: string;
+    coordsFound: string; // contient {name}
+    coordsOutside: string;
+    coordsNoArea: string;
     attribution: string;
   };
   /** marges (px) laissées libres par les panneaux flottants */
@@ -127,7 +132,7 @@ function fillOpacities(wilaya: string | null, s: number) {
 
 const EMPTY_FC = { type: "FeatureCollection", features: [] } as const;
 
-export function MapView({ ds, view, selection, theme, lang, basemap, fillScale, amenityKinds, amenityNames, label, labels, onSelect, onClear, onHover, onReset, onUserInteract, onMapTap, padding }: Props) {
+export function MapView({ ds, view, selection, theme, lang, basemap, fillScale, amenityKinds, amenityNames, label, labels, onSelect, onClear, onHover, onReset, onUserInteract, onMapTap, padding, coordRequest }: Props) {
   const box = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MLMap | null>(null);
   const bboxes = useRef<Map<string, BBox>>(new Map());
@@ -343,6 +348,19 @@ export function MapView({ ds, view, selection, theme, lang, basemap, fillScale, 
           filter: ["==", ["geometry-type"], "Point"],
           paint: { "circle-radius": 8, "circle-color": "#2563eb", "circle-stroke-color": "#ffffff", "circle-stroke-width": 3 },
         });
+        map.addSource("pin", { type: "geojson", data: EMPTY_FC as never });
+        map.addLayer({
+          id: "pin-halo",
+          type: "circle",
+          source: "pin",
+          paint: { "circle-radius": 16, "circle-color": "#dc2626", "circle-opacity": 0.25 },
+        });
+        map.addLayer({
+          id: "pin-dot",
+          type: "circle",
+          source: "pin",
+          paint: { "circle-radius": 8, "circle-color": "#dc2626", "circle-stroke-color": "#ffffff", "circle-stroke-width": 3 },
+        });
         setReady(true);
       } catch {
         if (!disposed) setFailed(true);
@@ -554,6 +572,55 @@ export function MapView({ ds, view, selection, theme, lang, basemap, fillScale, 
   };
   useEffect(() => () => clearTimeout(toastTimer.current), []);
 
+  /**
+   * Projette un point (GPS ou coordonnées collées) sur le référentiel :
+   * détecte la commune/wilaya par point-dans-polygone et ouvre sa fiche.
+   */
+  const projectPoint = (lng: number, lat: number, found: string, outside: string, noArea: string) => {
+    const map = mapRef.current;
+    if (!map) return;
+    if (!inBBox(ALGERIA_BBOX, lng, lat)) {
+      map.flyTo({ center: [lng, lat], zoom: 8, duration: 900 });
+      return say(outside, "error");
+    }
+    const { ds, selection: sel } = latest.current;
+    const commune = featureAt(areas.current.communes, bboxes.current, lng, lat);
+    const wilayaId = commune?.properties?.w ?? featureAt(areas.current.wilayas, areas.current.wilayaBoxes, lng, lat)?.properties?.id;
+    const communeId = commune?.properties?.id;
+    const priced = communeId != null && ds.communes[communeId] != null;
+    const target = priced ? { kind: "commune" as const, id: communeId } : wilayaId ? { kind: "wilaya" as const, id: wilayaId } : null;
+    if (!target) {
+      map.flyTo({ center: [lng, lat], zoom: 10, duration: 900 });
+      return say(noArea, "error");
+    }
+    const unchanged = target.kind === "commune" ? sel.commune === target.id : sel.wilaya === target.id && !sel.commune;
+    if (!unchanged) latest.current.onSelect(target.kind, target.id);
+    // Après le zoom de sélection (fitBounds), recentrer sur le point exact.
+    setTimeout(() => mapRef.current?.flyTo({ center: [lng, lat], zoom: Math.max(mapRef.current.getZoom(), 11), duration: 700 }), unchanged ? 0 : 850);
+    const place = (priced ? ds.communes[communeId as string]?.n : undefined) || commune?.properties?.n || ds.wilayaByCode.get(wilayaId ?? "")?.name || "";
+    say(found.replace("{name}", place));
+  };
+
+  // Coordonnées GPS collées par l'utilisateur : marqueur rouge + projection.
+  const lastCoordNonce = useRef(0);
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !ready || !coordRequest || coordRequest.nonce === lastCoordNonce.current) return;
+    lastCoordNonce.current = coordRequest.nonce;
+    const { lat, lng } = coordRequest;
+    (map.getSource("pin") as maplibregl.GeoJSONSource | undefined)?.setData({
+      type: "FeatureCollection",
+      features: [{ type: "Feature", properties: {}, geometry: { type: "Point", coordinates: [lng, lat] } }],
+    } as never);
+    if (box.current) {
+      box.current.dataset.pinned = "true";
+      box.current.dataset.pinLat = String(lat);
+      box.current.dataset.pinLng = String(lng);
+    }
+    projectPoint(lng, lat, labels.coordsFound, labels.coordsOutside, labels.coordsNoArea);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [coordRequest, ready]);
+
   /** Position GPS -> point bleu sur la carte, puis sélection de la commune (ou wilaya) où l'on se trouve. */
   const requestLocate = () => {
     const map = mapRef.current;
@@ -574,21 +641,7 @@ export function MapView({ ds, view, selection, theme, lang, basemap, fillScale, 
           ],
         } as never);
         if (box.current) box.current.dataset.located = "true";
-        if (!inBBox(ALGERIA_BBOX, lng, lat)) {
-          map.flyTo({ center: [lng, lat], zoom: 8, duration: 900 });
-          return say(labels.locateOutside, "error");
-        }
-        const { ds, selection: sel } = latest.current;
-        const commune = featureAt(areas.current.communes, bboxes.current, lng, lat);
-        const wilayaId = commune?.properties?.w ?? featureAt(areas.current.wilayas, areas.current.wilayaBoxes, lng, lat)?.properties?.id;
-        const communeId = commune?.properties?.id;
-        const priced = communeId != null && ds.communes[communeId] != null;
-        const target = priced ? { kind: "commune" as const, id: communeId } : wilayaId ? { kind: "wilaya" as const, id: wilayaId } : null;
-        const unchanged = target && (target.kind === "commune" ? sel.commune === target.id : sel.wilaya === target.id && !sel.commune);
-        if (target && !unchanged) latest.current.onSelect(target.kind, target.id);
-        else map.flyTo({ center: [lng, lat], zoom: Math.max(map.getZoom(), 10), duration: 900 });
-        const place = (priced ? ds.communes[communeId as string]?.n : undefined) || commune?.properties?.n || ds.wilayaByCode.get(wilayaId ?? "")?.name || "";
-        say(labels.locateFound.replace("{name}", place));
+        projectPoint(lng, lat, labels.locateFound, labels.locateOutside, labels.locateOutside);
       },
       (err) => {
         setLocating(false);

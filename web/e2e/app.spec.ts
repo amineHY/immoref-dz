@@ -329,6 +329,19 @@ test.describe("ImmoRef DZ — parcours principal", () => {
     await expect(page.getByTestId("locate-toast")).toHaveCount(0);
   });
 
+  test("coordonnées GPS collées : marqueur, commune détectée et fiche ouverte", async ({ page }) => {
+    await page.goto("/");
+    const map = page.getByTestId("map");
+    await expect(map).toHaveAttribute("data-ready", "true", { timeout: 30_000 });
+    await page.getByTestId("search-input").fill("https://www.google.com/maps/@36.7538,3.0588,15z");
+    await expect(page.getByTestId("coords-hit")).toBeVisible();
+    await page.getByTestId("coords-hit").click();
+    await expect(map).toHaveAttribute("data-pinned", "true");
+    await expect(map).toHaveAttribute("data-wilaya", "DZ-16");
+    await expect(page.getByTestId("locate-toast")).toContainText("Coordonnées projetées");
+    await expect(page.getByTestId("detail")).toBeVisible();
+  });
+
   test("les données ouvertes sont téléchargeables", async ({ request }) => {
     const res = await request.get("/data/prix_communes.csv");
     expect(res.ok()).toBe(true);

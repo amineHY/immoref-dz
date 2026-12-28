@@ -11,6 +11,7 @@ import { decodeState, DEFAULT_STATE, encodeState } from "../src/lib/urlState";
 import { communeRows, computeView, nationalValue, wilayaRows } from "../src/lib/view";
 import { buildLabelFeatures, labelPoint } from "../src/lib/labels";
 import { readStored, writeStored } from "../src/lib/storage";
+import { parseCoordinates } from "../src/lib/coords";
 import { sampleDataset } from "./fixtures";
 
 // zones : centre-ville, résidentielle, périphérique, éloignement
@@ -336,5 +337,38 @@ describe("labels", () => {
     expect(fc.features[1].properties).toMatchObject({ n: "Petite", na: "", w: "DZ-01" });
     // Clé de tri plus petite = placé en premier : le grand territoire gagne.
     expect(fc.features[0].properties.s).toBeLessThan(fc.features[1].properties.s);
+  });
+});
+
+describe("coordonnées GPS collées", () => {
+  it("lit les formats courants", () => {
+    expect(parseCoordinates("36.7538, 3.0588")).toEqual({ lat: 36.7538, lng: 3.0588, swapped: false });
+    expect(parseCoordinates("36.7538 3.0588")?.lat).toBeCloseTo(36.7538);
+    expect(parseCoordinates("(36.7538,3.0588)")?.lng).toBeCloseTo(3.0588);
+    expect(parseCoordinates("36,7538 ; 3,0588")).toEqual({ lat: 36.7538, lng: 3.0588, swapped: false });
+    expect(parseCoordinates("36,7538, 3,0588")?.lat).toBeCloseTo(36.7538);
+    expect(parseCoordinates("lat=36.7538&lng=3.0588")?.lng).toBeCloseTo(3.0588);
+    expect(parseCoordinates("-33.86, 151.21")?.lat).toBeCloseTo(-33.86);
+  });
+
+  it("lit les liens Google Maps", () => {
+    expect(parseCoordinates("https://www.google.com/maps/@36.7538,3.0588,15z")?.lat).toBeCloseTo(36.7538);
+    expect(parseCoordinates("https://www.google.com/maps/search/?api=1&query=36.7538,3.0588")?.lng).toBeCloseTo(3.0588);
+    expect(parseCoordinates("https://www.google.com/maps/place/Alger/data=!3d36.7538!4d3.0588")?.lat).toBeCloseTo(36.7538);
+  });
+
+  it("lit les degrés-minutes-secondes et corrige l'ordre inversé algérien", () => {
+    const dms = parseCoordinates(`36°45'14"N 3°03'32"E`);
+    expect(dms?.lat).toBeCloseTo(36.7539, 3);
+    expect(dms?.lng).toBeCloseTo(3.0589, 3);
+    expect(parseCoordinates("3.0588, 36.7538")).toEqual({ lat: 36.7538, lng: 3.0588, swapped: true });
+  });
+
+  it("rejette ce qui n'est pas des coordonnées", () => {
+    expect(parseCoordinates("")).toBeNull();
+    expect(parseCoordinates("Alger")).toBeNull();
+    expect(parseCoordinates("36.75")).toBeNull();
+    expect(parseCoordinates("123, 456")).toBeNull();
+    expect(parseCoordinates("https://maps.app.goo.gl/abc123")).toBeNull();
   });
 });

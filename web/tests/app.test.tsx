@@ -124,6 +124,13 @@ describe("composants", () => {
     expect(screen.getByTestId("search-input")).toHaveValue("");
   });
 
+  it("SearchBox : coordonnées GPS collées proposées et choisies à Entrée", async () => {
+    const onPickCoords = vi.fn();
+    render(<SearchBox index={buildSearchIndex(sampleDataset())} wilayaName={(c) => c} t={t} onPick={vi.fn()} onPickCoords={onPickCoords} />);
+    await userEvent.type(screen.getByTestId("search-input"), "36.7538, 3.0588{Enter}");
+    expect(onPickCoords).toHaveBeenCalledWith({ lat: 36.7538, lng: 3.0588, swapped: false });
+  });
+
   it("SearchBox : message si aucun résultat", async () => {
     render(<SearchBox index={buildSearchIndex(sampleDataset())} wilayaName={(c) => c} t={t} onPick={vi.fn()} />);
     await userEvent.type(screen.getByTestId("search-input"), "zzzz");

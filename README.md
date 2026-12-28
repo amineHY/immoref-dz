@@ -44,6 +44,7 @@ Autres commandes (`make help` pour la liste) :
 - **Fond de carte réel** : plan, relief (ombrage du terrain), satellite ou aucun, avec transparence réglable des couleurs — on voit montagnes et déserts sous les prix.
 - **Équipements OpenStreetMap** (hôpitaux/cliniques, écoles, universités, mosquées) activables sur la carte ; la fiche d'un lieu indique le nombre d'équipements recensés et signale les zones sans aucun équipement (probablement peu ou pas habitées).
 - **Ma position** : le bouton ⌖ de la carte (géolocalisation du navigateur) affiche un point bleu avec le cercle de précision, zoome sur votre commune et ouvre sa fiche. La position reste dans le navigateur, elle n'est jamais envoyée ni stockée.
+- **Coordonnées GPS** : collez des coordonnées dans la recherche (`36.75, 3.06`, virgule décimale, degrés-minutes-secondes ou lien Google Maps) pour placer un marqueur, zoomer dessus et ouvrir la fiche de la commune correspondante.
 - **Interface en français** par défaut (EN et عربي disponibles).
 - **Filtres** : type de bien (individuel, collectif, commercial, hangar, terrain nu, agricole), standing / catégorie
   (standing, amélioré, économique, précaire, artères…), zone (centre-ville, résidentielle, périphérique, éloignement),
