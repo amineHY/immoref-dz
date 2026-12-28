@@ -58,7 +58,8 @@ button, select, input { font: inherit; color: inherit; }
 }
 
 .topbar {
-  position: absolute; top: 14px; inset-inline: 14px; z-index: 5; display: flex; gap: 12px; align-items: center;
+  /* Au-dessus de la carte d'accueil (z-index 7) : la liste de recherche doit rester cliquable dès la première visite. */
+  position: absolute; top: 14px; inset-inline: 14px; z-index: 8; display: flex; gap: 12px; align-items: center;
   pointer-events: none;
 }
 .topbar > * { pointer-events: auto; }
