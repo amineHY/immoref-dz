@@ -271,6 +271,13 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
     setTab("map");
     setSearchOpen(false);
   };
+  const [coordRequest, setCoordRequest] = useState<{ lat: number; lng: number; nonce: number } | null>(null);
+  const onPickCoords = useCallback((c: { lat: number; lng: number }) => {
+    setCoordRequest((prev) => ({ lat: c.lat, lng: c.lng, nonce: (prev?.nonce ?? 0) + 1 }));
+    setTab("map");
+    setSearchOpen(false);
+    setSheetOpen(false);
+  }, []);
 
   // Fiche du lieu en carte du bas (mobile, onglet Carte). Fermeture et réduction
   // valent pour la sélection en cours : toute nouvelle sélection (nouvel objet)
@@ -411,6 +418,9 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
           locateUse: t("map.locateUse"),
           locateRetry: t("map.locateRetry"),
           locateClose: t("map.locateClose"),
+          coordsFound: t("map.coordsFound"),
+          coordsOutside: t("map.coordsOutside"),
+          coordsNoArea: t("map.coordsNoArea"),
           attribution: t("map.attribution"),
         }}
         onHover={setHover}
@@ -420,6 +430,7 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
         }}
         onMapTap={() => { setMenuOpen(false); setSearchOpen(false); showChrome(); setPlaceCardPeekFor(null); }}
         padding={padding}
+        coordRequest={coordRequest}
       />
 
       <header
@@ -435,7 +446,7 @@ function Main({ ds, lang, setLang, theme, setTheme, t }: MainProps) {
             <p className="muted small">{t("app.tagline")}</p>
           </div>
         </div>
-        <SearchBox index={index} wilayaName={wilayaName} t={t} onPick={onPickSearch} onRequestOpen={openSearch} />
+        <SearchBox index={index} wilayaName={wilayaName} t={t} onPick={onPickSearch} onPickCoords={onPickCoords} onRequestOpen={openSearch} />
         <div className="chrome-actions">
           <button
             type="button"
