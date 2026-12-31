@@ -153,3 +153,30 @@ def test_amenities_overpass_bascule_de_miroir_apres_echec(monkeypatch):
     out = amenities.fetch_elements("ecole", post=post, endpoints=("a", "b"))
     assert len(out) == 1
     assert calls == ["a", "b", "a"]
+
+
+def test_overrides_data_dz_polygones_sans_nom_et_menaa():
+    """Lot 1 data-dz : 31 polygones geoBoundaries sans nom identifiés par
+    recouvrement spatial (> 98 %) avec les limites GeoAlgeria, plus le
+    polygone de Menaa (absent du fond de carte) ajouté depuis data-dz."""
+    from immoref.geo import load_communes, load_provinces
+    from immoref.paths import GEO_DIR, REFERENCE_DIR
+    from immoref.wilayas import slug
+
+    geo = load_communes(GEO_DIR / "algeria-communes.geojson", load_provinces(GEO_DIR / "algeria-provinces.geojson"))
+    by_id = {g.id: g for g in geo}
+    assert len(geo) == len(by_id) == 1541
+    assert by_id["data-dz-0506"].name == "Menaa"
+    assert by_id["data-dz-0506"].wilaya_code == "DZ-05"
+
+    ov = pd.read_csv(REFERENCE_DIR / "commune_overrides.csv", dtype=str)
+    assert ov["geo_id"].is_unique
+    assert set(ov["geo_id"]) <= set(by_id)
+    rattachees = {
+        (r.wilaya_code, slug(r.commune))
+        for r in ov.itertuples()
+        if r.wilaya_code in {"DZ-10", "DZ-15", "DZ-19", "DZ-44", "DZ-48"}
+    }
+    assert len(rattachees) == 31
+    assert ("DZ-15", "ait aggouacha") in rattachees
+    assert ("DZ-48", "ain tarik") in rattachees
