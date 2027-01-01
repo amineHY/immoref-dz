@@ -92,9 +92,10 @@ L'exhaustivité d'OpenStreetMap varie selon les régions : un décompte nul est 
 
 Le pipeline écrit `data/processed/quality.json`, qui fait foi : les chiffres ci-dessous en sont un instantané et
 peuvent évoluer à chaque `make build`. Au dernier build : **58/58 wilayas, 1 546 communes chiffrées
-(`communes_priced`), dont 1 506 rattachées à un polygone (`communes_matched_to_map`, soit 97,4 %)**. Les 40 communes
-restantes (liste `unmatched_communes`) n'ont pas pu être associées à un polygone du fond de carte (graphie différente,
-polygone sans nom, découpage particulier comme les deux secteurs d'Oran) : elles restent disponibles dans les
+(`communes_priced`), dont 1 538 rattachées à un polygone (`communes_matched_to_map`, soit 99,5 %)**. Les 8 entrées
+restantes (liste `unmatched_communes`) ne sont pas des communes dotées d'un polygone propre : cinq localités
+d'Alger (Baba Ali, Dekakna, Ouled Mendil, Ramdania, Sidi Menif), le pôle urbain de Draa Errich (commune
+d'Oued El Aneb, Annaba) et les deux secteurs d'Oran du barème DGI. Elles restent disponibles dans les
 classements. Les valeurs nulles ou incohérentes (min > max) sont écartées et comptées.
 Trois wilayas (Mostaganem, Ouargla, Tissemsilt) publient encore le barème 2023-2024.
 
@@ -146,6 +147,14 @@ réutilisation, reportez-vous aux conditions de chaque source.
   métadonnées ; pour le fichier des communes algériennes (ADM3) repris ici, geoBoundaries indique une
   source OpenStreetMap sous licence CC BY-SA 2.0. Vérifiez les métadonnées du fichier concerné avant
   toute redistribution.
+- **Identification de polygones sans nom et polygone de Menaa** : jeu « Divisions administratives »
+  de [data-dz](https://www.data-dz.com/datasets/divisions-administratives), source
+  [GeoAlgeria](https://geoalgeria.com) (Yasser's studio). Licence mixte : compilation des noms et codes
+  sous MIT ; polygones de communes sous [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/),
+  © contributeurs OpenStreetMap, attribution requise. Les 31 rattachements de
+  `reference_data/commune_overrides.csv` ajoutés en décembre 2026 ont été identifiés par recouvrement
+  spatial (> 98 %) avec ces limites ; le polygone de Menaa (`data-dz-0506`, absent du fond geoBoundaries)
+  en provient directement.
 - **Équipements** (hôpitaux, écoles, mosquées…) : © contributeurs
   [OpenStreetMap](https://www.openstreetmap.org/copyright), licence
   [ODbL](https://opendatacommons.org/licenses/odbl/). Attribution requise, et partage à l'identique :
